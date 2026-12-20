@@ -1,0 +1,1404 @@
+{
+  "beforeReload": {
+    "recordId": "25f03d9a-cd8a-4ed9-aa75-63ba92ac05da",
+    "adapterMaxDifference": 0,
+    "engineId": "datalab-image-classification",
+    "sharedRuns": 2,
+    "equivalence": {
+      "modelId": "d1598cf2-fb37-4440-abf6-541b3d0fdb80",
+      "referenceKind": "image through independent decode/MobileNet per path",
+      "indexedDB": {
+        "originalScores": [
+          0.9562321901321411,
+          0.032315175980329514,
+          0.011452591978013515
+        ],
+        "restoredScores": [
+          0.9562321901321411,
+          0.032315175980329514,
+          0.011452591978013515
+        ],
+        "differences": [
+          0,
+          0,
+          0
+        ],
+        "maxAbsoluteDifference": 0,
+        "mappingAgreement": true,
+        "dimensionAgreement": true,
+        "top1Agreement": true,
+        "nearTie": false,
+        "scoreEquivalent": true,
+        "backend": "webgl",
+        "tolerance": 0.001,
+        "status": "equivalent",
+        "durationMs": 1217.199999988079
+      },
+      "zip": {
+        "originalScores": [
+          0.9562321901321411,
+          0.032315175980329514,
+          0.011452591978013515
+        ],
+        "restoredScores": [
+          0.9562321901321411,
+          0.032315175980329514,
+          0.011452591978013515
+        ],
+        "differences": [
+          0,
+          0,
+          0
+        ],
+        "maxAbsoluteDifference": 0,
+        "mappingAgreement": true,
+        "dimensionAgreement": true,
+        "top1Agreement": true,
+        "nearTie": false,
+        "scoreEquivalent": true,
+        "backend": "webgl",
+        "tolerance": 0.001,
+        "status": "equivalent",
+        "durationMs": 2043.199999988079
+      },
+      "archiveBytes": 621225,
+      "weightBytes": 657420,
+      "durationMs": 2043.199999988079
+    },
+    "benchmark": {
+      "id": "fac232b1-b284-41fd-aca6-a4e2dbae29a8",
+      "config": {
+        "scenario": "small",
+        "sourceKind": "synthetic",
+        "referenceDevice": "Headless Chromium / SwiftShader, not physical GPU",
+        "iterations": 20,
+        "warmup": 1
+      },
+      "environment": {
+        "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+        "os": "Win32",
+        "backend": "webgl",
+        "hardwareConcurrency": 8,
+        "deviceMemoryGiB": 8,
+        "acceleration": "unknown; WebGL backend alone does not identify hardware vs software rendering",
+        "tensorflowVersion": "4.22.0",
+        "mobileNet": "@tensorflow-models/mobilenet 2.1.1 / V2 alpha 1.0"
+      },
+      "runtime": {
+        "stateBefore": "ready",
+        "durationMs": 0
+      },
+      "backbone": {
+        "stateBefore": "ready",
+        "durationMs": 0
+      },
+      "startup": "A genuinely cold graph/runtime requires a fresh page. Ready services are reuse, not cold load.",
+      "firstInvocation": {
+        "preprocessingMs": 90.80000001192093,
+        "embeddingMs": 396.5,
+        "headMs": 9.599999994039536,
+        "outputMs": 0,
+        "totalMs": 497.19999998807907
+      },
+      "warmup": [
+        {
+          "preprocessingMs": 90.80000001192093,
+          "embeddingMs": 396.5,
+          "headMs": 9.599999994039536,
+          "outputMs": 0,
+          "totalMs": 497.19999998807907
+        }
+      ],
+      "stages": {
+        "preprocessingMs": {
+          "count": 20,
+          "meanMs": 4.399999997019767,
+          "p50Ms": 3.5,
+          "p95Ms": 8.299999982118607,
+          "minMs": 2.699999988079071,
+          "maxMs": 10.800000011920929,
+          "backend": "webgl",
+          "warmupIterations": 1,
+          "scope": "preprocessingMs"
+        },
+        "embeddingMs": {
+          "count": 20,
+          "meanMs": 473.84500000178815,
+          "p50Ms": 437.05000001192093,
+          "p95Ms": 563.4000000059605,
+          "minMs": 374.19999998807907,
+          "maxMs": 1108.4000000059605,
+          "backend": "webgl",
+          "warmupIterations": 1,
+          "scope": "embeddingMs"
+        },
+        "headMs": {
+          "count": 20,
+          "meanMs": 13.249999995529652,
+          "p50Ms": 11.549999997019768,
+          "p95Ms": 17.799999982118607,
+          "minMs": 9.900000005960464,
+          "maxMs": 26.399999976158142,
+          "backend": "webgl",
+          "warmupIterations": 1,
+          "scope": "headMs"
+        },
+        "outputMs": {
+          "count": 20,
+          "meanMs": 0.030000001192092896,
+          "p50Ms": 0,
+          "p95Ms": 0.10000002384185791,
+          "minMs": 0,
+          "maxMs": 0.10000002384185791,
+          "backend": "webgl",
+          "warmupIterations": 1,
+          "scope": "outputMs"
+        },
+        "totalMs": {
+          "count": 20,
+          "meanMs": 491.64000000059605,
+          "p50Ms": 453.99999998509884,
+          "p95Ms": 584.8000000119209,
+          "minMs": 387.5,
+          "maxMs": 1143.4000000059605,
+          "backend": "webgl",
+          "warmupIterations": 1,
+          "scope": "totalMs"
+        }
+      },
+      "memoryBefore": {
+        "unreliable": false,
+        "numBytesInGPU": 15607728,
+        "numBytesInGPUAllocated": 116740788,
+        "numBytesInGPUFree": 101133060,
+        "numTensors": 116,
+        "numDataBuffers": 116,
+        "numBytes": 15271236
+      },
+      "memoryAfter": {
+        "unreliable": false,
+        "numBytesInGPU": 15607728,
+        "numBytesInGPUAllocated": 116740788,
+        "numBytesInGPUFree": 101133060,
+        "numTensors": 116,
+        "numDataBuffers": 116,
+        "numBytes": 15271236
+      },
+      "target": {
+        "warmP95Ms": 500,
+        "status": "unverified"
+      },
+      "prior785_9ms": "User-reported first prediction from a different experiment. Compare firstInvocation stages with steady-state stages; no cause is assumed."
+    },
+    "weightBytes": 657420,
+    "storedBytes": 667834,
+    "archiveBytes": 621198,
+    "exportDurationMs": 58,
+    "measurements": [
+      {
+        "id": "574d09d6-a2d5-4c99-8609-f424777a97e9",
+        "experimentId": "standalone-operation",
+        "operation": "indexeddb-read",
+        "observedAt": "2026-12-15T17:52:21.940Z",
+        "durationMs": 7.299999982118607,
+        "status": "measured",
+        "environment": {
+          "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "os": "Win32",
+          "backend": "webgl",
+          "hardwareConcurrency": 8,
+          "deviceMemoryGiB": 8,
+          "acceleration": "unknown; WebGL backend alone does not identify hardware vs software rendering",
+          "tensorflowVersion": "4.22.0",
+          "mobileNet": "@tensorflow-models/mobilenet 2.1.1 / V2 alpha 1.0"
+        },
+        "data": {
+          "recordId": "phase1e-legacy-fixture",
+          "bytes": 13227
+        }
+      },
+      {
+        "id": "67db7355-1407-46f4-bd0f-bc982cd0dd96",
+        "experimentId": "standalone-operation",
+        "operation": "indexeddb-read",
+        "observedAt": "2026-12-15T17:52:22.030Z",
+        "durationMs": 62,
+        "status": "measured",
+        "environment": {
+          "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "os": "Win32",
+          "backend": "webgl",
+          "hardwareConcurrency": 8,
+          "deviceMemoryGiB": 8,
+          "acceleration": "unknown; WebGL backend alone does not identify hardware vs software rendering",
+          "tensorflowVersion": "4.22.0",
+          "mobileNet": "@tensorflow-models/mobilenet 2.1.1 / V2 alpha 1.0"
+        },
+        "data": {
+          "recordId": "phase1e-legacy-fixture",
+          "bytes": 13227
+        }
+      },
+      {
+        "id": "c6061307-50da-494c-83a8-c6facc5ae083",
+        "experimentId": "standalone-operation",
+        "operation": "reconstruction",
+        "observedAt": "2026-12-15T17:52:22.053Z",
+        "durationMs": 16.599999994039536,
+        "status": "measured",
+        "environment": {
+          "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "os": "Win32",
+          "backend": "webgl",
+          "hardwareConcurrency": 8,
+          "deviceMemoryGiB": 8,
+          "acceleration": "unknown; WebGL backend alone does not identify hardware vs software rendering",
+          "tensorflowVersion": "4.22.0",
+          "mobileNet": "@tensorflow-models/mobilenet 2.1.1 / V2 alpha 1.0"
+        },
+        "data": {
+          "originalModelId": "08b67801-8d73-4d09-a16f-72ea1802ffa2"
+        }
+      },
+      {
+        "id": "5965b228-0f58-4fe1-9d5a-89fbf321eed2",
+        "experimentId": "standalone-operation",
+        "operation": "restore-total",
+        "observedAt": "2026-12-15T17:52:22.063Z",
+        "durationMs": 95,
+        "status": "measured",
+        "environment": {
+          "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "os": "Win32",
+          "backend": "webgl",
+          "hardwareConcurrency": 8,
+          "deviceMemoryGiB": 8,
+          "acceleration": "unknown; WebGL backend alone does not identify hardware vs software rendering",
+          "tensorflowVersion": "4.22.0",
+          "mobileNet": "@tensorflow-models/mobilenet 2.1.1 / V2 alpha 1.0"
+        },
+        "data": {
+          "recordId": "phase1e-legacy-fixture",
+          "modelId": "d793785a-14c7-4019-8c95-1b6d36a4a48e",
+          "originalModelId": "08b67801-8d73-4d09-a16f-72ea1802ffa2"
+        }
+      },
+      {
+        "id": "64ea2a9f-5a5c-4ad9-a492-948c7ac7adc4",
+        "experimentId": "standalone-operation",
+        "operation": "zip-validation",
+        "observedAt": "2026-12-15T17:52:23.272Z",
+        "durationMs": 82.59999999403954,
+        "status": "measured",
+        "environment": {
+          "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "os": "Win32",
+          "backend": "webgl",
+          "hardwareConcurrency": 8,
+          "deviceMemoryGiB": 8,
+          "acceleration": "unknown; WebGL backend alone does not identify hardware vs software rendering",
+          "tensorflowVersion": "4.22.0",
+          "mobileNet": "@tensorflow-models/mobilenet 2.1.1 / V2 alpha 1.0"
+        },
+        "data": {
+          "archiveBytes": 14987
+        }
+      },
+      {
+        "id": "d03cfe9d-afab-4f32-9726-66b846bf2a55",
+        "experimentId": "standalone-operation",
+        "operation": "indexeddb-read",
+        "observedAt": "2026-12-15T17:52:23.359Z",
+        "durationMs": 3.300000011920929,
+        "status": "measured",
+        "environment": {
+          "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "os": "Win32",
+          "backend": "webgl",
+          "hardwareConcurrency": 8,
+          "deviceMemoryGiB": 8,
+          "acceleration": "unknown; WebGL backend alone does not identify hardware vs software rendering",
+          "tensorflowVersion": "4.22.0",
+          "mobileNet": "@tensorflow-models/mobilenet 2.1.1 / V2 alpha 1.0"
+        },
+        "data": {
+          "recordId": "d58f4ae1-0277-4326-89df-39bd738a378b",
+          "bytes": 13227
+        }
+      },
+      {
+        "id": "52f6e32e-b24d-47cf-b8de-169e1d7b0901",
+        "experimentId": "standalone-operation",
+        "operation": "indexeddb-write-and-verify",
+        "observedAt": "2026-12-15T17:52:23.366Z",
+        "durationMs": 35.900000005960464,
+        "status": "measured",
+        "environment": {
+          "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "os": "Win32",
+          "backend": "webgl",
+          "hardwareConcurrency": 8,
+          "deviceMemoryGiB": 8,
+          "acceleration": "unknown; WebGL backend alone does not identify hardware vs software rendering",
+          "tensorflowVersion": "4.22.0",
+          "mobileNet": "@tensorflow-models/mobilenet 2.1.1 / V2 alpha 1.0"
+        },
+        "data": {
+          "recordId": "d58f4ae1-0277-4326-89df-39bd738a378b",
+          "bytes": 13227
+        }
+      },
+      {
+        "id": "a8a41632-9afa-49c5-9414-1db9718ec7ba",
+        "experimentId": "standalone-operation",
+        "operation": "zip-import",
+        "observedAt": "2026-12-15T17:52:23.389Z",
+        "durationMs": 200.5,
+        "status": "measured",
+        "environment": {
+          "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "os": "Win32",
+          "backend": "webgl",
+          "hardwareConcurrency": 8,
+          "deviceMemoryGiB": 8,
+          "acceleration": "unknown; WebGL backend alone does not identify hardware vs software rendering",
+          "tensorflowVersion": "4.22.0",
+          "mobileNet": "@tensorflow-models/mobilenet 2.1.1 / V2 alpha 1.0"
+        },
+        "data": {
+          "recordId": "d58f4ae1-0277-4326-89df-39bd738a378b",
+          "originalModelId": "08b67801-8d73-4d09-a16f-72ea1802ffa2",
+          "archiveBytes": 14987
+        }
+      },
+      {
+        "id": "8087df76-86fa-4646-822c-2be1f2fb1c82",
+        "experimentId": "standalone-operation",
+        "operation": "indexeddb-read",
+        "observedAt": "2026-12-15T17:52:23.402Z",
+        "durationMs": 6.4000000059604645,
+        "status": "measured",
+        "environment": {
+          "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "os": "Win32",
+          "backend": "webgl",
+          "hardwareConcurrency": 8,
+          "deviceMemoryGiB": 8,
+          "acceleration": "unknown; WebGL backend alone does not identify hardware vs software rendering",
+          "tensorflowVersion": "4.22.0",
+          "mobileNet": "@tensorflow-models/mobilenet 2.1.1 / V2 alpha 1.0"
+        },
+        "data": {
+          "recordId": "d58f4ae1-0277-4326-89df-39bd738a378b",
+          "bytes": 13227
+        }
+      },
+      {
+        "id": "f1211b45-120e-4e1d-bacf-2f1ff0c3af44",
+        "experimentId": "standalone-operation",
+        "operation": "indexeddb-read",
+        "observedAt": "2026-12-15T17:52:23.478Z",
+        "durationMs": 68,
+        "status": "measured",
+        "environment": {
+          "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "os": "Win32",
+          "backend": "webgl",
+          "hardwareConcurrency": 8,
+          "deviceMemoryGiB": 8,
+          "acceleration": "unknown; WebGL backend alone does not identify hardware vs software rendering",
+          "tensorflowVersion": "4.22.0",
+          "mobileNet": "@tensorflow-models/mobilenet 2.1.1 / V2 alpha 1.0"
+        },
+        "data": {
+          "recordId": "d58f4ae1-0277-4326-89df-39bd738a378b",
+          "bytes": 13227
+        }
+      },
+      {
+        "id": "536cfd21-d03c-4746-aaf5-e1fd6b2fa661",
+        "experimentId": "standalone-operation",
+        "operation": "reconstruction",
+        "observedAt": "2026-12-15T17:52:23.493Z",
+        "durationMs": 4.5999999940395355,
+        "status": "measured",
+        "environment": {
+          "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "os": "Win32",
+          "backend": "webgl",
+          "hardwareConcurrency": 8,
+          "deviceMemoryGiB": 8,
+          "acceleration": "unknown; WebGL backend alone does not identify hardware vs software rendering",
+          "tensorflowVersion": "4.22.0",
+          "mobileNet": "@tensorflow-models/mobilenet 2.1.1 / V2 alpha 1.0"
+        },
+        "data": {
+          "originalModelId": "08b67801-8d73-4d09-a16f-72ea1802ffa2"
+        }
+      },
+      {
+        "id": "66896537-c578-4536-bf9f-9494420b8430",
+        "experimentId": "standalone-operation",
+        "operation": "restore-total",
+        "observedAt": "2026-12-15T17:52:23.501Z",
+        "durationMs": 91,
+        "status": "measured",
+        "environment": {
+          "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "os": "Win32",
+          "backend": "webgl",
+          "hardwareConcurrency": 8,
+          "deviceMemoryGiB": 8,
+          "acceleration": "unknown; WebGL backend alone does not identify hardware vs software rendering",
+          "tensorflowVersion": "4.22.0",
+          "mobileNet": "@tensorflow-models/mobilenet 2.1.1 / V2 alpha 1.0"
+        },
+        "data": {
+          "recordId": "d58f4ae1-0277-4326-89df-39bd738a378b",
+          "modelId": "ac89f57a-d98b-4e2a-af34-3e5a912fddc6",
+          "originalModelId": "08b67801-8d73-4d09-a16f-72ea1802ffa2"
+        }
+      },
+      {
+        "id": "65dca2d9-a6b8-4938-bdfa-2e003c70fad0",
+        "experimentId": "standalone-operation",
+        "operation": "indexeddb-read",
+        "observedAt": "2026-12-15T17:52:23.682Z",
+        "durationMs": 3.2000000178813934,
+        "status": "measured",
+        "environment": {
+          "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "os": "Win32",
+          "backend": "webgl",
+          "hardwareConcurrency": 8,
+          "deviceMemoryGiB": 8,
+          "acceleration": "unknown; WebGL backend alone does not identify hardware vs software rendering",
+          "tensorflowVersion": "4.22.0",
+          "mobileNet": "@tensorflow-models/mobilenet 2.1.1 / V2 alpha 1.0"
+        },
+        "data": {
+          "recordId": "phase1e-legacy-fixture",
+          "bytes": 13227
+        }
+      },
+      {
+        "id": "24f2ddc5-8c85-4576-86c1-b39b8877e7f9",
+        "experimentId": "standalone-operation",
+        "operation": "reconstruction",
+        "observedAt": "2026-12-15T17:52:23.789Z",
+        "durationMs": 58.900000005960464,
+        "status": "measured",
+        "environment": {
+          "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "os": "Win32",
+          "backend": "webgl",
+          "hardwareConcurrency": 8,
+          "deviceMemoryGiB": 8,
+          "acceleration": "unknown; WebGL backend alone does not identify hardware vs software rendering",
+          "tensorflowVersion": "4.22.0",
+          "mobileNet": "@tensorflow-models/mobilenet 2.1.1 / V2 alpha 1.0"
+        },
+        "data": {
+          "originalModelId": "08b67801-8d73-4d09-a16f-72ea1802ffa2"
+        }
+      },
+      {
+        "id": "f9126419-d989-493a-a831-9adb44292bfc",
+        "experimentId": "standalone-operation",
+        "operation": "serialization",
+        "observedAt": "2026-12-15T17:55:07.319Z",
+        "durationMs": 194.69999998807907,
+        "status": "measured",
+        "environment": {
+          "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "os": "Win32",
+          "backend": "webgl",
+          "hardwareConcurrency": 8,
+          "deviceMemoryGiB": 8,
+          "acceleration": "unknown; WebGL backend alone does not identify hardware vs software rendering",
+          "tensorflowVersion": "4.22.0",
+          "mobileNet": "@tensorflow-models/mobilenet 2.1.1 / V2 alpha 1.0"
+        },
+        "data": {
+          "modelId": "d1598cf2-fb37-4440-abf6-541b3d0fdb80",
+          "weightBytes": 657420,
+          "parameters": 164355
+        }
+      },
+      {
+        "id": "033b0ed0-6e62-4997-8a22-6ec4562aa806",
+        "experimentId": "standalone-operation",
+        "operation": "indexeddb-read",
+        "observedAt": "2026-12-15T17:55:07.411Z",
+        "durationMs": 10.900000005960464,
+        "status": "measured",
+        "environment": {
+          "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "os": "Win32",
+          "backend": "webgl",
+          "hardwareConcurrency": 8,
+          "deviceMemoryGiB": 8,
+          "acceleration": "unknown; WebGL backend alone does not identify hardware vs software rendering",
+          "tensorflowVersion": "4.22.0",
+          "mobileNet": "@tensorflow-models/mobilenet 2.1.1 / V2 alpha 1.0"
+        },
+        "data": {
+          "recordId": "25f03d9a-cd8a-4ed9-aa75-63ba92ac05da",
+          "bytes": 667834
+        }
+      },
+      {
+        "id": "99bb6716-c0c7-402f-819c-02226729143f",
+        "experimentId": "standalone-operation",
+        "operation": "indexeddb-write-and-verify",
+        "observedAt": "2026-12-15T17:55:07.413Z",
+        "durationMs": 31,
+        "status": "measured",
+        "environment": {
+          "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "os": "Win32",
+          "backend": "webgl",
+          "hardwareConcurrency": 8,
+          "deviceMemoryGiB": 8,
+          "acceleration": "unknown; WebGL backend alone does not identify hardware vs software rendering",
+          "tensorflowVersion": "4.22.0",
+          "mobileNet": "@tensorflow-models/mobilenet 2.1.1 / V2 alpha 1.0"
+        },
+        "data": {
+          "recordId": "25f03d9a-cd8a-4ed9-aa75-63ba92ac05da",
+          "bytes": 667834
+        }
+      },
+      {
+        "id": "ff02fa90-8d69-40cb-b1b7-97c5df05c166",
+        "experimentId": "standalone-operation",
+        "operation": "indexeddb-read",
+        "observedAt": "2026-12-15T17:55:07.460Z",
+        "durationMs": 40,
+        "status": "measured",
+        "environment": {
+          "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "os": "Win32",
+          "backend": "webgl",
+          "hardwareConcurrency": 8,
+          "deviceMemoryGiB": 8,
+          "acceleration": "unknown; WebGL backend alone does not identify hardware vs software rendering",
+          "tensorflowVersion": "4.22.0",
+          "mobileNet": "@tensorflow-models/mobilenet 2.1.1 / V2 alpha 1.0"
+        },
+        "data": {
+          "recordId": "25f03d9a-cd8a-4ed9-aa75-63ba92ac05da",
+          "bytes": 667834
+        }
+      },
+      {
+        "id": "2f3f8122-3c51-4b09-9569-5a4bb3c079ef",
+        "experimentId": "standalone-operation",
+        "operation": "serialization",
+        "observedAt": "2026-12-15T17:55:08.536Z",
+        "durationMs": 194.2000000178814,
+        "status": "measured",
+        "environment": {
+          "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "os": "Win32",
+          "backend": "webgl",
+          "hardwareConcurrency": 8,
+          "deviceMemoryGiB": 8,
+          "acceleration": "unknown; WebGL backend alone does not identify hardware vs software rendering",
+          "tensorflowVersion": "4.22.0",
+          "mobileNet": "@tensorflow-models/mobilenet 2.1.1 / V2 alpha 1.0"
+        },
+        "data": {
+          "modelId": "d1598cf2-fb37-4440-abf6-541b3d0fdb80",
+          "weightBytes": 657420,
+          "parameters": 164355
+        }
+      },
+      {
+        "id": "069c7f79-1356-49ce-93ef-dad84dca3589",
+        "experimentId": "standalone-operation",
+        "operation": "indexeddb-read",
+        "observedAt": "2026-12-15T17:55:08.719Z",
+        "durationMs": 20.100000023841858,
+        "status": "measured",
+        "environment": {
+          "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "os": "Win32",
+          "backend": "webgl",
+          "hardwareConcurrency": 8,
+          "deviceMemoryGiB": 8,
+          "acceleration": "unknown; WebGL backend alone does not identify hardware vs software rendering",
+          "tensorflowVersion": "4.22.0",
+          "mobileNet": "@tensorflow-models/mobilenet 2.1.1 / V2 alpha 1.0"
+        },
+        "data": {
+          "recordId": "1e5ac4e0-d6cf-4b2b-8e4a-4f72c380a210",
+          "bytes": 667851
+        }
+      },
+      {
+        "id": "9e6564ca-3445-4819-9f50-cccf202df57d",
+        "experimentId": "standalone-operation",
+        "operation": "indexeddb-write-and-verify",
+        "observedAt": "2026-12-15T17:55:08.727Z",
+        "durationMs": 44.29999998211861,
+        "status": "measured",
+        "environment": {
+          "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "os": "Win32",
+          "backend": "webgl",
+          "hardwareConcurrency": 8,
+          "deviceMemoryGiB": 8,
+          "acceleration": "unknown; WebGL backend alone does not identify hardware vs software rendering",
+          "tensorflowVersion": "4.22.0",
+          "mobileNet": "@tensorflow-models/mobilenet 2.1.1 / V2 alpha 1.0"
+        },
+        "data": {
+          "recordId": "1e5ac4e0-d6cf-4b2b-8e4a-4f72c380a210",
+          "bytes": 667851
+        }
+      },
+      {
+        "id": "bf61aec4-b551-49ae-902e-1d7bd6c5871f",
+        "experimentId": "standalone-operation",
+        "operation": "indexeddb-read",
+        "observedAt": "2026-12-15T17:55:09.400Z",
+        "durationMs": 18.19999998807907,
+        "status": "measured",
+        "environment": {
+          "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "os": "Win32",
+          "backend": "webgl",
+          "hardwareConcurrency": 8,
+          "deviceMemoryGiB": 8,
+          "acceleration": "unknown; WebGL backend alone does not identify hardware vs software rendering",
+          "tensorflowVersion": "4.22.0",
+          "mobileNet": "@tensorflow-models/mobilenet 2.1.1 / V2 alpha 1.0"
+        },
+        "data": {
+          "recordId": "1e5ac4e0-d6cf-4b2b-8e4a-4f72c380a210",
+          "bytes": 667851
+        }
+      },
+      {
+        "id": "4f02b409-9050-44c5-b0e1-c66794889d86",
+        "experimentId": "standalone-operation",
+        "operation": "reconstruction",
+        "observedAt": "2026-12-15T17:55:09.425Z",
+        "durationMs": 17.900000005960464,
+        "status": "measured",
+        "environment": {
+          "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "os": "Win32",
+          "backend": "webgl",
+          "hardwareConcurrency": 8,
+          "deviceMemoryGiB": 8,
+          "acceleration": "unknown; WebGL backend alone does not identify hardware vs software rendering",
+          "tensorflowVersion": "4.22.0",
+          "mobileNet": "@tensorflow-models/mobilenet 2.1.1 / V2 alpha 1.0"
+        },
+        "data": {
+          "originalModelId": "d1598cf2-fb37-4440-abf6-541b3d0fdb80"
+        }
+      },
+      {
+        "id": "556f12ff-b3bc-4cbf-af22-27faccfa7720",
+        "experimentId": "standalone-operation",
+        "operation": "zip-export",
+        "observedAt": "2026-12-15T17:55:10.155Z",
+        "durationMs": 263.7000000178814,
+        "status": "measured",
+        "environment": {
+          "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "os": "Win32",
+          "backend": "webgl",
+          "hardwareConcurrency": 8,
+          "deviceMemoryGiB": 8,
+          "acceleration": "unknown; WebGL backend alone does not identify hardware vs software rendering",
+          "tensorflowVersion": "4.22.0",
+          "mobileNet": "@tensorflow-models/mobilenet 2.1.1 / V2 alpha 1.0"
+        },
+        "data": {
+          "originalModelId": "d1598cf2-fb37-4440-abf6-541b3d0fdb80",
+          "archiveBytes": 621225,
+          "files": 14
+        }
+      },
+      {
+        "id": "0988c626-a124-49b1-8f59-127dec039426",
+        "experimentId": "standalone-operation",
+        "operation": "reconstruction",
+        "observedAt": "2026-12-15T17:55:10.314Z",
+        "durationMs": 9,
+        "status": "measured",
+        "environment": {
+          "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "os": "Win32",
+          "backend": "webgl",
+          "hardwareConcurrency": 8,
+          "deviceMemoryGiB": 8,
+          "acceleration": "unknown; WebGL backend alone does not identify hardware vs software rendering",
+          "tensorflowVersion": "4.22.0",
+          "mobileNet": "@tensorflow-models/mobilenet 2.1.1 / V2 alpha 1.0"
+        },
+        "data": {
+          "originalModelId": "d1598cf2-fb37-4440-abf6-541b3d0fdb80"
+        }
+      },
+      {
+        "id": "b40ee2c2-cbdc-4142-94c7-9b44387a14d4",
+        "experimentId": "standalone-operation",
+        "operation": "prediction-equivalence",
+        "observedAt": "2026-12-15T17:55:10.717Z",
+        "durationMs": 2043.199999988079,
+        "status": "measured",
+        "environment": {
+          "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "os": "Win32",
+          "backend": "webgl",
+          "hardwareConcurrency": 8,
+          "deviceMemoryGiB": 8,
+          "acceleration": "unknown; WebGL backend alone does not identify hardware vs software rendering",
+          "tensorflowVersion": "4.22.0",
+          "mobileNet": "@tensorflow-models/mobilenet 2.1.1 / V2 alpha 1.0"
+        },
+        "data": {
+          "modelId": "d1598cf2-fb37-4440-abf6-541b3d0fdb80",
+          "referenceKind": "image through independent decode/MobileNet per path",
+          "indexedDB": {
+            "originalScores": [
+              0.9562321901321411,
+              0.032315175980329514,
+              0.011452591978013515
+            ],
+            "restoredScores": [
+              0.9562321901321411,
+              0.032315175980329514,
+              0.011452591978013515
+            ],
+            "differences": [
+              0,
+              0,
+              0
+            ],
+            "maxAbsoluteDifference": 0,
+            "mappingAgreement": true,
+            "dimensionAgreement": true,
+            "top1Agreement": true,
+            "nearTie": false,
+            "scoreEquivalent": true,
+            "backend": "webgl",
+            "tolerance": 0.001,
+            "status": "equivalent",
+            "durationMs": 1217.199999988079
+          },
+          "zip": {
+            "originalScores": [
+              0.9562321901321411,
+              0.032315175980329514,
+              0.011452591978013515
+            ],
+            "restoredScores": [
+              0.9562321901321411,
+              0.032315175980329514,
+              0.011452591978013515
+            ],
+            "differences": [
+              0,
+              0,
+              0
+            ],
+            "maxAbsoluteDifference": 0,
+            "mappingAgreement": true,
+            "dimensionAgreement": true,
+            "top1Agreement": true,
+            "nearTie": false,
+            "scoreEquivalent": true,
+            "backend": "webgl",
+            "tolerance": 0.001,
+            "status": "equivalent",
+            "durationMs": 2043.199999988079
+          },
+          "archiveBytes": 621225,
+          "weightBytes": 657420,
+          "durationMs": 2043.199999988079
+        }
+      },
+      {
+        "id": "617aa160-4e49-40c2-9d9c-523ba9a48416",
+        "experimentId": "standalone-operation",
+        "operation": "indexeddb-read",
+        "observedAt": "2026-12-15T17:55:11.033Z",
+        "durationMs": 171.5,
+        "status": "measured",
+        "environment": {
+          "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "os": "Win32",
+          "backend": "webgl",
+          "hardwareConcurrency": 8,
+          "deviceMemoryGiB": 8,
+          "acceleration": "unknown; WebGL backend alone does not identify hardware vs software rendering",
+          "tensorflowVersion": "4.22.0",
+          "mobileNet": "@tensorflow-models/mobilenet 2.1.1 / V2 alpha 1.0"
+        },
+        "data": {
+          "recordId": "25f03d9a-cd8a-4ed9-aa75-63ba92ac05da",
+          "bytes": 667834
+        }
+      },
+      {
+        "id": "e16f3cb5-feec-4108-9b95-c64f6863fec7",
+        "experimentId": "standalone-operation",
+        "operation": "zip-export",
+        "observedAt": "2026-12-15T17:55:11.095Z",
+        "durationMs": 58,
+        "status": "measured",
+        "environment": {
+          "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "os": "Win32",
+          "backend": "webgl",
+          "hardwareConcurrency": 8,
+          "deviceMemoryGiB": 8,
+          "acceleration": "unknown; WebGL backend alone does not identify hardware vs software rendering",
+          "tensorflowVersion": "4.22.0",
+          "mobileNet": "@tensorflow-models/mobilenet 2.1.1 / V2 alpha 1.0"
+        },
+        "data": {
+          "originalModelId": "d1598cf2-fb37-4440-abf6-541b3d0fdb80",
+          "archiveBytes": 621198,
+          "files": 14
+        }
+      },
+      {
+        "id": "bf9a23de-1376-48b1-bde1-418eb3c6bbad",
+        "experimentId": "fac232b1-b284-41fd-aca6-a4e2dbae29a8",
+        "operation": "full-image-benchmark",
+        "observedAt": "2026-12-15T17:55:22.394Z",
+        "durationMs": 10434.5,
+        "status": "measured",
+        "environment": {
+          "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "os": "Win32",
+          "backend": "webgl",
+          "hardwareConcurrency": 8,
+          "deviceMemoryGiB": 8,
+          "acceleration": "unknown; WebGL backend alone does not identify hardware vs software rendering",
+          "tensorflowVersion": "4.22.0",
+          "mobileNet": "@tensorflow-models/mobilenet 2.1.1 / V2 alpha 1.0"
+        },
+        "data": {
+          "id": "fac232b1-b284-41fd-aca6-a4e2dbae29a8",
+          "config": {
+            "scenario": "small",
+            "sourceKind": "synthetic",
+            "referenceDevice": "Headless Chromium / SwiftShader, not physical GPU",
+            "iterations": 20,
+            "warmup": 1
+          },
+          "environment": {
+            "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+            "os": "Win32",
+            "backend": "webgl",
+            "hardwareConcurrency": 8,
+            "deviceMemoryGiB": 8,
+            "acceleration": "unknown; WebGL backend alone does not identify hardware vs software rendering",
+            "tensorflowVersion": "4.22.0",
+            "mobileNet": "@tensorflow-models/mobilenet 2.1.1 / V2 alpha 1.0"
+          },
+          "runtime": {
+            "stateBefore": "ready",
+            "durationMs": 0
+          },
+          "backbone": {
+            "stateBefore": "ready",
+            "durationMs": 0
+          },
+          "startup": "A genuinely cold graph/runtime requires a fresh page. Ready services are reuse, not cold load.",
+          "firstInvocation": {
+            "preprocessingMs": 90.80000001192093,
+            "embeddingMs": 396.5,
+            "headMs": 9.599999994039536,
+            "outputMs": 0,
+            "totalMs": 497.19999998807907
+          },
+          "warmup": [
+            {
+              "preprocessingMs": 90.80000001192093,
+              "embeddingMs": 396.5,
+              "headMs": 9.599999994039536,
+              "outputMs": 0,
+              "totalMs": 497.19999998807907
+            }
+          ],
+          "stages": {
+            "preprocessingMs": {
+              "count": 20,
+              "meanMs": 4.399999997019767,
+              "p50Ms": 3.5,
+              "p95Ms": 8.299999982118607,
+              "minMs": 2.699999988079071,
+              "maxMs": 10.800000011920929,
+              "backend": "webgl",
+              "warmupIterations": 1,
+              "scope": "preprocessingMs"
+            },
+            "embeddingMs": {
+              "count": 20,
+              "meanMs": 473.84500000178815,
+              "p50Ms": 437.05000001192093,
+              "p95Ms": 563.4000000059605,
+              "minMs": 374.19999998807907,
+              "maxMs": 1108.4000000059605,
+              "backend": "webgl",
+              "warmupIterations": 1,
+              "scope": "embeddingMs"
+            },
+            "headMs": {
+              "count": 20,
+              "meanMs": 13.249999995529652,
+              "p50Ms": 11.549999997019768,
+              "p95Ms": 17.799999982118607,
+              "minMs": 9.900000005960464,
+              "maxMs": 26.399999976158142,
+              "backend": "webgl",
+              "warmupIterations": 1,
+              "scope": "headMs"
+            },
+            "outputMs": {
+              "count": 20,
+              "meanMs": 0.030000001192092896,
+              "p50Ms": 0,
+              "p95Ms": 0.10000002384185791,
+              "minMs": 0,
+              "maxMs": 0.10000002384185791,
+              "backend": "webgl",
+              "warmupIterations": 1,
+              "scope": "outputMs"
+            },
+            "totalMs": {
+              "count": 20,
+              "meanMs": 491.64000000059605,
+              "p50Ms": 453.99999998509884,
+              "p95Ms": 584.8000000119209,
+              "minMs": 387.5,
+              "maxMs": 1143.4000000059605,
+              "backend": "webgl",
+              "warmupIterations": 1,
+              "scope": "totalMs"
+            }
+          },
+          "memoryBefore": {
+            "unreliable": false,
+            "numBytesInGPU": 15607728,
+            "numBytesInGPUAllocated": 116740788,
+            "numBytesInGPUFree": 101133060,
+            "numTensors": 116,
+            "numDataBuffers": 116,
+            "numBytes": 15271236
+          },
+          "memoryAfter": {
+            "unreliable": false,
+            "numBytesInGPU": 15607728,
+            "numBytesInGPUAllocated": 116740788,
+            "numBytesInGPUFree": 101133060,
+            "numTensors": 116,
+            "numDataBuffers": 116,
+            "numBytes": 15271236
+          },
+          "target": {
+            "warmP95Ms": 500,
+            "status": "unverified"
+          },
+          "prior785_9ms": "User-reported first prediction from a different experiment. Compare firstInvocation stages with steady-state stages; no cause is assumed."
+        }
+      }
+    ],
+    "usage": {
+      "available": true,
+      "models": 2,
+      "artifactBytes": 681061,
+      "usage": 757929,
+      "quota": 10738176169,
+      "persistent": false
+    },
+    "preparationMs": 110410.29999998212,
+    "trainingMs": 8770.399999976158,
+    "trainingMemory": {
+      "before": {
+        "tensors": 108,
+        "bytes": 13956396,
+        "unreliable": false
+      },
+      "cleanupComplete": true,
+      "afterPreparation": {
+        "tensors": 118,
+        "bytes": 15014120,
+        "unreliable": false
+      },
+      "afterCleanup": {
+        "tensors": 112,
+        "bytes": 14613816,
+        "unreliable": false
+      }
+    },
+    "historicalEpochs": 5,
+    "historicalEvaluations": 1,
+    "legacyCompatibility": {
+      "schemaNativeBefore": 10,
+      "schemaNativeAfter": 30,
+      "originalRecordUnchanged": true,
+      "legacyRecordMaximumDifference": 1.1920928955078125e-7,
+      "legacyZIPMaximumDifference": 0,
+      "legacyHistoriesPreserved": true,
+      "fixtureKind": "Phase 1E actual CPU head; synthetic numerical embeddings, not real-photo equivalence"
+    },
+    "projectSelector": {
+      "tasks": 5,
+      "available": 1,
+      "planned": 4
+    }
+  },
+  "afterReload": {
+    "reloadSurvived": true,
+    "lazyHeaders": true,
+    "restoredWithoutTraining": true,
+    "missingOriginalTestBlocked": true,
+    "historicalTrainingAndEvaluation": true,
+    "indexedDBReloadMaxDifference": 0,
+    "zipImportMaxDifference": 0,
+    "importedHeadCamera": "Synthetic stream prediction and navigation cleanup passed; physical camera untested",
+    "deletionAndUnloadSeparate": true,
+    "tensorsAfterUnload": 108,
+    "measurements": [
+      {
+        "id": "f01b269c-278f-477b-8272-aca0fd7d1536",
+        "experimentId": "standalone-operation",
+        "operation": "indexeddb-read",
+        "observedAt": "2026-12-15T17:55:29.712Z",
+        "durationMs": 55.900000005960464,
+        "status": "measured",
+        "environment": {
+          "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "os": "Win32",
+          "backend": "webgl",
+          "hardwareConcurrency": 8,
+          "deviceMemoryGiB": 8,
+          "acceleration": "unknown; WebGL backend alone does not identify hardware vs software rendering",
+          "tensorflowVersion": "4.22.0",
+          "mobileNet": "@tensorflow-models/mobilenet 2.1.1 / V2 alpha 1.0"
+        },
+        "data": {
+          "recordId": "25f03d9a-cd8a-4ed9-aa75-63ba92ac05da",
+          "bytes": 667834
+        }
+      },
+      {
+        "id": "9d6fc1ed-a2bd-4bad-841a-bbf508c18ef5",
+        "experimentId": "standalone-operation",
+        "operation": "indexeddb-read",
+        "observedAt": "2026-12-15T17:55:29.788Z",
+        "durationMs": 69.69999998807907,
+        "status": "measured",
+        "environment": {
+          "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "os": "Win32",
+          "backend": "webgl",
+          "hardwareConcurrency": 8,
+          "deviceMemoryGiB": 8,
+          "acceleration": "unknown; WebGL backend alone does not identify hardware vs software rendering",
+          "tensorflowVersion": "4.22.0",
+          "mobileNet": "@tensorflow-models/mobilenet 2.1.1 / V2 alpha 1.0"
+        },
+        "data": {
+          "recordId": "25f03d9a-cd8a-4ed9-aa75-63ba92ac05da",
+          "bytes": 667834
+        }
+      },
+      {
+        "id": "8a0489d3-3ad6-45c6-998b-8247505f67ce",
+        "experimentId": "standalone-operation",
+        "operation": "reconstruction",
+        "observedAt": "2026-12-15T17:55:29.809Z",
+        "durationMs": 13.5,
+        "status": "measured",
+        "environment": {
+          "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "os": "Win32",
+          "backend": "webgl",
+          "hardwareConcurrency": 8,
+          "deviceMemoryGiB": 8,
+          "acceleration": "unknown; WebGL backend alone does not identify hardware vs software rendering",
+          "tensorflowVersion": "4.22.0",
+          "mobileNet": "@tensorflow-models/mobilenet 2.1.1 / V2 alpha 1.0"
+        },
+        "data": {
+          "originalModelId": "d1598cf2-fb37-4440-abf6-541b3d0fdb80"
+        }
+      },
+      {
+        "id": "45cbbee4-ed4d-4535-820a-82f173628141",
+        "experimentId": "standalone-operation",
+        "operation": "restore-total",
+        "observedAt": "2026-12-15T17:55:29.814Z",
+        "durationMs": 95.69999998807907,
+        "status": "measured",
+        "environment": {
+          "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "os": "Win32",
+          "backend": "webgl",
+          "hardwareConcurrency": 8,
+          "deviceMemoryGiB": 8,
+          "acceleration": "unknown; WebGL backend alone does not identify hardware vs software rendering",
+          "tensorflowVersion": "4.22.0",
+          "mobileNet": "@tensorflow-models/mobilenet 2.1.1 / V2 alpha 1.0"
+        },
+        "data": {
+          "recordId": "25f03d9a-cd8a-4ed9-aa75-63ba92ac05da",
+          "modelId": "557bc7b4-1280-4a93-ab03-a645a6a193cf",
+          "originalModelId": "d1598cf2-fb37-4440-abf6-541b3d0fdb80"
+        }
+      },
+      {
+        "id": "5319bcbe-257c-48e4-83e7-94dc7eebaba2",
+        "experimentId": "standalone-operation",
+        "operation": "zip-validation",
+        "observedAt": "2026-12-15T17:55:43.902Z",
+        "durationMs": 159.80000001192093,
+        "status": "measured",
+        "environment": {
+          "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "os": "Win32",
+          "backend": "webgl",
+          "hardwareConcurrency": 8,
+          "deviceMemoryGiB": 8,
+          "acceleration": "unknown; WebGL backend alone does not identify hardware vs software rendering",
+          "tensorflowVersion": "4.22.0",
+          "mobileNet": "@tensorflow-models/mobilenet 2.1.1 / V2 alpha 1.0"
+        },
+        "data": {
+          "archiveBytes": 621198
+        }
+      },
+      {
+        "id": "f3502a8c-8992-41c0-b8a5-4c348442db40",
+        "experimentId": "standalone-operation",
+        "operation": "indexeddb-read",
+        "observedAt": "2026-12-15T17:55:43.956Z",
+        "durationMs": 10.5,
+        "status": "measured",
+        "environment": {
+          "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "os": "Win32",
+          "backend": "webgl",
+          "hardwareConcurrency": 8,
+          "deviceMemoryGiB": 8,
+          "acceleration": "unknown; WebGL backend alone does not identify hardware vs software rendering",
+          "tensorflowVersion": "4.22.0",
+          "mobileNet": "@tensorflow-models/mobilenet 2.1.1 / V2 alpha 1.0"
+        },
+        "data": {
+          "recordId": "9882552e-4aad-4053-a970-a73443284d2b",
+          "bytes": 667834
+        }
+      },
+      {
+        "id": "bdedda2f-55b7-4b04-8827-d57317e4f264",
+        "experimentId": "standalone-operation",
+        "operation": "indexeddb-write-and-verify",
+        "observedAt": "2026-12-15T17:55:43.959Z",
+        "durationMs": 27.400000005960464,
+        "status": "measured",
+        "environment": {
+          "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "os": "Win32",
+          "backend": "webgl",
+          "hardwareConcurrency": 8,
+          "deviceMemoryGiB": 8,
+          "acceleration": "unknown; WebGL backend alone does not identify hardware vs software rendering",
+          "tensorflowVersion": "4.22.0",
+          "mobileNet": "@tensorflow-models/mobilenet 2.1.1 / V2 alpha 1.0"
+        },
+        "data": {
+          "recordId": "9882552e-4aad-4053-a970-a73443284d2b",
+          "bytes": 667834
+        }
+      },
+      {
+        "id": "4d018791-bd80-4252-8482-d12e5ba28825",
+        "experimentId": "standalone-operation",
+        "operation": "zip-import",
+        "observedAt": "2026-12-15T17:55:43.968Z",
+        "durationMs": 226,
+        "status": "measured",
+        "environment": {
+          "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "os": "Win32",
+          "backend": "webgl",
+          "hardwareConcurrency": 8,
+          "deviceMemoryGiB": 8,
+          "acceleration": "unknown; WebGL backend alone does not identify hardware vs software rendering",
+          "tensorflowVersion": "4.22.0",
+          "mobileNet": "@tensorflow-models/mobilenet 2.1.1 / V2 alpha 1.0"
+        },
+        "data": {
+          "recordId": "9882552e-4aad-4053-a970-a73443284d2b",
+          "originalModelId": "d1598cf2-fb37-4440-abf6-541b3d0fdb80",
+          "archiveBytes": 621198
+        }
+      },
+      {
+        "id": "b4f09cf5-a895-4b4a-a13b-78bf6d4090da",
+        "experimentId": "standalone-operation",
+        "operation": "indexeddb-read",
+        "observedAt": "2026-12-15T17:55:43.982Z",
+        "durationMs": 10,
+        "status": "measured",
+        "environment": {
+          "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "os": "Win32",
+          "backend": "webgl",
+          "hardwareConcurrency": 8,
+          "deviceMemoryGiB": 8,
+          "acceleration": "unknown; WebGL backend alone does not identify hardware vs software rendering",
+          "tensorflowVersion": "4.22.0",
+          "mobileNet": "@tensorflow-models/mobilenet 2.1.1 / V2 alpha 1.0"
+        },
+        "data": {
+          "recordId": "9882552e-4aad-4053-a970-a73443284d2b",
+          "bytes": 667834
+        }
+      },
+      {
+        "id": "d06b16e6-34ac-4154-9a33-e88fe6fcd2d4",
+        "experimentId": "standalone-operation",
+        "operation": "indexeddb-read",
+        "observedAt": "2026-12-15T17:55:44.025Z",
+        "durationMs": 38.400000005960464,
+        "status": "measured",
+        "environment": {
+          "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "os": "Win32",
+          "backend": "webgl",
+          "hardwareConcurrency": 8,
+          "deviceMemoryGiB": 8,
+          "acceleration": "unknown; WebGL backend alone does not identify hardware vs software rendering",
+          "tensorflowVersion": "4.22.0",
+          "mobileNet": "@tensorflow-models/mobilenet 2.1.1 / V2 alpha 1.0"
+        },
+        "data": {
+          "recordId": "9882552e-4aad-4053-a970-a73443284d2b",
+          "bytes": 667834
+        }
+      },
+      {
+        "id": "8f50e3e2-979f-40bf-bdfd-a6e7b9fe0bbb",
+        "experimentId": "standalone-operation",
+        "operation": "reconstruction",
+        "observedAt": "2026-12-15T17:55:44.060Z",
+        "durationMs": 26.799999982118607,
+        "status": "measured",
+        "environment": {
+          "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "os": "Win32",
+          "backend": "webgl",
+          "hardwareConcurrency": 8,
+          "deviceMemoryGiB": 8,
+          "acceleration": "unknown; WebGL backend alone does not identify hardware vs software rendering",
+          "tensorflowVersion": "4.22.0",
+          "mobileNet": "@tensorflow-models/mobilenet 2.1.1 / V2 alpha 1.0"
+        },
+        "data": {
+          "originalModelId": "d1598cf2-fb37-4440-abf6-541b3d0fdb80"
+        }
+      },
+      {
+        "id": "3ad25295-8ba6-4f25-9766-c87b5b2c9126",
+        "experimentId": "standalone-operation",
+        "operation": "restore-total",
+        "observedAt": "2026-12-15T17:55:44.066Z",
+        "durationMs": 79.59999999403954,
+        "status": "measured",
+        "environment": {
+          "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "os": "Win32",
+          "backend": "webgl",
+          "hardwareConcurrency": 8,
+          "deviceMemoryGiB": 8,
+          "acceleration": "unknown; WebGL backend alone does not identify hardware vs software rendering",
+          "tensorflowVersion": "4.22.0",
+          "mobileNet": "@tensorflow-models/mobilenet 2.1.1 / V2 alpha 1.0"
+        },
+        "data": {
+          "recordId": "9882552e-4aad-4053-a970-a73443284d2b",
+          "modelId": "48f641cb-a010-4f4d-b0a7-8ec2b0d2aefb",
+          "originalModelId": "d1598cf2-fb37-4440-abf6-541b3d0fdb80"
+        }
+      }
+    ],
+    "usage": {
+      "available": true,
+      "models": 1,
+      "artifactBytes": 13227,
+      "usage": 135935,
+      "quota": 10737554175,
+      "persistent": false
+    },
+    "legacyRecordSurvivedCompleteWorkflow": true,
+    "legacyCopyRemovedOnlyByExplicitTestCleanup": true
+  },
+  "standalone": {
+    "prediction": {
+      "backend": "webgl",
+      "scores": [
+        {
+          "classId": "e596a4d1-56df-4560-bf0e-80713b1beebb",
+          "index": 0,
+          "name": "Training fixture A",
+          "score": 0.9562321901321411
+        },
+        {
+          "classId": "4638c08d-6db6-4097-b8da-1b865e8d1895",
+          "index": 1,
+          "name": "Training fixture B",
+          "score": 0.032315175980329514
+        },
+        {
+          "classId": "6b400b35-ddf4-4ff8-842a-1eea7baffe4d",
+          "index": 2,
+          "name": "Training fixture C",
+          "score": 0.011452591978013515
+        }
+      ],
+      "tensorsBefore": 112,
+      "tensorsAfter": 112
+    },
+    "reactPresent": false,
+    "maxDifference": 0
+  },
+  "envelopeStandalone": {
+    "backend": "webgl",
+    "scores": [
+      {
+        "classId": "e596a4d1-56df-4560-bf0e-80713b1beebb",
+        "index": 0,
+        "name": "Training fixture A",
+        "score": 0.9562321901321411
+      },
+      {
+        "classId": "4638c08d-6db6-4097-b8da-1b865e8d1895",
+        "index": 1,
+        "name": "Training fixture B",
+        "score": 0.032315175980329514
+      },
+      {
+        "classId": "6b400b35-ddf4-4ff8-842a-1eea7baffe4d",
+        "index": 2,
+        "name": "Training fixture C",
+        "score": 0.011452591978013515
+      }
+    ],
+    "tensorsBefore": 112,
+    "tensorsAfter": 112,
+    "maxDifference": 0
+  }
+}

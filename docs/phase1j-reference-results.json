@@ -1,0 +1,230 @@
+{
+  "environment": "v24.24.0",
+  "scope": "Native JavaScript. UCI Iris numerical features only; no species fitting or standard accuracy/F1. Customer/blob cases are controlled synthetic data, not real customer acceptance.",
+  "results": [
+    {
+      "reference": "public-iris",
+      "rows": 150,
+      "features": [
+        "sepal_length",
+        "sepal_width",
+        "petal_length",
+        "petal_width"
+      ],
+      "config": {
+        "algorithm": "k-means",
+        "k": 3,
+        "initialization": "kmeans++",
+        "nInit": 5,
+        "maxIterations": 100,
+        "tolerance": 0.0001,
+        "seed": 42
+      },
+      "preparationMs": 3.5794999999998254,
+      "trainingMs": 399.1893,
+      "baselineK1Inertia": 600.0000000000005,
+      "inertia": 141.15417813388657,
+      "silhouette": {
+        "used": 150,
+        "population": 150,
+        "seed": 42,
+        "sampling": "All observations in the stated evaluation partition",
+        "effectiveClusters": 3,
+        "value": 0.46214947389312033,
+        "method": "exact",
+        "durationMs": 1.2312000000001717,
+        "warnings": []
+      },
+      "sizes": [
+        50,
+        56,
+        44
+      ],
+      "centroids": [
+        [
+          -1.0145789685148416,
+          0.8423067930806719,
+          -1.3048783542067126,
+          -1.2551286204516205
+        ],
+        [
+          -0.011395549720297379,
+          -0.8728850420445535,
+          0.37688422291543394,
+          0.31165354512211446
+        ],
+        [
+          1.16743407295633,
+          0.1537777886468446,
+          1.0031454824334343,
+          1.029632556721421
+        ]
+      ],
+      "converged": true,
+      "iterations": 5
+    },
+    {
+      "reference": "synthetic-separated",
+      "rows": 150,
+      "features": [
+        "x",
+        "y"
+      ],
+      "config": {
+        "algorithm": "k-means",
+        "k": 3,
+        "initialization": "kmeans++",
+        "nInit": 5,
+        "maxIterations": 100,
+        "tolerance": 0.0001,
+        "seed": 42
+      },
+      "preparationMs": 2.2765999999992346,
+      "trainingMs": 79.24129999999968,
+      "baselineK1Inertia": 299.9999999999999,
+      "inertia": 0.12882395392348603,
+      "silhouette": {
+        "used": 150,
+        "population": 150,
+        "seed": 42,
+        "sampling": "All observations in the stated evaluation partition",
+        "effectiveClusters": 3,
+        "value": 0.983245890951548,
+        "method": "exact",
+        "durationMs": 1.0873999999985244,
+        "warnings": []
+      },
+      "sizes": [
+        50,
+        50,
+        50
+      ],
+      "centroids": [
+        [
+          -0.0020432617574608473,
+          1.372447137944414
+        ],
+        [
+          -1.2234676585556472,
+          -0.9805469446891937
+        ],
+        [
+          1.2255109203131076,
+          -0.3919001932552202
+        ]
+      ],
+      "converged": true,
+      "iterations": 1
+    },
+    {
+      "reference": "synthetic-overlap",
+      "rows": 150,
+      "features": [
+        "x",
+        "y"
+      ],
+      "config": {
+        "algorithm": "k-means",
+        "k": 3,
+        "initialization": "kmeans++",
+        "nInit": 5,
+        "maxIterations": 100,
+        "tolerance": 0.0001,
+        "seed": 42
+      },
+      "preparationMs": 3.1147000000000844,
+      "trainingMs": 92.64429999999993,
+      "baselineK1Inertia": 299.99999999999994,
+      "inertia": 42.352594386843904,
+      "silhouette": {
+        "used": 150,
+        "population": 150,
+        "seed": 42,
+        "sampling": "All observations in the stated evaluation partition",
+        "effectiveClusters": 3,
+        "value": 0.665550725328781,
+        "method": "exact",
+        "durationMs": 0.34569999999985157,
+        "warnings": []
+      },
+      "sizes": [
+        50,
+        50,
+        50
+      ],
+      "centroids": [
+        [
+          -0.03707784273569302,
+          1.267811331556391
+        ],
+        [
+          1.1560229456027507,
+          -0.3581088264047416
+        ],
+        [
+          -1.1189451028670578,
+          -0.9097025051516494
+        ]
+      ],
+      "converged": true,
+      "iterations": 1
+    },
+    {
+      "reference": "synthetic-customers",
+      "rows": 150,
+      "features": [
+        "age",
+        "income",
+        "spending"
+      ],
+      "config": {
+        "algorithm": "k-means",
+        "k": 3,
+        "initialization": "kmeans++",
+        "nInit": 5,
+        "maxIterations": 100,
+        "tolerance": 0.0001,
+        "seed": 42
+      },
+      "preparationMs": 2.7443999999995867,
+      "trainingMs": 76.62179999999898,
+      "baselineK1Inertia": 449.99999999999994,
+      "inertia": 7.578139240642153,
+      "silhouette": {
+        "used": 150,
+        "population": 150,
+        "seed": 42,
+        "sampling": "All observations in the stated evaluation partition",
+        "effectiveClusters": 3,
+        "value": 0.88230451769212,
+        "method": "exact",
+        "durationMs": 5.46140000000014,
+        "warnings": []
+      },
+      "sizes": [
+        50,
+        50,
+        50
+      ],
+      "centroids": [
+        [
+          1.1693585462699492,
+          0.012472620426576313,
+          -1.3152845068974663
+        ],
+        [
+          -1.229665184174745,
+          -1.229811020219237,
+          1.0911517442653635
+        ],
+        [
+          0.06030663790479706,
+          1.2173383997926606,
+          0.2241327626321028
+        ]
+      ],
+      "converged": true,
+      "iterations": 1
+    }
+  ]
+}

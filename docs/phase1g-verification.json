@@ -1,0 +1,137 @@
+{
+  "recordedAt": "2026-12-15T21:15:30.104Z",
+  "baselineTests": 73,
+  "suites": {
+    "projects": 10,
+    "core": 13,
+    "dataset": 14,
+    "training": 11,
+    "evaluation": 10,
+    "inference": 7,
+    "persistence": 3,
+    "export": 2,
+    "benchmark": 3,
+    "tabular": 22
+  },
+  "totalPassed": 95,
+  "failed": 0,
+  "checks": {
+    "eslint": "passed",
+    "strictApplicationTypeScript": "passed via tsc -b",
+    "strictCoreTypeScript": "passed via test:core",
+    "productionBuild": "passed",
+    "productionUIAndDownloadedZIP": "passed without source imports",
+    "buildWarning": "Existing large TensorFlow-containing application bundle"
+  },
+  "mlSmoke": {
+    "backend": "CPU",
+    "iterations": 5,
+    "shape": [
+      1,
+      1280
+    ],
+    "finite": true,
+    "stableTensors": 108
+  },
+  "networkAudits": [
+    {
+      "mode": "tabular",
+      "requests": 362,
+      "nonReadRequests": 0,
+      "payloadRequests": 0,
+      "destinations": [
+        "127.0.0.1",
+        "tfhub.dev",
+        "www.kaggle.com",
+        "storage.googleapis.com"
+      ],
+      "externalDuringPrivatePhase": 0
+    },
+    {
+      "mode": "tabular benchmark",
+      "requests": 182,
+      "nonReadRequests": 0,
+      "payloadRequests": 0,
+      "destinations": [
+        "127.0.0.1",
+        "tfhub.dev",
+        "www.kaggle.com",
+        "storage.googleapis.com"
+      ],
+      "externalDuringPrivatePhase": 0
+    },
+    {
+      "mode": "production UI",
+      "requests": 12,
+      "nonReadRequests": 0,
+      "payloadRequests": 0,
+      "destinations": [
+        "127.0.0.1",
+        "tfhub.dev",
+        "www.kaggle.com",
+        "storage.googleapis.com"
+      ],
+      "externalDuringPrivatePhase": 0
+    },
+    {
+      "mode": "image architecture",
+      "requests": 590,
+      "nonReadRequests": 0,
+      "payloadRequests": 0,
+      "destinations": [
+        "127.0.0.1",
+        "tfhub.dev",
+        "www.kaggle.com",
+        "storage.googleapis.com",
+        "cdn.jsdelivr.net"
+      ],
+      "externalDuringPrivatePhase": 0
+    },
+    {
+      "mode": "image projects",
+      "requests": 522,
+      "nonReadRequests": 0,
+      "payloadRequests": 0,
+      "destinations": [
+        "127.0.0.1",
+        "tfhub.dev",
+        "www.kaggle.com",
+        "storage.googleapis.com"
+      ],
+      "externalDuringPrivatePhase": 0
+    },
+    {
+      "mode": "image UI / CPU",
+      "requests": 178,
+      "nonReadRequests": 0,
+      "payloadRequests": 0,
+      "destinations": [
+        "127.0.0.1",
+        "tfhub.dev",
+        "www.kaggle.com",
+        "storage.googleapis.com"
+      ],
+      "externalDuringPrivatePhase": 0
+    },
+    {
+      "mode": "image default",
+      "requests": 347,
+      "nonReadRequests": 0,
+      "payloadRequests": 0,
+      "destinations": [
+        "127.0.0.1",
+        "tfhub.dev",
+        "www.kaggle.com",
+        "storage.googleapis.com"
+      ],
+      "externalDuringPrivatePhase": 0
+    }
+  ],
+  "manualPending": [
+    "Target physical-device performance and ordinary full-browser close/reopen",
+    "Real mixed-feature Bank Marketing/Titanic acceptance",
+    "Wide/high-cardinality worst-case workloads",
+    "Earlier real TrashNet persistence, physical webcam and 500-image acceptance"
+  ],
+  "phase1HStarted": false
+}

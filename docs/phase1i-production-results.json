@@ -1,0 +1,18 @@
+{
+  "compiledUI": true,
+  "noSourceImports": true,
+  "models": [
+    {
+      "algorithm": "tfidf-naive-bayes",
+      "archiveBytes": 8374,
+      "maxDifference": 0,
+      "classEquivalent": true
+    },
+    {
+      "algorithm": "tfidf-logistic-regression",
+      "archiveBytes": 13885,
+      "maxDifference": 0,
+      "classEquivalent": true
+    }
+  ]
+}

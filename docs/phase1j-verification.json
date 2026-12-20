@@ -1,0 +1,124 @@
+{
+  "completedAtUTC": "2026-12-16T10:40:44.031095+00:00",
+  "environment": {
+    "node": "24.24.0",
+    "npm": "11.21.3",
+    "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "platform": "Windows, local development + compiled preview, isolated test profiles"
+  },
+  "baselineBeforeImplementation": {
+    "passed": 140,
+    "execution": "sequential",
+    "note": "An initial competing-CPU run exposed an existing autosave timing-sensitive assertion; unchanged sequential baseline passed."
+  },
+  "nativeSuites": [
+    {
+      "name": "core",
+      "passed": 13,
+      "failed": 0
+    },
+    {
+      "name": "projects",
+      "passed": 10,
+      "failed": 0
+    },
+    {
+      "name": "dataset",
+      "passed": 14,
+      "failed": 0
+    },
+    {
+      "name": "training",
+      "passed": 11,
+      "failed": 0
+    },
+    {
+      "name": "evaluation",
+      "passed": 10,
+      "failed": 0
+    },
+    {
+      "name": "persistence",
+      "passed": 3,
+      "failed": 0
+    },
+    {
+      "name": "export",
+      "passed": 2,
+      "failed": 0
+    },
+    {
+      "name": "benchmark",
+      "passed": 3,
+      "failed": 0
+    },
+    {
+      "name": "inference",
+      "passed": 7,
+      "failed": 0
+    },
+    {
+      "name": "tabular",
+      "passed": 22,
+      "failed": 0
+    },
+    {
+      "name": "regression",
+      "passed": 20,
+      "failed": 0
+    },
+    {
+      "name": "nlp",
+      "passed": 25,
+      "failed": 0
+    },
+    {
+      "name": "clustering",
+      "passed": 27,
+      "failed": 0
+    }
+  ],
+  "totalNativePassed": 167,
+  "newClusteringTests": 27,
+  "finalClusteringRerun": {
+    "passed": 27,
+    "failed": 0,
+    "after": "Nested artifact field validation hardening"
+  },
+  "compilerContracts": "test:core rerun passed after adding clustering label/target/evaluation/config/output negative checks",
+  "mlSmoke": "passed; five real MobileNet embeddings finite; stable tensor count 108",
+  "strictTypeScript": "passed",
+  "eslint": "passed",
+  "productionBuild": {
+    "status": "passed",
+    "advisory": "Existing main bundle exceeds 500 kB; no compilation failure"
+  },
+  "browserModesPassed": 21,
+  "browserFailuresFinal": 0,
+  "initialBrowserFailureRecord": "phase1j-initial-browser-attempts.json",
+  "browserResults": "phase1j-compatibility-results.json",
+  "clusteringWorkflow": "phase1j-browser-results.json",
+  "clusteringProduction": {
+    "compiledUI": true,
+    "noSourceImports": true,
+    "csvRows": 150,
+    "archiveBytes": 7574,
+    "standaloneMaxDifference": 0,
+    "clusterEquivalent": true
+  },
+  "clusteringBenchmarks": {
+    "cases": 8,
+    "predictionRoundTripMaxDifference": 0,
+    "allSameSavedModelClusterIDs": true
+  },
+  "fiveEngineIsolation": "passed, including actual trained/saved other structured engines and preserved image Blob",
+  "phase2Started": false,
+  "pendingManualAcceptance": [
+    "Target-device memory/performance and regular browser close/reopen",
+    "Real TrashNet and physical camera",
+    "Representative 500-image workload",
+    "Real Bank Marketing/mixed customer data",
+    "NLP language/Derja/French/Arabic coverage and default SMS logistic optimization review",
+    "Real unlabeled clustering interpretation and bias/quality assessment"
+  ]
+}

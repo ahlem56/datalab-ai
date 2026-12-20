@@ -1,0 +1,1176 @@
+{
+  "environment": "v24.24.0",
+  "scope": "Native JavaScript; fixed seed 42 grouped split; all rows belonging to conflicting normalized-text groups explicitly excluded, no majority relabeling; SMS is imbalanced. Not a target-device/Derja claim.",
+  "results": [
+    {
+      "reference": "sms",
+      "rows": 5574,
+      "excludedConflictRows": [],
+      "quality": {
+        "documents": 5574,
+        "classes": [
+          {
+            "label": "ham",
+            "count": 4827
+          },
+          {
+            "label": "spam",
+            "count": 747
+          }
+        ],
+        "empty": 0,
+        "missingLabels": 0,
+        "exactDuplicates": 403,
+        "normalizedDuplicates": 416,
+        "conflicts": 0,
+        "short": 25,
+        "averageLength": 80.47829207032652,
+        "minLength": 2,
+        "maxLength": 910,
+        "tokens": 110042,
+        "frequentTerms": [
+          [
+            ".",
+            10962
+          ],
+          [
+            "i",
+            2380
+          ],
+          [
+            "to",
+            2253
+          ],
+          [
+            "you",
+            2156
+          ],
+          [
+            ",",
+            1976
+          ],
+          [
+            "?",
+            1549
+          ],
+          [
+            "a",
+            1450
+          ],
+          [
+            "!",
+            1396
+          ],
+          [
+            "the",
+            1339
+          ],
+          [
+            "u",
+            1181
+          ],
+          [
+            "and",
+            980
+          ],
+          [
+            "&",
+            922
+          ],
+          [
+            "in",
+            903
+          ],
+          [
+            "is",
+            896
+          ],
+          [
+            "me",
+            807
+          ],
+          [
+            ";",
+            768
+          ],
+          [
+            "my",
+            766
+          ],
+          [
+            ":",
+            725
+          ],
+          [
+            "for",
+            711
+          ],
+          [
+            "your",
+            680
+          ],
+          [
+            "it",
+            651
+          ],
+          [
+            "of",
+            623
+          ],
+          [
+            "call",
+            593
+          ],
+          [
+            "have",
+            578
+          ],
+          [
+            "-",
+            567
+          ],
+          [
+            "on",
+            538
+          ],
+          [
+            "2",
+            531
+          ],
+          [
+            "that",
+            527
+          ],
+          [
+            ")",
+            499
+          ],
+          [
+            "now",
+            499
+          ]
+        ],
+        "warnings": [
+          "Exploratory statistics include imported data; model vocabulary/IDF fit only on training documents.",
+          "Exact/normalized duplicate checks cannot detect all paraphrases or semantic label leakage.",
+          "Severe imbalance: inspect minority recall and macro F1 against the majority baseline."
+        ]
+      },
+      "partitions": {
+        "train": 3902,
+        "validation": 836,
+        "test": 836
+      },
+      "algorithm": "tfidf-naive-bayes",
+      "config": {
+        "algorithm": "tfidf-naive-bayes",
+        "alpha": 1,
+        "prior": "empirical"
+      },
+      "vocabulary": 5000,
+      "nonzeros": 86553,
+      "preparationMs": 815.7792999999992,
+      "timings": {
+        "analysisMs": 170.4376000000002,
+        "cleaningMs": 336.02359999999953,
+        "vocabularyMs": 145.10879999999997,
+        "vectorizationMs": 163.95749999999953
+      },
+      "trainingMs": 356.85219999999936,
+      "validation": {
+        "accuracy": 0.9581339712918661,
+        "loss": 0.13645056621573604,
+        "correct": 801,
+        "incorrect": 35,
+        "total": 836,
+        "macroPrecision": 0.976943346508564,
+        "macroRecall": 0.84375,
+        "macroF1": 0.8956070028221073,
+        "weightedF1": 0.9547515232293597,
+        "perClass": [
+          {
+            "name": "ham",
+            "index": 0,
+            "classId": "class-0",
+            "truePositives": 724,
+            "falsePositives": 35,
+            "falseNegatives": 0,
+            "precision": 0.9538866930171278,
+            "recall": 1,
+            "f1": 0.9763991908293999,
+            "support": 724
+          },
+          {
+            "name": "spam",
+            "index": 1,
+            "classId": "class-1",
+            "truePositives": 77,
+            "falsePositives": 0,
+            "falseNegatives": 35,
+            "precision": 1,
+            "recall": 0.6875,
+            "f1": 0.8148148148148148,
+            "support": 112
+          }
+        ],
+        "warnings": []
+      },
+      "test": {
+        "accuracy": 0.9629186602870813,
+        "loss": 0.0898803742193542,
+        "correct": 805,
+        "incorrect": 31,
+        "total": 836,
+        "macroPrecision": 0.9794701986754967,
+        "macroRecall": 0.8616071428571428,
+        "macroF1": 0.9092090650803828,
+        "weightedF1": 0.9603292396783603,
+        "perClass": [
+          {
+            "name": "ham",
+            "index": 0,
+            "classId": "class-0",
+            "truePositives": 724,
+            "falsePositives": 31,
+            "falseNegatives": 0,
+            "precision": 0.9589403973509933,
+            "recall": 1,
+            "f1": 0.9790398918187965,
+            "support": 724
+          },
+          {
+            "name": "spam",
+            "index": 1,
+            "classId": "class-1",
+            "truePositives": 81,
+            "falsePositives": 0,
+            "falseNegatives": 31,
+            "precision": 1,
+            "recall": 0.7232142857142857,
+            "f1": 0.839378238341969,
+            "support": 112
+          }
+        ],
+        "warnings": []
+      },
+      "baseline": {
+        "accuracy": 0.8660287081339713,
+        "correct": 724,
+        "incorrect": 112,
+        "total": 836,
+        "macroPrecision": 0.43301435406698563,
+        "macroRecall": 0.5,
+        "macroF1": 0.4641025641025641,
+        "weightedF1": 0.8038522880628144,
+        "perClass": [
+          {
+            "name": "ham",
+            "index": 0,
+            "classId": "class-0",
+            "truePositives": 724,
+            "falsePositives": 112,
+            "falseNegatives": 0,
+            "precision": 0.8660287081339713,
+            "recall": 1,
+            "f1": 0.9282051282051282,
+            "support": 724
+          },
+          {
+            "name": "spam",
+            "index": 1,
+            "classId": "class-1",
+            "truePositives": 0,
+            "falsePositives": 0,
+            "falseNegatives": 112,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 112
+          }
+        ],
+        "warnings": [
+          "spam: no predicted positives; precision is defined as zero."
+        ]
+      }
+    },
+    {
+      "reference": "sms",
+      "rows": 5574,
+      "excludedConflictRows": [],
+      "quality": {
+        "documents": 5574,
+        "classes": [
+          {
+            "label": "ham",
+            "count": 4827
+          },
+          {
+            "label": "spam",
+            "count": 747
+          }
+        ],
+        "empty": 0,
+        "missingLabels": 0,
+        "exactDuplicates": 403,
+        "normalizedDuplicates": 416,
+        "conflicts": 0,
+        "short": 25,
+        "averageLength": 80.47829207032652,
+        "minLength": 2,
+        "maxLength": 910,
+        "tokens": 110042,
+        "frequentTerms": [
+          [
+            ".",
+            10962
+          ],
+          [
+            "i",
+            2380
+          ],
+          [
+            "to",
+            2253
+          ],
+          [
+            "you",
+            2156
+          ],
+          [
+            ",",
+            1976
+          ],
+          [
+            "?",
+            1549
+          ],
+          [
+            "a",
+            1450
+          ],
+          [
+            "!",
+            1396
+          ],
+          [
+            "the",
+            1339
+          ],
+          [
+            "u",
+            1181
+          ],
+          [
+            "and",
+            980
+          ],
+          [
+            "&",
+            922
+          ],
+          [
+            "in",
+            903
+          ],
+          [
+            "is",
+            896
+          ],
+          [
+            "me",
+            807
+          ],
+          [
+            ";",
+            768
+          ],
+          [
+            "my",
+            766
+          ],
+          [
+            ":",
+            725
+          ],
+          [
+            "for",
+            711
+          ],
+          [
+            "your",
+            680
+          ],
+          [
+            "it",
+            651
+          ],
+          [
+            "of",
+            623
+          ],
+          [
+            "call",
+            593
+          ],
+          [
+            "have",
+            578
+          ],
+          [
+            "-",
+            567
+          ],
+          [
+            "on",
+            538
+          ],
+          [
+            "2",
+            531
+          ],
+          [
+            "that",
+            527
+          ],
+          [
+            ")",
+            499
+          ],
+          [
+            "now",
+            499
+          ]
+        ],
+        "warnings": [
+          "Exploratory statistics include imported data; model vocabulary/IDF fit only on training documents.",
+          "Exact/normalized duplicate checks cannot detect all paraphrases or semantic label leakage.",
+          "Severe imbalance: inspect minority recall and macro F1 against the majority baseline."
+        ]
+      },
+      "partitions": {
+        "train": 3902,
+        "validation": 836,
+        "test": 836
+      },
+      "algorithm": "tfidf-logistic-regression",
+      "config": {
+        "algorithm": "tfidf-logistic-regression",
+        "learningRate": 0.5,
+        "maxIterations": 200,
+        "regularization": 0.001,
+        "tolerance": 1e-7
+      },
+      "vocabulary": 5000,
+      "nonzeros": 86553,
+      "preparationMs": 815.7792999999992,
+      "timings": {
+        "analysisMs": 170.4376000000002,
+        "cleaningMs": 336.02359999999953,
+        "vocabularyMs": 145.10879999999997,
+        "vectorizationMs": 163.95749999999953
+      },
+      "trainingMs": 2368.7148000000007,
+      "validation": {
+        "accuracy": 0.8660287081339713,
+        "loss": 0.30343028274644807,
+        "correct": 724,
+        "incorrect": 112,
+        "total": 836,
+        "macroPrecision": 0.43301435406698563,
+        "macroRecall": 0.5,
+        "macroF1": 0.4641025641025641,
+        "weightedF1": 0.8038522880628144,
+        "perClass": [
+          {
+            "name": "ham",
+            "index": 0,
+            "classId": "class-0",
+            "truePositives": 724,
+            "falsePositives": 112,
+            "falseNegatives": 0,
+            "precision": 0.8660287081339713,
+            "recall": 1,
+            "f1": 0.9282051282051282,
+            "support": 724
+          },
+          {
+            "name": "spam",
+            "index": 1,
+            "classId": "class-1",
+            "truePositives": 0,
+            "falsePositives": 0,
+            "falseNegatives": 112,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 112
+          }
+        ],
+        "warnings": [
+          "spam: no predicted positives; precision is defined as zero."
+        ]
+      },
+      "test": {
+        "accuracy": 0.8660287081339713,
+        "loss": 0.2960000330153543,
+        "correct": 724,
+        "incorrect": 112,
+        "total": 836,
+        "macroPrecision": 0.43301435406698563,
+        "macroRecall": 0.5,
+        "macroF1": 0.4641025641025641,
+        "weightedF1": 0.8038522880628144,
+        "perClass": [
+          {
+            "name": "ham",
+            "index": 0,
+            "classId": "class-0",
+            "truePositives": 724,
+            "falsePositives": 112,
+            "falseNegatives": 0,
+            "precision": 0.8660287081339713,
+            "recall": 1,
+            "f1": 0.9282051282051282,
+            "support": 724
+          },
+          {
+            "name": "spam",
+            "index": 1,
+            "classId": "class-1",
+            "truePositives": 0,
+            "falsePositives": 0,
+            "falseNegatives": 112,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 112
+          }
+        ],
+        "warnings": [
+          "spam: no predicted positives; precision is defined as zero."
+        ]
+      },
+      "baseline": {
+        "accuracy": 0.8660287081339713,
+        "correct": 724,
+        "incorrect": 112,
+        "total": 836,
+        "macroPrecision": 0.43301435406698563,
+        "macroRecall": 0.5,
+        "macroF1": 0.4641025641025641,
+        "weightedF1": 0.8038522880628144,
+        "perClass": [
+          {
+            "name": "ham",
+            "index": 0,
+            "classId": "class-0",
+            "truePositives": 724,
+            "falsePositives": 112,
+            "falseNegatives": 0,
+            "precision": 0.8660287081339713,
+            "recall": 1,
+            "f1": 0.9282051282051282,
+            "support": 724
+          },
+          {
+            "name": "spam",
+            "index": 1,
+            "classId": "class-1",
+            "truePositives": 0,
+            "falsePositives": 0,
+            "falseNegatives": 112,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 112
+          }
+        ],
+        "warnings": [
+          "spam: no predicted positives; precision is defined as zero."
+        ]
+      }
+    },
+    {
+      "reference": "sentiment",
+      "rows": 1000,
+      "excludedConflictRows": [],
+      "quality": {
+        "documents": 1000,
+        "classes": [
+          {
+            "label": "negative",
+            "count": 500
+          },
+          {
+            "label": "positive",
+            "count": 500
+          }
+        ],
+        "empty": 0,
+        "missingLabels": 0,
+        "exactDuplicates": 10,
+        "normalizedDuplicates": 13,
+        "conflicts": 0,
+        "short": 3,
+        "averageLength": 55.226,
+        "minLength": 11,
+        "maxLength": 149,
+        "tokens": 12032,
+        "frequentTerms": [
+          [
+            ".",
+            1079
+          ],
+          [
+            "the",
+            519
+          ],
+          [
+            "i",
+            322
+          ],
+          [
+            "and",
+            311
+          ],
+          [
+            ",",
+            293
+          ],
+          [
+            "it",
+            284
+          ],
+          [
+            "is",
+            243
+          ],
+          [
+            "a",
+            219
+          ],
+          [
+            "this",
+            208
+          ],
+          [
+            "to",
+            197
+          ],
+          [
+            "!",
+            167
+          ],
+          [
+            "phone",
+            165
+          ],
+          [
+            "my",
+            145
+          ],
+          [
+            "for",
+            121
+          ],
+          [
+            "of",
+            120
+          ],
+          [
+            "not",
+            117
+          ],
+          [
+            "with",
+            112
+          ],
+          [
+            "very",
+            104
+          ],
+          [
+            "great",
+            99
+          ],
+          [
+            "was",
+            90
+          ],
+          [
+            "on",
+            90
+          ],
+          [
+            "in",
+            88
+          ],
+          [
+            "that",
+            80
+          ],
+          [
+            "good",
+            77
+          ],
+          [
+            "-",
+            74
+          ],
+          [
+            "have",
+            73
+          ],
+          [
+            "you",
+            69
+          ],
+          [
+            "product",
+            55
+          ],
+          [
+            "quality",
+            49
+          ],
+          [
+            "had",
+            48
+          ]
+        ],
+        "warnings": [
+          "Exploratory statistics include imported data; model vocabulary/IDF fit only on training documents.",
+          "Exact/normalized duplicate checks cannot detect all paraphrases or semantic label leakage."
+        ]
+      },
+      "partitions": {
+        "train": 700,
+        "validation": 150,
+        "test": 150
+      },
+      "algorithm": "tfidf-naive-bayes",
+      "config": {
+        "algorithm": "tfidf-naive-bayes",
+        "alpha": 1,
+        "prior": "empirical"
+      },
+      "vocabulary": 1528,
+      "nonzeros": 10719,
+      "preparationMs": 107.17839999999887,
+      "timings": {
+        "analysisMs": 17.419200000000274,
+        "cleaningMs": 46.948999999998705,
+        "vocabularyMs": 18.2549999999992,
+        "vectorizationMs": 24.346799999999348
+      },
+      "trainingMs": 77.12840000000142,
+      "validation": {
+        "accuracy": 0.8066666666666666,
+        "loss": 0.4758241045788439,
+        "correct": 121,
+        "incorrect": 29,
+        "total": 150,
+        "macroPrecision": 0.8093615494978479,
+        "macroRecall": 0.8066666666666666,
+        "macroF1": 0.8062447107033095,
+        "weightedF1": 0.8062447107033096,
+        "perClass": [
+          {
+            "name": "negative",
+            "index": 0,
+            "classId": "class-0",
+            "truePositives": 57,
+            "falsePositives": 11,
+            "falseNegatives": 18,
+            "precision": 0.8382352941176471,
+            "recall": 0.76,
+            "f1": 0.7972027972027973,
+            "support": 75
+          },
+          {
+            "name": "positive",
+            "index": 1,
+            "classId": "class-1",
+            "truePositives": 64,
+            "falsePositives": 18,
+            "falseNegatives": 11,
+            "precision": 0.7804878048780488,
+            "recall": 0.8533333333333334,
+            "f1": 0.8152866242038218,
+            "support": 75
+          }
+        ],
+        "warnings": []
+      },
+      "test": {
+        "accuracy": 0.7933333333333333,
+        "loss": 0.4840419942418053,
+        "correct": 119,
+        "incorrect": 31,
+        "total": 150,
+        "macroPrecision": 0.7933854907539117,
+        "macroRecall": 0.7933333333333333,
+        "macroF1": 0.7933241477398996,
+        "weightedF1": 0.7933241477398995,
+        "perClass": [
+          {
+            "name": "negative",
+            "index": 0,
+            "classId": "class-0",
+            "truePositives": 59,
+            "falsePositives": 15,
+            "falseNegatives": 16,
+            "precision": 0.7972972972972973,
+            "recall": 0.7866666666666666,
+            "f1": 0.7919463087248321,
+            "support": 75
+          },
+          {
+            "name": "positive",
+            "index": 1,
+            "classId": "class-1",
+            "truePositives": 60,
+            "falsePositives": 16,
+            "falseNegatives": 15,
+            "precision": 0.7894736842105263,
+            "recall": 0.8,
+            "f1": 0.794701986754967,
+            "support": 75
+          }
+        ],
+        "warnings": []
+      },
+      "baseline": {
+        "accuracy": 0.5,
+        "correct": 75,
+        "incorrect": 75,
+        "total": 150,
+        "macroPrecision": 0.25,
+        "macroRecall": 0.5,
+        "macroF1": 0.3333333333333333,
+        "weightedF1": 0.3333333333333333,
+        "perClass": [
+          {
+            "name": "negative",
+            "index": 0,
+            "classId": "class-0",
+            "truePositives": 75,
+            "falsePositives": 75,
+            "falseNegatives": 0,
+            "precision": 0.5,
+            "recall": 1,
+            "f1": 0.6666666666666666,
+            "support": 75
+          },
+          {
+            "name": "positive",
+            "index": 1,
+            "classId": "class-1",
+            "truePositives": 0,
+            "falsePositives": 0,
+            "falseNegatives": 75,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 75
+          }
+        ],
+        "warnings": [
+          "positive: no predicted positives; precision is defined as zero."
+        ]
+      }
+    },
+    {
+      "reference": "sentiment",
+      "rows": 1000,
+      "excludedConflictRows": [],
+      "quality": {
+        "documents": 1000,
+        "classes": [
+          {
+            "label": "negative",
+            "count": 500
+          },
+          {
+            "label": "positive",
+            "count": 500
+          }
+        ],
+        "empty": 0,
+        "missingLabels": 0,
+        "exactDuplicates": 10,
+        "normalizedDuplicates": 13,
+        "conflicts": 0,
+        "short": 3,
+        "averageLength": 55.226,
+        "minLength": 11,
+        "maxLength": 149,
+        "tokens": 12032,
+        "frequentTerms": [
+          [
+            ".",
+            1079
+          ],
+          [
+            "the",
+            519
+          ],
+          [
+            "i",
+            322
+          ],
+          [
+            "and",
+            311
+          ],
+          [
+            ",",
+            293
+          ],
+          [
+            "it",
+            284
+          ],
+          [
+            "is",
+            243
+          ],
+          [
+            "a",
+            219
+          ],
+          [
+            "this",
+            208
+          ],
+          [
+            "to",
+            197
+          ],
+          [
+            "!",
+            167
+          ],
+          [
+            "phone",
+            165
+          ],
+          [
+            "my",
+            145
+          ],
+          [
+            "for",
+            121
+          ],
+          [
+            "of",
+            120
+          ],
+          [
+            "not",
+            117
+          ],
+          [
+            "with",
+            112
+          ],
+          [
+            "very",
+            104
+          ],
+          [
+            "great",
+            99
+          ],
+          [
+            "was",
+            90
+          ],
+          [
+            "on",
+            90
+          ],
+          [
+            "in",
+            88
+          ],
+          [
+            "that",
+            80
+          ],
+          [
+            "good",
+            77
+          ],
+          [
+            "-",
+            74
+          ],
+          [
+            "have",
+            73
+          ],
+          [
+            "you",
+            69
+          ],
+          [
+            "product",
+            55
+          ],
+          [
+            "quality",
+            49
+          ],
+          [
+            "had",
+            48
+          ]
+        ],
+        "warnings": [
+          "Exploratory statistics include imported data; model vocabulary/IDF fit only on training documents.",
+          "Exact/normalized duplicate checks cannot detect all paraphrases or semantic label leakage."
+        ]
+      },
+      "partitions": {
+        "train": 700,
+        "validation": 150,
+        "test": 150
+      },
+      "algorithm": "tfidf-logistic-regression",
+      "config": {
+        "algorithm": "tfidf-logistic-regression",
+        "learningRate": 0.5,
+        "maxIterations": 200,
+        "regularization": 0.001,
+        "tolerance": 1e-7
+      },
+      "vocabulary": 1528,
+      "nonzeros": 10719,
+      "preparationMs": 107.17839999999887,
+      "timings": {
+        "analysisMs": 17.419200000000274,
+        "cleaningMs": 46.948999999998705,
+        "vocabularyMs": 18.2549999999992,
+        "vectorizationMs": 24.346799999999348
+      },
+      "trainingMs": 742.8274999999994,
+      "validation": {
+        "accuracy": 0.7666666666666667,
+        "loss": 0.5766205503541574,
+        "correct": 115,
+        "incorrect": 35,
+        "total": 150,
+        "macroPrecision": 0.767094017094017,
+        "macroRecall": 0.7666666666666666,
+        "macroF1": 0.7665732959850606,
+        "weightedF1": 0.7665732959850606,
+        "perClass": [
+          {
+            "name": "negative",
+            "index": 0,
+            "classId": "class-0",
+            "truePositives": 59,
+            "falsePositives": 19,
+            "falseNegatives": 16,
+            "precision": 0.7564102564102564,
+            "recall": 0.7866666666666666,
+            "f1": 0.7712418300653594,
+            "support": 75
+          },
+          {
+            "name": "positive",
+            "index": 1,
+            "classId": "class-1",
+            "truePositives": 56,
+            "falsePositives": 16,
+            "falseNegatives": 19,
+            "precision": 0.7777777777777778,
+            "recall": 0.7466666666666667,
+            "f1": 0.761904761904762,
+            "support": 75
+          }
+        ],
+        "warnings": []
+      },
+      "test": {
+        "accuracy": 0.7933333333333333,
+        "loss": 0.565455893566922,
+        "correct": 119,
+        "incorrect": 31,
+        "total": 150,
+        "macroPrecision": 0.7976190476190477,
+        "macroRecall": 0.7933333333333333,
+        "macroF1": 0.7925866452562558,
+        "weightedF1": 0.7925866452562557,
+        "perClass": [
+          {
+            "name": "negative",
+            "index": 0,
+            "classId": "class-0",
+            "truePositives": 64,
+            "falsePositives": 20,
+            "falseNegatives": 11,
+            "precision": 0.7619047619047619,
+            "recall": 0.8533333333333334,
+            "f1": 0.8050314465408804,
+            "support": 75
+          },
+          {
+            "name": "positive",
+            "index": 1,
+            "classId": "class-1",
+            "truePositives": 55,
+            "falsePositives": 11,
+            "falseNegatives": 20,
+            "precision": 0.8333333333333334,
+            "recall": 0.7333333333333333,
+            "f1": 0.7801418439716311,
+            "support": 75
+          }
+        ],
+        "warnings": []
+      },
+      "baseline": {
+        "accuracy": 0.5,
+        "correct": 75,
+        "incorrect": 75,
+        "total": 150,
+        "macroPrecision": 0.25,
+        "macroRecall": 0.5,
+        "macroF1": 0.3333333333333333,
+        "weightedF1": 0.3333333333333333,
+        "perClass": [
+          {
+            "name": "negative",
+            "index": 0,
+            "classId": "class-0",
+            "truePositives": 75,
+            "falsePositives": 75,
+            "falseNegatives": 0,
+            "precision": 0.5,
+            "recall": 1,
+            "f1": 0.6666666666666666,
+            "support": 75
+          },
+          {
+            "name": "positive",
+            "index": 1,
+            "classId": "class-1",
+            "truePositives": 0,
+            "falsePositives": 0,
+            "falseNegatives": 75,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 75
+          }
+        ],
+        "warnings": [
+          "positive: no predicted positives; precision is defined as zero."
+        ]
+      }
+    }
+  ]
+}

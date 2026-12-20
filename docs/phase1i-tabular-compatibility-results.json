@@ -1,0 +1,691 @@
+{
+  "beforeReload": {
+    "outcomes": [
+      {
+        "name": "Iris",
+        "rows": 150,
+        "train": 102,
+        "validation": {
+          "accuracy": 0.9166666666666666,
+          "loss": 0.2081417474778997,
+          "correct": 22,
+          "incorrect": 2,
+          "total": 24,
+          "macroPrecision": 0.9166666666666666,
+          "macroRecall": 0.9166666666666666,
+          "macroF1": 0.9166666666666666,
+          "weightedF1": 0.9166666666666666,
+          "perClass": [
+            {
+              "name": "Iris-setosa",
+              "index": 0,
+              "classId": "class-0",
+              "truePositives": 8,
+              "falsePositives": 0,
+              "falseNegatives": 0,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1,
+              "support": 8
+            },
+            {
+              "name": "Iris-versicolor",
+              "index": 1,
+              "classId": "class-1",
+              "truePositives": 7,
+              "falsePositives": 1,
+              "falseNegatives": 1,
+              "precision": 0.875,
+              "recall": 0.875,
+              "f1": 0.875,
+              "support": 8
+            },
+            {
+              "name": "Iris-virginica",
+              "index": 2,
+              "classId": "class-2",
+              "truePositives": 7,
+              "falsePositives": 1,
+              "falseNegatives": 1,
+              "precision": 0.875,
+              "recall": 0.875,
+              "f1": 0.875,
+              "support": 8
+            }
+          ],
+          "warnings": [
+            "Iris-setosa: fewer than 10 test samples; interpret metrics cautiously.",
+            "Iris-versicolor: fewer than 10 test samples; interpret metrics cautiously.",
+            "Iris-virginica: fewer than 10 test samples; interpret metrics cautiously."
+          ]
+        },
+        "evaluation": {
+          "accuracy": 1,
+          "loss": 0.09331083121743494,
+          "correct": 24,
+          "incorrect": 0,
+          "total": 24,
+          "macroPrecision": 1,
+          "macroRecall": 1,
+          "macroF1": 1,
+          "weightedF1": 1,
+          "perClass": [
+            {
+              "name": "Iris-setosa",
+              "index": 0,
+              "classId": "class-0",
+              "truePositives": 8,
+              "falsePositives": 0,
+              "falseNegatives": 0,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1,
+              "support": 8
+            },
+            {
+              "name": "Iris-versicolor",
+              "index": 1,
+              "classId": "class-1",
+              "truePositives": 8,
+              "falsePositives": 0,
+              "falseNegatives": 0,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1,
+              "support": 8
+            },
+            {
+              "name": "Iris-virginica",
+              "index": 2,
+              "classId": "class-2",
+              "truePositives": 8,
+              "falsePositives": 0,
+              "falseNegatives": 0,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1,
+              "support": 8
+            }
+          ],
+          "warnings": [
+            "Iris-setosa: fewer than 10 test samples; interpret metrics cautiously.",
+            "Iris-versicolor: fewer than 10 test samples; interpret metrics cautiously.",
+            "Iris-virginica: fewer than 10 test samples; interpret metrics cautiously."
+          ]
+        },
+        "baseline": 0.3333333333333333,
+        "uiHeartbeats": 35,
+        "worker": true,
+        "runId": "0eaa1aad-99da-47bd-a97d-90344243cc4f",
+        "projectId": "97cf1956-e776-4932-8a3f-c2a4540d8114"
+      },
+      {
+        "name": "Iris",
+        "algorithm": "decision-tree",
+        "statistics": {
+          "nodes": 11,
+          "leaves": 6,
+          "depth": 5
+        },
+        "validation": {
+          "accuracy": 0.875,
+          "loss": 2.0147620438697955,
+          "correct": 21,
+          "incorrect": 3,
+          "total": 24,
+          "macroPrecision": 0.8783068783068783,
+          "macroRecall": 0.875,
+          "macroF1": 0.8745098039215686,
+          "weightedF1": 0.8745098039215686,
+          "perClass": [
+            {
+              "name": "Iris-setosa",
+              "index": 0,
+              "classId": "class-0",
+              "truePositives": 8,
+              "falsePositives": 0,
+              "falseNegatives": 0,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1,
+              "support": 8
+            },
+            {
+              "name": "Iris-versicolor",
+              "index": 1,
+              "classId": "class-1",
+              "truePositives": 7,
+              "falsePositives": 2,
+              "falseNegatives": 1,
+              "precision": 0.7777777777777778,
+              "recall": 0.875,
+              "f1": 0.823529411764706,
+              "support": 8
+            },
+            {
+              "name": "Iris-virginica",
+              "index": 2,
+              "classId": "class-2",
+              "truePositives": 6,
+              "falsePositives": 1,
+              "falseNegatives": 2,
+              "precision": 0.8571428571428571,
+              "recall": 0.75,
+              "f1": 0.7999999999999999,
+              "support": 8
+            }
+          ],
+          "warnings": [
+            "Iris-setosa: fewer than 10 test samples; interpret metrics cautiously.",
+            "Iris-versicolor: fewer than 10 test samples; interpret metrics cautiously.",
+            "Iris-virginica: fewer than 10 test samples; interpret metrics cautiously."
+          ]
+        },
+        "evaluation": {
+          "accuracy": 1,
+          "loss": 1.0000000494736474e-7,
+          "correct": 24,
+          "incorrect": 0,
+          "total": 24,
+          "macroPrecision": 1,
+          "macroRecall": 1,
+          "macroF1": 1,
+          "weightedF1": 1,
+          "perClass": [
+            {
+              "name": "Iris-setosa",
+              "index": 0,
+              "classId": "class-0",
+              "truePositives": 8,
+              "falsePositives": 0,
+              "falseNegatives": 0,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1,
+              "support": 8
+            },
+            {
+              "name": "Iris-versicolor",
+              "index": 1,
+              "classId": "class-1",
+              "truePositives": 8,
+              "falsePositives": 0,
+              "falseNegatives": 0,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1,
+              "support": 8
+            },
+            {
+              "name": "Iris-virginica",
+              "index": 2,
+              "classId": "class-2",
+              "truePositives": 8,
+              "falsePositives": 0,
+              "falseNegatives": 0,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1,
+              "support": 8
+            }
+          ],
+          "warnings": [
+            "Iris-setosa: fewer than 10 test samples; interpret metrics cautiously.",
+            "Iris-versicolor: fewer than 10 test samples; interpret metrics cautiously.",
+            "Iris-virginica: fewer than 10 test samples; interpret metrics cautiously."
+          ]
+        },
+        "baseline": 0.3333333333333333,
+        "exploratory": true
+      },
+      {
+        "name": "Iris",
+        "algorithm": "random-forest",
+        "statistics": {
+          "nodes": 220,
+          "leaves": 120,
+          "depth": 6
+        },
+        "validation": {
+          "accuracy": 0.875,
+          "loss": 0.3084744273277889,
+          "correct": 21,
+          "incorrect": 3,
+          "total": 24,
+          "macroPrecision": 0.8783068783068783,
+          "macroRecall": 0.875,
+          "macroF1": 0.8745098039215686,
+          "weightedF1": 0.8745098039215686,
+          "perClass": [
+            {
+              "name": "Iris-setosa",
+              "index": 0,
+              "classId": "class-0",
+              "truePositives": 8,
+              "falsePositives": 0,
+              "falseNegatives": 0,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1,
+              "support": 8
+            },
+            {
+              "name": "Iris-versicolor",
+              "index": 1,
+              "classId": "class-1",
+              "truePositives": 7,
+              "falsePositives": 2,
+              "falseNegatives": 1,
+              "precision": 0.7777777777777778,
+              "recall": 0.875,
+              "f1": 0.823529411764706,
+              "support": 8
+            },
+            {
+              "name": "Iris-virginica",
+              "index": 2,
+              "classId": "class-2",
+              "truePositives": 6,
+              "falsePositives": 1,
+              "falseNegatives": 2,
+              "precision": 0.8571428571428571,
+              "recall": 0.75,
+              "f1": 0.7999999999999999,
+              "support": 8
+            }
+          ],
+          "warnings": [
+            "Iris-setosa: fewer than 10 test samples; interpret metrics cautiously.",
+            "Iris-versicolor: fewer than 10 test samples; interpret metrics cautiously.",
+            "Iris-virginica: fewer than 10 test samples; interpret metrics cautiously."
+          ]
+        },
+        "evaluation": {
+          "accuracy": 0.9583333333333334,
+          "loss": 0.09911723141362094,
+          "correct": 23,
+          "incorrect": 1,
+          "total": 24,
+          "macroPrecision": 0.9629629629629629,
+          "macroRecall": 0.9583333333333334,
+          "macroF1": 0.9581699346405229,
+          "weightedF1": 0.9581699346405229,
+          "perClass": [
+            {
+              "name": "Iris-setosa",
+              "index": 0,
+              "classId": "class-0",
+              "truePositives": 8,
+              "falsePositives": 0,
+              "falseNegatives": 0,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1,
+              "support": 8
+            },
+            {
+              "name": "Iris-versicolor",
+              "index": 1,
+              "classId": "class-1",
+              "truePositives": 8,
+              "falsePositives": 1,
+              "falseNegatives": 0,
+              "precision": 0.8888888888888888,
+              "recall": 1,
+              "f1": 0.9411764705882353,
+              "support": 8
+            },
+            {
+              "name": "Iris-virginica",
+              "index": 2,
+              "classId": "class-2",
+              "truePositives": 7,
+              "falsePositives": 0,
+              "falseNegatives": 1,
+              "precision": 1,
+              "recall": 0.875,
+              "f1": 0.9333333333333333,
+              "support": 8
+            }
+          ],
+          "warnings": [
+            "Iris-setosa: fewer than 10 test samples; interpret metrics cautiously.",
+            "Iris-versicolor: fewer than 10 test samples; interpret metrics cautiously.",
+            "Iris-virginica: fewer than 10 test samples; interpret metrics cautiously."
+          ]
+        },
+        "baseline": 0.3333333333333333,
+        "exploratory": true
+      },
+      {
+        "name": "Mixed binary",
+        "rows": 150,
+        "train": 104,
+        "validation": {
+          "accuracy": 0.875,
+          "loss": 0.20475566249494973,
+          "correct": 21,
+          "incorrect": 3,
+          "total": 24,
+          "macroPrecision": 0.9117647058823529,
+          "macroRecall": 0.85,
+          "macroF1": 0.8633776091081593,
+          "weightedF1": 0.8700189753320683,
+          "perClass": [
+            {
+              "name": "no",
+              "index": 0,
+              "classId": "class-0",
+              "truePositives": 14,
+              "falsePositives": 3,
+              "falseNegatives": 0,
+              "precision": 0.8235294117647058,
+              "recall": 1,
+              "f1": 0.9032258064516129,
+              "support": 14
+            },
+            {
+              "name": "yes",
+              "index": 1,
+              "classId": "class-1",
+              "truePositives": 7,
+              "falsePositives": 0,
+              "falseNegatives": 3,
+              "precision": 1,
+              "recall": 0.7,
+              "f1": 0.8235294117647058,
+              "support": 10
+            }
+          ],
+          "warnings": []
+        },
+        "evaluation": {
+          "accuracy": 0.8636363636363636,
+          "loss": 0.24736390649078374,
+          "correct": 19,
+          "incorrect": 3,
+          "total": 22,
+          "macroPrecision": 0.8660714285714286,
+          "macroRecall": 0.8504273504273505,
+          "macroF1": 0.8562091503267975,
+          "weightedF1": 0.8621509209744506,
+          "perClass": [
+            {
+              "name": "no",
+              "index": 0,
+              "classId": "class-0",
+              "truePositives": 12,
+              "falsePositives": 2,
+              "falseNegatives": 1,
+              "precision": 0.8571428571428571,
+              "recall": 0.9230769230769231,
+              "f1": 0.888888888888889,
+              "support": 13
+            },
+            {
+              "name": "yes",
+              "index": 1,
+              "classId": "class-1",
+              "truePositives": 7,
+              "falsePositives": 1,
+              "falseNegatives": 2,
+              "precision": 0.875,
+              "recall": 0.7777777777777778,
+              "f1": 0.823529411764706,
+              "support": 9
+            }
+          ],
+          "warnings": [
+            "yes: fewer than 10 test samples; interpret metrics cautiously."
+          ]
+        },
+        "baseline": 0.5909090909090909,
+        "uiHeartbeats": 37,
+        "worker": true,
+        "runId": "c828c7b7-15e5-42ed-8beb-0831bd108175",
+        "projectId": "9c5e1fc5-848d-4f6b-b4df-4fd3866b7d85"
+      },
+      {
+        "name": "Mixed binary",
+        "algorithm": "decision-tree",
+        "statistics": {
+          "nodes": 9,
+          "leaves": 5,
+          "depth": 4
+        },
+        "validation": {
+          "accuracy": 1,
+          "loss": 1.0000000494736474e-7,
+          "correct": 24,
+          "incorrect": 0,
+          "total": 24,
+          "macroPrecision": 1,
+          "macroRecall": 1,
+          "macroF1": 1,
+          "weightedF1": 1,
+          "perClass": [
+            {
+              "name": "no",
+              "index": 0,
+              "classId": "class-0",
+              "truePositives": 14,
+              "falsePositives": 0,
+              "falseNegatives": 0,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1,
+              "support": 14
+            },
+            {
+              "name": "yes",
+              "index": 1,
+              "classId": "class-1",
+              "truePositives": 10,
+              "falsePositives": 0,
+              "falseNegatives": 0,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1,
+              "support": 10
+            }
+          ],
+          "warnings": []
+        },
+        "evaluation": {
+          "accuracy": 0.9545454545454546,
+          "loss": 0.7326408068617464,
+          "correct": 21,
+          "incorrect": 1,
+          "total": 22,
+          "macroPrecision": 0.95,
+          "macroRecall": 0.9615384615384616,
+          "macroF1": 0.9536842105263159,
+          "weightedF1": 0.9548325358851675,
+          "perClass": [
+            {
+              "name": "no",
+              "index": 0,
+              "classId": "class-0",
+              "truePositives": 12,
+              "falsePositives": 0,
+              "falseNegatives": 1,
+              "precision": 1,
+              "recall": 0.9230769230769231,
+              "f1": 0.9600000000000001,
+              "support": 13
+            },
+            {
+              "name": "yes",
+              "index": 1,
+              "classId": "class-1",
+              "truePositives": 9,
+              "falsePositives": 1,
+              "falseNegatives": 0,
+              "precision": 0.9,
+              "recall": 1,
+              "f1": 0.9473684210526316,
+              "support": 9
+            }
+          ],
+          "warnings": [
+            "yes: fewer than 10 test samples; interpret metrics cautiously."
+          ]
+        },
+        "baseline": 0.5909090909090909,
+        "exploratory": true
+      },
+      {
+        "name": "Mixed binary",
+        "algorithm": "random-forest",
+        "statistics": {
+          "nodes": 254,
+          "leaves": 137,
+          "depth": 6
+        },
+        "validation": {
+          "accuracy": 1,
+          "loss": 0.18219456841533585,
+          "correct": 24,
+          "incorrect": 0,
+          "total": 24,
+          "macroPrecision": 1,
+          "macroRecall": 1,
+          "macroF1": 1,
+          "weightedF1": 1,
+          "perClass": [
+            {
+              "name": "no",
+              "index": 0,
+              "classId": "class-0",
+              "truePositives": 14,
+              "falsePositives": 0,
+              "falseNegatives": 0,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1,
+              "support": 14
+            },
+            {
+              "name": "yes",
+              "index": 1,
+              "classId": "class-1",
+              "truePositives": 10,
+              "falsePositives": 0,
+              "falseNegatives": 0,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1,
+              "support": 10
+            }
+          ],
+          "warnings": []
+        },
+        "evaluation": {
+          "accuracy": 0.9545454545454546,
+          "loss": 0.18713854191365875,
+          "correct": 21,
+          "incorrect": 1,
+          "total": 22,
+          "macroPrecision": 0.95,
+          "macroRecall": 0.9615384615384616,
+          "macroF1": 0.9536842105263159,
+          "weightedF1": 0.9548325358851675,
+          "perClass": [
+            {
+              "name": "no",
+              "index": 0,
+              "classId": "class-0",
+              "truePositives": 12,
+              "falsePositives": 0,
+              "falseNegatives": 1,
+              "precision": 1,
+              "recall": 0.9230769230769231,
+              "f1": 0.9600000000000001,
+              "support": 13
+            },
+            {
+              "name": "yes",
+              "index": 1,
+              "classId": "class-1",
+              "truePositives": 9,
+              "falsePositives": 1,
+              "falseNegatives": 0,
+              "precision": 0.9,
+              "recall": 1,
+              "f1": 0.9473684210526316,
+              "support": 9
+            }
+          ],
+          "warnings": [
+            "yes: fewer than 10 test samples; interpret metrics cautiously."
+          ]
+        },
+        "baseline": 0.5909090909090909,
+        "exploratory": true
+      }
+    ],
+    "primaryProjectId": "97cf1956-e776-4932-8a3f-c2a4540d8114"
+  },
+  "afterReload": {
+    "originalCSVRestored": true,
+    "exactPartitionsAndFittedState": true,
+    "historyRestored": true,
+    "lazyModels": true,
+    "reloadMaxDifference": 0,
+    "zipMaxDifference": 0,
+    "classEquivalent": true,
+    "noRetraining": true
+  },
+  "recovery": {
+    "imageTabularIsolation": true,
+    "repeatedSwitching": true,
+    "originalCSVAndImageRetained": true,
+    "duplicateDeleteSharedModelSafe": true,
+    "malformedCSVPreservedCommittedData": true,
+    "unknownCategoryWarning": true,
+    "cancelledWorkerTerminated": true,
+    "workersTerminated": 2,
+    "priorModelSurvivedCancellation": true,
+    "automaticSaveFailureRecoverable": true,
+    "unsavedWeightsBlockSwitch": true,
+    "quotaRollback": true,
+    "incompatibleArchiveRejectedBeforeAllocation": true
+  },
+  "standalone": {
+    "index": 0,
+    "label": "Iris-setosa",
+    "scores": [
+      0.9892183829069189,
+      0.010780918855172121,
+      6.982379089144208e-7
+    ],
+    "warnings": [],
+    "maxDifference": 0
+  },
+  "portable": [
+    {
+      "name": "Iris",
+      "algorithm": "decision-tree",
+      "maxDifference": 0,
+      "classEquivalent": true
+    },
+    {
+      "name": "Iris",
+      "algorithm": "random-forest",
+      "maxDifference": 0,
+      "classEquivalent": true
+    },
+    {
+      "name": "Mixed binary",
+      "algorithm": "decision-tree",
+      "maxDifference": 0,
+      "classEquivalent": true
+    },
+    {
+      "name": "Mixed binary",
+      "algorithm": "random-forest",
+      "maxDifference": 0,
+      "classEquivalent": true
+    }
+  ]
+}

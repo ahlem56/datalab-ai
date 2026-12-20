@@ -1,0 +1,6 @@
+.inference-prototype .drop-area { padding: 20px; border: 2px dashed #8198a7; border-radius: 6px; }
+.inference-prototype video { display: block; width: 100%; max-width: 560px; max-height: 360px; margin-top: 15px; background: #e4ecef; }
+.inference-prototype .score-list { padding: 0; list-style: none; }
+.inference-prototype .score-list li { display: grid; grid-template-columns: minmax(160px,1fr) 2fr; align-items: center; gap: 20px; margin: 12px 0; }
+.inference-prototype meter { width: 100%; }
+.inference-prototype input[type=range] { width: 100%; }

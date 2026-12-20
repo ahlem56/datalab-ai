@@ -4,3 +4,72 @@ button, input { font: inherit; }
 button { cursor: pointer; padding: .7rem 1rem; border: 0; border-radius: 6px; background: #126b68; color: white; }
 button:disabled { opacity: .5; cursor: default; }
 button:focus-visible, input:focus-visible { outline: 3px solid #278aca; outline-offset: 4px; }
+
+/* Shared preliminary UI polish; all engine controls keep their existing behavior. */
+:root { color: #233348; background: #f5f7fb; line-height: 1.5; }
+body { min-width: 320px; }
+button, input, select, textarea { font: inherit; }
+button { min-height: 42px; border: 1px solid transparent; border-radius: 9px; font-weight: 600; background: #175c55; transition: background .15s; }
+button:hover:not(:disabled) { background: #10463f; }
+button:disabled { cursor: not-allowed; }
+:where(button,input,select,textarea,summary,a):focus-visible { outline: 3px solid #3677c9; outline-offset: 3px; }
+main { width: 100%; max-width: 1180px; padding: 28px 24px; }
+h1, h2, h3 { color: #182d42; letter-spacing: -.025em; }
+p { max-width: 85ch; }
+main > p, .page-intro { color: #526177; }
+section, .my-projects > form, .my-projects > article { border: 1px solid #dfe5ee; border-radius: 14px; background: #fff; padding: 24px; margin-bottom: 20px; box-shadow: 0 2px 8px #18314b04; }
+fieldset { min-width: 0; border: 0; padding: 0; margin: 0; }
+label { display: inline-flex; flex-direction: column; vertical-align: top; gap: 6px; margin: 8px 16px 14px 0; max-width: 100%; font-size: .9rem; font-weight: 600; color: #394c61; }
+label:has(> input[type=checkbox]) { flex-direction: row; align-items: center; }
+input:not([type=checkbox]):not([type=radio]), select, textarea { min-height: 42px; border: 1px solid #bfccdb; border-radius: 8px; padding: 9px 11px; background: #fff; color: #233348; max-width: 100%; }
+input[type=checkbox], input[type=radio] { accent-color: #175c55; }
+textarea { min-height: 90px; resize: vertical; }
+section button, article button, form button { margin: 4px 8px 4px 0; }
+details { margin: 14px 0; border: 1px solid #dfe5ee; border-radius: 10px; background: #f8fafc; padding: 12px 16px; }
+summary { cursor: pointer; font-weight: 600; color: #43576f; }
+details[open] > summary { margin-bottom: 12px; }
+pre { max-height: 380px; overflow: auto; font-size: .8rem; line-height: 1.6; border-radius: 8px; }
+table { display: block; max-width: 100%; overflow-x: auto; border-collapse: collapse; margin: 16px 0; font-size: .9rem; }
+th, td { padding: 10px 14px; text-align: left; border-bottom: 1px solid #e5eaf1; }
+th { background: #eef3f8; color: #334b65; }
+svg { max-width: 100%; }
+[role=alert] { border: 1px solid #edbdbd; background: #fff2f2; padding: 12px 16px; border-radius: 9px; color: #922626; }
+.ui-status, .success-message { padding: 12px 16px; border-radius: 9px; background: #eaf5f1; border: 1px solid #c8e5d9; color: #205d43; }
+.app-header { max-width: 1180px; margin: auto; padding: 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; color: #64748b; }
+.app-brand { color: #182d42; font-size: 1.5rem; font-weight: 750; letter-spacing: -.04em; }
+.app-brand b { color: #175c55; }
+.project-status, .prototype-nav, .image-workflow { max-width: 1132px; margin: 0 auto 16px; }
+.project-status { padding: 14px 18px; background: #fff; border: 1px solid #dfe5ee; border-radius: 12px; font-size: .85rem; overflow-wrap: anywhere; }
+.project-status button { min-height: 34px; padding: 6px 12px; margin-left: 10px; }
+.prototype-nav, .workflow-tabs { display: flex; flex-wrap: wrap; gap: 8px; }
+.prototype-nav button, .workflow-tabs button, .workflow-advanced button { background: white; color: #43576f; border-color: #dfe5ee; }
+.prototype-nav button[aria-pressed=true], .workflow-tabs button[aria-pressed=true], .workflow-advanced button[aria-pressed=true] { background: #175c55; color: white; border-color: #175c55; }
+.prototype-nav button:hover:not(:disabled), .workflow-tabs button:hover:not(:disabled), .workflow-advanced button:hover:not(:disabled) { background: #e7f1ef; color: #164f48; }
+.workflow-navigation { margin: 24px 0; }
+.workflow-steps { display: grid; grid-template-columns: repeat(auto-fit,minmax(135px,1fr)); gap: 8px; }
+.workflow-steps button { display: flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 8px; background: #fff; border-color: #dfe5ee; color: #526177; font-size: .85rem; }
+.workflow-steps button[aria-current=step] { background: #e7f3ef; border-color: #408878; color: #175c55; }
+.workflow-steps button:hover:not(:disabled) { background: #e7f3ef; }
+.step-number { display: inline-grid; place-items: center; width: 24px; height: 24px; flex-shrink: 0; border-radius: 50%; background: #edf1f7; font-size: .75rem; }
+[aria-current=step] .step-number { background: #175c55; color: white; }
+.workflow-guidance { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 18px; margin: 14px 0; border-left: 4px solid #408878; background: #edf6f2; border-radius: 8px; }
+.workflow-guidance p { margin: 4px 0 8px; font-size: .9rem; }
+.workflow-guidance small { color: #43576f; }
+.next-step { flex-shrink: 0; }
+.workflow-advanced { font-size: .85rem; }
+.workflow-advanced nav { display: flex; flex-wrap: wrap; gap: 8px; }
+.project-summary { color: #526177; text-transform: capitalize; }
+.my-projects article > button ~ button { background: #edf1f7; color: #43576f; border-color: #dfe5ee; }
+.my-projects article > button ~ button:hover:not(:disabled) { background: #dfe7f1; }
+.my-projects article > button.danger-action { color: #922626; background: #fff5f5; border-color: #edcccc; }
+.technical-details:has(pre:empty) { display: none; }
+@media (max-width: 700px) {
+  .app-header { padding: 18px 14px; flex-wrap: wrap; margin-bottom: 0; }
+  .project-status, .prototype-nav, .image-workflow { margin-left: 12px; margin-right: 12px; }
+  .workflow-guidance { align-items: stretch; flex-direction: column; gap: 12px; }
+  .workflow-steps { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  section, .my-projects > form, .my-projects > article { padding: 18px; }
+  label { margin-right: 10px; }
+  .my-projects > form > label { display: flex; margin-right: 0; }
+  .project-status button { margin: 8px 8px 0 0; }
+}

@@ -1,0 +1,3 @@
+import type { EngineCapabilities } from '../../core/capabilities/engineCapabilities'
+export const IMAGE_ENGINE_ID = 'datalab-image-classification'
+export const imageCapabilities: EngineCapabilities = Object.freeze({ requiresLabels: true, validationPartitions: true, testPartitions: true, epochs: true, batches: true, checkpoints: true, cancellation: 'cooperative', progress: Object.freeze(['epochs', 'stages'] as const), classScores: true, numericalPredictions: false, clusterAssignment: false, webcamInput: true, imageInput: true, featureImportance: false, serialization: true, standaloneExport: true })

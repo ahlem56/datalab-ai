@@ -1,0 +1,298 @@
+{
+  "date": "2026-12-17",
+  "passed": 23,
+  "failed": 0,
+  "latest": [
+    {
+      "exitCode": 0,
+      "mode": "",
+      "log": "node_modules/.tmp/phase3-retry-default.log"
+    },
+    {
+      "exitCode": 0,
+      "mode": "--ui --cpu",
+      "log": "node_modules/.tmp/phase3-retry-ui-cpu.log"
+    },
+    {
+      "exitCode": 0,
+      "mode": "--training",
+      "log": "node_modules/.tmp/phase3-check-training.log"
+    },
+    {
+      "exitCode": 0,
+      "mode": "--evaluation",
+      "log": "node_modules/.tmp/phase3-check-evaluation.log"
+    },
+    {
+      "exitCode": 0,
+      "mode": "--persistence",
+      "log": "node_modules/.tmp/phase3-final-persistence.log"
+    },
+    {
+      "exitCode": 0,
+      "mode": "--benchmark",
+      "log": "node_modules/.tmp/phase3-check-benchmark.log"
+    },
+    {
+      "exitCode": 0,
+      "mode": "--startup",
+      "log": "node_modules/.tmp/phase3-retry-startup.log"
+    },
+    {
+      "exitCode": 0,
+      "mode": "--architecture",
+      "log": "node_modules/.tmp/phase3-final-architecture.log"
+    },
+    {
+      "exitCode": 0,
+      "mode": "--projects",
+      "log": "node_modules/.tmp/phase3-check-projects.log"
+    },
+    {
+      "exitCode": 0,
+      "mode": "--tabular",
+      "log": "node_modules/.tmp/phase3-check-tabular.log"
+    },
+    {
+      "exitCode": 0,
+      "mode": "--tabular-benchmark",
+      "log": "node_modules/.tmp/phase3-check-tabular-benchmark.log"
+    },
+    {
+      "exitCode": 0,
+      "mode": "--tabular-production",
+      "log": "node_modules/.tmp/phase3-check-tabular-production.log"
+    },
+    {
+      "exitCode": 0,
+      "mode": "--regression",
+      "log": "node_modules/.tmp/phase3-check-regression.log"
+    },
+    {
+      "exitCode": 0,
+      "mode": "--regression-benchmark",
+      "log": "node_modules/.tmp/phase3-check-regression-benchmark.log"
+    },
+    {
+      "exitCode": 0,
+      "mode": "--regression-production",
+      "log": "node_modules/.tmp/phase3-check-regression-production.log"
+    },
+    {
+      "exitCode": 0,
+      "mode": "--nlp",
+      "log": "node_modules/.tmp/phase3-retry-nlp.log"
+    },
+    {
+      "exitCode": 0,
+      "mode": "--nlp-benchmark",
+      "log": "node_modules/.tmp/phase3-retry-nlp-benchmark.log"
+    },
+    {
+      "exitCode": 0,
+      "mode": "--nlp-production",
+      "log": "node_modules/.tmp/phase3-retry-nlp-production.log"
+    },
+    {
+      "exitCode": 0,
+      "mode": "--clustering",
+      "log": "node_modules/.tmp/phase3-retry-clustering.log"
+    },
+    {
+      "exitCode": 0,
+      "mode": "--clustering-benchmark",
+      "log": "node_modules/.tmp/phase3-check-clustering-benchmark.log"
+    },
+    {
+      "exitCode": 0,
+      "mode": "--clustering-production",
+      "log": "node_modules/.tmp/phase3-check-clustering-production.log"
+    },
+    {
+      "exitCode": 0,
+      "mode": "--platform",
+      "log": "node_modules/.tmp/phase3-check-platform.log"
+    },
+    {
+      "exitCode": 0,
+      "mode": "--dataset-studio",
+      "log": "node_modules/.tmp/phase3-retry-dataset-studio.log"
+    }
+  ],
+  "attempts": [
+    {
+      "exitCode": 1,
+      "mode": "",
+      "log": "node_modules/.tmp/phase3-check-default.log"
+    },
+    {
+      "exitCode": 1,
+      "mode": "--ui --cpu",
+      "log": "node_modules/.tmp/phase3-check-ui-cpu.log"
+    },
+    {
+      "exitCode": 0,
+      "mode": "--training",
+      "log": "node_modules/.tmp/phase3-check-training.log"
+    },
+    {
+      "exitCode": 0,
+      "mode": "--evaluation",
+      "log": "node_modules/.tmp/phase3-check-evaluation.log"
+    },
+    {
+      "exitCode": 1,
+      "mode": "--persistence",
+      "log": "node_modules/.tmp/phase3-check-persistence.log"
+    },
+    {
+      "exitCode": 0,
+      "mode": "--benchmark",
+      "log": "node_modules/.tmp/phase3-check-benchmark.log"
+    },
+    {
+      "exitCode": 1,
+      "mode": "--startup",
+      "log": "node_modules/.tmp/phase3-check-startup.log"
+    },
+    {
+      "exitCode": 1,
+      "mode": "--architecture",
+      "log": "node_modules/.tmp/phase3-check-architecture.log"
+    },
+    {
+      "exitCode": 0,
+      "mode": "--projects",
+      "log": "node_modules/.tmp/phase3-check-projects.log"
+    },
+    {
+      "exitCode": 0,
+      "mode": "--tabular",
+      "log": "node_modules/.tmp/phase3-check-tabular.log"
+    },
+    {
+      "exitCode": 0,
+      "mode": "--tabular-benchmark",
+      "log": "node_modules/.tmp/phase3-check-tabular-benchmark.log"
+    },
+    {
+      "exitCode": 0,
+      "mode": "--tabular-production",
+      "log": "node_modules/.tmp/phase3-check-tabular-production.log"
+    },
+    {
+      "exitCode": 0,
+      "mode": "--regression",
+      "log": "node_modules/.tmp/phase3-check-regression.log"
+    },
+    {
+      "exitCode": 0,
+      "mode": "--regression-benchmark",
+      "log": "node_modules/.tmp/phase3-check-regression-benchmark.log"
+    },
+    {
+      "exitCode": 0,
+      "mode": "--regression-production",
+      "log": "node_modules/.tmp/phase3-check-regression-production.log"
+    },
+    {
+      "exitCode": 1,
+      "mode": "--nlp",
+      "log": "node_modules/.tmp/phase3-check-nlp.log"
+    },
+    {
+      "exitCode": 1,
+      "mode": "--nlp-benchmark",
+      "log": "node_modules/.tmp/phase3-check-nlp-benchmark.log"
+    },
+    {
+      "exitCode": 1,
+      "mode": "--nlp-production",
+      "log": "node_modules/.tmp/phase3-check-nlp-production.log"
+    },
+    {
+      "exitCode": 1,
+      "mode": "--clustering",
+      "log": "node_modules/.tmp/phase3-check-clustering.log"
+    },
+    {
+      "exitCode": 0,
+      "mode": "--clustering-benchmark",
+      "log": "node_modules/.tmp/phase3-check-clustering-benchmark.log"
+    },
+    {
+      "exitCode": 0,
+      "mode": "--clustering-production",
+      "log": "node_modules/.tmp/phase3-check-clustering-production.log"
+    },
+    {
+      "exitCode": 0,
+      "mode": "--platform",
+      "log": "node_modules/.tmp/phase3-check-platform.log"
+    },
+    {
+      "exitCode": 0,
+      "mode": "",
+      "log": "node_modules/.tmp/phase3-retry-default.log"
+    },
+    {
+      "exitCode": 0,
+      "mode": "--ui --cpu",
+      "log": "node_modules/.tmp/phase3-retry-ui-cpu.log"
+    },
+    {
+      "exitCode": 1,
+      "mode": "--persistence",
+      "log": "node_modules/.tmp/phase3-retry-persistence.log"
+    },
+    {
+      "exitCode": 0,
+      "mode": "--startup",
+      "log": "node_modules/.tmp/phase3-retry-startup.log"
+    },
+    {
+      "exitCode": 1,
+      "mode": "--architecture",
+      "log": "node_modules/.tmp/phase3-retry-architecture.log"
+    },
+    {
+      "exitCode": 0,
+      "mode": "--nlp",
+      "log": "node_modules/.tmp/phase3-retry-nlp.log"
+    },
+    {
+      "exitCode": 0,
+      "mode": "--nlp-benchmark",
+      "log": "node_modules/.tmp/phase3-retry-nlp-benchmark.log"
+    },
+    {
+      "exitCode": 0,
+      "mode": "--nlp-production",
+      "log": "node_modules/.tmp/phase3-retry-nlp-production.log"
+    },
+    {
+      "exitCode": 0,
+      "mode": "--clustering",
+      "log": "node_modules/.tmp/phase3-retry-clustering.log"
+    },
+    {
+      "exitCode": 0,
+      "mode": "--dataset-studio",
+      "log": "node_modules/.tmp/phase3-retry-dataset-studio.log"
+    },
+    {
+      "exitCode": 0,
+      "mode": "--persistence",
+      "log": "node_modules/.tmp/phase3-final-persistence.log"
+    },
+    {
+      "exitCode": 0,
+      "mode": "--architecture",
+      "log": "node_modules/.tmp/phase3-final-architecture.log"
+    }
+  ],
+  "notes": [
+    "Earlier failures retained: routed interface selectors required updates; image backend initialization needed a readiness gate; disposable browser profiles exhausted disk space. Focused reruns passed after fixes and guarded cleanup.",
+    "Existing numerical, persistence, migration and model export assertions were retained."
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "attempts": [
+    {
+      "exitCode": 0,
+      "mode": "",
+      "log": "node_modules/.tmp/phase1j-check-default.log"
+    },
+    {
+      "exitCode": 0,
+      "mode": "--ui --cpu",
+      "log": "node_modules/.tmp/phase1j-check-ui-cpu.log"
+    },
+    {
+      "exitCode": 0,
+      "mode": "--training",
+      "log": "node_modules/.tmp/phase1j-check-training.log"
+    },
+    {
+      "exitCode": 0,
+      "mode": "--evaluation",
+      "log": "node_modules/.tmp/phase1j-check-evaluation.log"
+    },
+    {
+      "exitCode": 0,
+      "mode": "--persistence",
+      "log": "node_modules/.tmp/phase1j-check-persistence.log"
+    },
+    {
+      "exitCode": 0,
+      "mode": "--benchmark",
+      "log": "node_modules/.tmp/phase1j-check-benchmark.log"
+    },
+    {
+      "exitCode": 0,
+      "mode": "--startup",
+      "log": "node_modules/.tmp/phase1j-check-startup.log"
+    },
+    {
+      "exitCode": 0,
+      "mode": "--architecture",
+      "log": "node_modules/.tmp/phase1j-check-architecture.log"
+    },
+    {
+      "exitCode": 1,
+      "mode": "--projects",
+      "log": "node_modules/.tmp/phase1j-check-projects.log"
+    }
+  ],
+  "note": "Initial project-mode DevTools evaluation failed after reload with Inspected target navigated or closed, coinciding with a Vite source edit. With application sources left stable, the unchanged project mode passed. Original log retained locally; no product assertion removed."
+}

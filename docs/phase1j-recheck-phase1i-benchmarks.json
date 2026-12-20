@@ -1,0 +1,2027 @@
+{
+  "environment": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+  "fixture": "Project-authored controlled topic text, two lengths at each document count. Synthetic speed/correctness only; not public-data or physical-device acceptance.",
+  "timingNote": "Training includes validation but excludes Worker startup. Warm inference includes cleaning/tokenization/sparse transform. Timer resolution may quantize short durations to zero. Sparse bytes are numeric payload estimates, excluding JS object/array overhead; reported heap is approximate main-thread memory, not model-exclusive.",
+  "results": [
+    {
+      "rows": 100,
+      "algorithm": "tfidf-naive-bayes",
+      "config": {
+        "algorithm": "tfidf-naive-bayes",
+        "alpha": 1,
+        "prior": "empirical"
+      },
+      "characters": {
+        "min": 48,
+        "max": 56,
+        "mean": 52.4
+      },
+      "parseMs": 3.7999999821186066,
+      "analysisMs": 2.4000000059604645,
+      "preparationMs": 36.099999994039536,
+      "timings": {
+        "analysisMs": 15.900000005960464,
+        "cleaningMs": 12.299999982118607,
+        "vocabularyMs": 3.699999988079071,
+        "vectorizationMs": 3.4000000059604645
+      },
+      "preparationHeartbeats": 13,
+      "trainingMs": 5.5,
+      "uiHeartbeatsWhileTrainingWorker": 5,
+      "evaluationMs": 3,
+      "singleRowMs": 6.300000011920929,
+      "warmMedianMs": 0,
+      "warmP95Ms": 0.19999998807907104,
+      "warmSamples": 100,
+      "serializationMs": 14.5,
+      "restoreMs": 24.30000001192093,
+      "exportMs": 62.099999994039536,
+      "importMs": 84.30000001192093,
+      "vocabulary": 81,
+      "nonzeros": 718,
+      "approximateNumericSparseBytes": 11888,
+      "artifactBytes": 17841,
+      "archiveBytes": 8256,
+      "iterations": 0,
+      "test": {
+        "accuracy": 1,
+        "loss": 0.002750355009437002,
+        "correct": 16,
+        "incorrect": 0,
+        "total": 16,
+        "macroPrecision": 1,
+        "macroRecall": 1,
+        "macroF1": 1,
+        "weightedF1": 1,
+        "perClass": [
+          {
+            "name": "ham",
+            "index": 0,
+            "classId": "class-0",
+            "truePositives": 8,
+            "falsePositives": 0,
+            "falseNegatives": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "support": 8
+          },
+          {
+            "name": "spam",
+            "index": 1,
+            "classId": "class-1",
+            "truePositives": 8,
+            "falsePositives": 0,
+            "falseNegatives": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "support": 8
+          }
+        ],
+        "warnings": [
+          "ham: fewer than 10 test samples; interpret metrics cautiously.",
+          "spam: fewer than 10 test samples; interpret metrics cautiously."
+        ]
+      },
+      "baseline": {
+        "accuracy": 0.5,
+        "correct": 8,
+        "incorrect": 8,
+        "total": 16,
+        "macroPrecision": 0.25,
+        "macroRecall": 0.5,
+        "macroF1": 0.3333333333333333,
+        "weightedF1": 0.3333333333333333,
+        "perClass": [
+          {
+            "name": "ham",
+            "index": 0,
+            "classId": "class-0",
+            "truePositives": 8,
+            "falsePositives": 8,
+            "falseNegatives": 0,
+            "precision": 0.5,
+            "recall": 1,
+            "f1": 0.6666666666666666,
+            "support": 8
+          },
+          {
+            "name": "spam",
+            "index": 1,
+            "classId": "class-1",
+            "truePositives": 0,
+            "falsePositives": 0,
+            "falseNegatives": 8,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 8
+          }
+        ],
+        "warnings": [
+          "ham: fewer than 10 test samples; interpret metrics cautiously.",
+          "spam: no predicted positives; precision is defined as zero.",
+          "spam: fewer than 10 test samples; interpret metrics cautiously."
+        ]
+      },
+      "maxDifference": 0,
+      "memory": {
+        "mainThreadUsedJSHeapBytes": 47403686,
+        "approximate": true,
+        "workerHeapIncluded": false
+      }
+    },
+    {
+      "rows": 100,
+      "algorithm": "tfidf-logistic-regression",
+      "config": {
+        "algorithm": "tfidf-logistic-regression",
+        "learningRate": 0.5,
+        "maxIterations": 200,
+        "regularization": 0.001,
+        "tolerance": 1e-7
+      },
+      "characters": {
+        "min": 48,
+        "max": 56,
+        "mean": 52.4
+      },
+      "parseMs": 3.7999999821186066,
+      "analysisMs": 2.4000000059604645,
+      "preparationMs": 36.099999994039536,
+      "timings": {
+        "analysisMs": 15.900000005960464,
+        "cleaningMs": 12.299999982118607,
+        "vocabularyMs": 3.699999988079071,
+        "vectorizationMs": 3.4000000059604645
+      },
+      "preparationHeartbeats": 13,
+      "trainingMs": 81,
+      "uiHeartbeatsWhileTrainingWorker": 14,
+      "evaluationMs": 0.4000000059604645,
+      "singleRowMs": 0.19999998807907104,
+      "warmMedianMs": 0,
+      "warmP95Ms": 0.10000002384185791,
+      "warmSamples": 100,
+      "serializationMs": 15.799999982118607,
+      "restoreMs": 22.400000005960464,
+      "exportMs": 44.20000001788139,
+      "importMs": 51.099999994039536,
+      "vocabulary": 81,
+      "nonzeros": 718,
+      "approximateNumericSparseBytes": 11888,
+      "artifactBytes": 35824,
+      "archiveBytes": 13759,
+      "iterations": 200,
+      "test": {
+        "accuracy": 1,
+        "loss": 0.0055847173894120255,
+        "correct": 16,
+        "incorrect": 0,
+        "total": 16,
+        "macroPrecision": 1,
+        "macroRecall": 1,
+        "macroF1": 1,
+        "weightedF1": 1,
+        "perClass": [
+          {
+            "name": "ham",
+            "index": 0,
+            "classId": "class-0",
+            "truePositives": 8,
+            "falsePositives": 0,
+            "falseNegatives": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "support": 8
+          },
+          {
+            "name": "spam",
+            "index": 1,
+            "classId": "class-1",
+            "truePositives": 8,
+            "falsePositives": 0,
+            "falseNegatives": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "support": 8
+          }
+        ],
+        "warnings": [
+          "ham: fewer than 10 test samples; interpret metrics cautiously.",
+          "spam: fewer than 10 test samples; interpret metrics cautiously."
+        ]
+      },
+      "baseline": {
+        "accuracy": 0.5,
+        "correct": 8,
+        "incorrect": 8,
+        "total": 16,
+        "macroPrecision": 0.25,
+        "macroRecall": 0.5,
+        "macroF1": 0.3333333333333333,
+        "weightedF1": 0.3333333333333333,
+        "perClass": [
+          {
+            "name": "ham",
+            "index": 0,
+            "classId": "class-0",
+            "truePositives": 8,
+            "falsePositives": 8,
+            "falseNegatives": 0,
+            "precision": 0.5,
+            "recall": 1,
+            "f1": 0.6666666666666666,
+            "support": 8
+          },
+          {
+            "name": "spam",
+            "index": 1,
+            "classId": "class-1",
+            "truePositives": 0,
+            "falsePositives": 0,
+            "falseNegatives": 8,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 8
+          }
+        ],
+        "warnings": [
+          "ham: fewer than 10 test samples; interpret metrics cautiously.",
+          "spam: no predicted positives; precision is defined as zero.",
+          "spam: fewer than 10 test samples; interpret metrics cautiously."
+        ]
+      },
+      "maxDifference": 0,
+      "memory": {
+        "mainThreadUsedJSHeapBytes": 64694068,
+        "approximate": true,
+        "workerHeapIncluded": false
+      }
+    },
+    {
+      "rows": 100,
+      "algorithm": "tfidf-naive-bayes",
+      "config": {
+        "algorithm": "tfidf-naive-bayes",
+        "alpha": 1,
+        "prior": "empirical"
+      },
+      "characters": {
+        "min": 243,
+        "max": 286,
+        "mean": 264.9
+      },
+      "parseMs": 3.199999988079071,
+      "analysisMs": 0.7000000178813934,
+      "preparationMs": 36.900000005960464,
+      "timings": {
+        "analysisMs": 11.700000017881393,
+        "cleaningMs": 15.199999988079071,
+        "vocabularyMs": 4.5,
+        "vectorizationMs": 5.100000023841858
+      },
+      "preparationHeartbeats": 9,
+      "trainingMs": 5.299999982118607,
+      "uiHeartbeatsWhileTrainingWorker": 4,
+      "evaluationMs": 0.5,
+      "singleRowMs": 0.09999999403953552,
+      "warmMedianMs": 0,
+      "warmP95Ms": 0.10000002384185791,
+      "warmSamples": 100,
+      "serializationMs": 10.599999994039536,
+      "restoreMs": 21.30000001192093,
+      "exportMs": 29.299999982118607,
+      "importMs": 47.10000002384186,
+      "vocabulary": 81,
+      "nonzeros": 718,
+      "approximateNumericSparseBytes": 11888,
+      "artifactBytes": 17802,
+      "archiveBytes": 8288,
+      "iterations": 0,
+      "test": {
+        "accuracy": 1,
+        "loss": 0.0011812059392233966,
+        "correct": 16,
+        "incorrect": 0,
+        "total": 16,
+        "macroPrecision": 1,
+        "macroRecall": 1,
+        "macroF1": 1,
+        "weightedF1": 1,
+        "perClass": [
+          {
+            "name": "ham",
+            "index": 0,
+            "classId": "class-0",
+            "truePositives": 8,
+            "falsePositives": 0,
+            "falseNegatives": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "support": 8
+          },
+          {
+            "name": "spam",
+            "index": 1,
+            "classId": "class-1",
+            "truePositives": 8,
+            "falsePositives": 0,
+            "falseNegatives": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "support": 8
+          }
+        ],
+        "warnings": [
+          "ham: fewer than 10 test samples; interpret metrics cautiously.",
+          "spam: fewer than 10 test samples; interpret metrics cautiously."
+        ]
+      },
+      "baseline": {
+        "accuracy": 0.5,
+        "correct": 8,
+        "incorrect": 8,
+        "total": 16,
+        "macroPrecision": 0.25,
+        "macroRecall": 0.5,
+        "macroF1": 0.3333333333333333,
+        "weightedF1": 0.3333333333333333,
+        "perClass": [
+          {
+            "name": "ham",
+            "index": 0,
+            "classId": "class-0",
+            "truePositives": 8,
+            "falsePositives": 8,
+            "falseNegatives": 0,
+            "precision": 0.5,
+            "recall": 1,
+            "f1": 0.6666666666666666,
+            "support": 8
+          },
+          {
+            "name": "spam",
+            "index": 1,
+            "classId": "class-1",
+            "truePositives": 0,
+            "falsePositives": 0,
+            "falseNegatives": 8,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 8
+          }
+        ],
+        "warnings": [
+          "ham: fewer than 10 test samples; interpret metrics cautiously.",
+          "spam: no predicted positives; precision is defined as zero.",
+          "spam: fewer than 10 test samples; interpret metrics cautiously."
+        ]
+      },
+      "maxDifference": 0,
+      "memory": {
+        "mainThreadUsedJSHeapBytes": 65464534,
+        "approximate": true,
+        "workerHeapIncluded": false
+      }
+    },
+    {
+      "rows": 100,
+      "algorithm": "tfidf-logistic-regression",
+      "config": {
+        "algorithm": "tfidf-logistic-regression",
+        "learningRate": 0.5,
+        "maxIterations": 200,
+        "regularization": 0.001,
+        "tolerance": 1e-7
+      },
+      "characters": {
+        "min": 243,
+        "max": 286,
+        "mean": 264.9
+      },
+      "parseMs": 3.199999988079071,
+      "analysisMs": 0.7000000178813934,
+      "preparationMs": 36.900000005960464,
+      "timings": {
+        "analysisMs": 11.700000017881393,
+        "cleaningMs": 15.199999988079071,
+        "vocabularyMs": 4.5,
+        "vectorizationMs": 5.100000023841858
+      },
+      "preparationHeartbeats": 9,
+      "trainingMs": 54.70000001788139,
+      "uiHeartbeatsWhileTrainingWorker": 11,
+      "evaluationMs": 0.4000000059604645,
+      "singleRowMs": 0.09999999403953552,
+      "warmMedianMs": 0,
+      "warmP95Ms": 0.10000002384185791,
+      "warmSamples": 100,
+      "serializationMs": 13.399999976158142,
+      "restoreMs": 26.30000001192093,
+      "exportMs": 33.80000001192093,
+      "importMs": 55.5,
+      "vocabulary": 81,
+      "nonzeros": 718,
+      "approximateNumericSparseBytes": 11888,
+      "artifactBytes": 36193,
+      "archiveBytes": 13816,
+      "iterations": 200,
+      "test": {
+        "accuracy": 1,
+        "loss": 0.011944836549899158,
+        "correct": 16,
+        "incorrect": 0,
+        "total": 16,
+        "macroPrecision": 1,
+        "macroRecall": 1,
+        "macroF1": 1,
+        "weightedF1": 1,
+        "perClass": [
+          {
+            "name": "ham",
+            "index": 0,
+            "classId": "class-0",
+            "truePositives": 8,
+            "falsePositives": 0,
+            "falseNegatives": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "support": 8
+          },
+          {
+            "name": "spam",
+            "index": 1,
+            "classId": "class-1",
+            "truePositives": 8,
+            "falsePositives": 0,
+            "falseNegatives": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "support": 8
+          }
+        ],
+        "warnings": [
+          "ham: fewer than 10 test samples; interpret metrics cautiously.",
+          "spam: fewer than 10 test samples; interpret metrics cautiously."
+        ]
+      },
+      "baseline": {
+        "accuracy": 0.5,
+        "correct": 8,
+        "incorrect": 8,
+        "total": 16,
+        "macroPrecision": 0.25,
+        "macroRecall": 0.5,
+        "macroF1": 0.3333333333333333,
+        "weightedF1": 0.3333333333333333,
+        "perClass": [
+          {
+            "name": "ham",
+            "index": 0,
+            "classId": "class-0",
+            "truePositives": 8,
+            "falsePositives": 8,
+            "falseNegatives": 0,
+            "precision": 0.5,
+            "recall": 1,
+            "f1": 0.6666666666666666,
+            "support": 8
+          },
+          {
+            "name": "spam",
+            "index": 1,
+            "classId": "class-1",
+            "truePositives": 0,
+            "falsePositives": 0,
+            "falseNegatives": 8,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 8
+          }
+        ],
+        "warnings": [
+          "ham: fewer than 10 test samples; interpret metrics cautiously.",
+          "spam: no predicted positives; precision is defined as zero.",
+          "spam: fewer than 10 test samples; interpret metrics cautiously."
+        ]
+      },
+      "maxDifference": 0,
+      "memory": {
+        "mainThreadUsedJSHeapBytes": 67603395,
+        "approximate": true,
+        "workerHeapIncluded": false
+      }
+    },
+    {
+      "rows": 1000,
+      "algorithm": "tfidf-naive-bayes",
+      "config": {
+        "algorithm": "tfidf-naive-bayes",
+        "alpha": 1,
+        "prior": "empirical"
+      },
+      "characters": {
+        "min": 48,
+        "max": 57,
+        "mean": 53.39
+      },
+      "parseMs": 8.300000011920929,
+      "analysisMs": 4.0999999940395355,
+      "preparationMs": 133.09999999403954,
+      "timings": {
+        "analysisMs": 29.099999994039536,
+        "cleaningMs": 63.400000005960464,
+        "vocabularyMs": 16.599999994039536,
+        "vectorizationMs": 23.200000017881393
+      },
+      "preparationHeartbeats": 29,
+      "trainingMs": 14.5,
+      "uiHeartbeatsWhileTrainingWorker": 8,
+      "evaluationMs": 2,
+      "singleRowMs": 0.4000000059604645,
+      "warmMedianMs": 0.09999999403953552,
+      "warmP95Ms": 0.20000001788139343,
+      "warmSamples": 100,
+      "serializationMs": 14.700000017881393,
+      "restoreMs": 28.69999998807907,
+      "exportMs": 36.80000001192093,
+      "importMs": 57.39999997615814,
+      "vocabulary": 713,
+      "nonzeros": 7200,
+      "approximateNumericSparseBytes": 119200,
+      "artifactBytes": 86854,
+      "archiveBytes": 11886,
+      "iterations": 0,
+      "test": {
+        "accuracy": 1,
+        "loss": 0.000018104623452620382,
+        "correct": 150,
+        "incorrect": 0,
+        "total": 150,
+        "macroPrecision": 1,
+        "macroRecall": 1,
+        "macroF1": 1,
+        "weightedF1": 1,
+        "perClass": [
+          {
+            "name": "ham",
+            "index": 0,
+            "classId": "class-0",
+            "truePositives": 75,
+            "falsePositives": 0,
+            "falseNegatives": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "support": 75
+          },
+          {
+            "name": "spam",
+            "index": 1,
+            "classId": "class-1",
+            "truePositives": 75,
+            "falsePositives": 0,
+            "falseNegatives": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "support": 75
+          }
+        ],
+        "warnings": []
+      },
+      "baseline": {
+        "accuracy": 0.5,
+        "correct": 75,
+        "incorrect": 75,
+        "total": 150,
+        "macroPrecision": 0.25,
+        "macroRecall": 0.5,
+        "macroF1": 0.3333333333333333,
+        "weightedF1": 0.3333333333333333,
+        "perClass": [
+          {
+            "name": "ham",
+            "index": 0,
+            "classId": "class-0",
+            "truePositives": 75,
+            "falsePositives": 75,
+            "falseNegatives": 0,
+            "precision": 0.5,
+            "recall": 1,
+            "f1": 0.6666666666666666,
+            "support": 75
+          },
+          {
+            "name": "spam",
+            "index": 1,
+            "classId": "class-1",
+            "truePositives": 0,
+            "falsePositives": 0,
+            "falseNegatives": 75,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 75
+          }
+        ],
+        "warnings": [
+          "spam: no predicted positives; precision is defined as zero."
+        ]
+      },
+      "maxDifference": 0,
+      "memory": {
+        "mainThreadUsedJSHeapBytes": 70931891,
+        "approximate": true,
+        "workerHeapIncluded": false
+      }
+    },
+    {
+      "rows": 1000,
+      "algorithm": "tfidf-logistic-regression",
+      "config": {
+        "algorithm": "tfidf-logistic-regression",
+        "learningRate": 0.5,
+        "maxIterations": 200,
+        "regularization": 0.001,
+        "tolerance": 1e-7
+      },
+      "characters": {
+        "min": 48,
+        "max": 57,
+        "mean": 53.39
+      },
+      "parseMs": 8.300000011920929,
+      "analysisMs": 4.0999999940395355,
+      "preparationMs": 133.09999999403954,
+      "timings": {
+        "analysisMs": 29.099999994039536,
+        "cleaningMs": 63.400000005960464,
+        "vocabularyMs": 16.599999994039536,
+        "vectorizationMs": 23.200000017881393
+      },
+      "preparationHeartbeats": 29,
+      "trainingMs": 410.30000001192093,
+      "uiHeartbeatsWhileTrainingWorker": 47,
+      "evaluationMs": 1.4000000059604645,
+      "singleRowMs": 0.5999999940395355,
+      "warmMedianMs": 0.09999999403953552,
+      "warmP95Ms": 0.20000001788139343,
+      "warmSamples": 100,
+      "serializationMs": 14.900000005960464,
+      "restoreMs": 30.099999994039536,
+      "exportMs": 35.099999994039536,
+      "importMs": 58.5,
+      "vocabulary": 713,
+      "nonzeros": 7200,
+      "approximateNumericSparseBytes": 119200,
+      "artifactBytes": 108179,
+      "archiveBytes": 17598,
+      "iterations": 200,
+      "test": {
+        "accuracy": 1,
+        "loss": 0.0028498723302204034,
+        "correct": 150,
+        "incorrect": 0,
+        "total": 150,
+        "macroPrecision": 1,
+        "macroRecall": 1,
+        "macroF1": 1,
+        "weightedF1": 1,
+        "perClass": [
+          {
+            "name": "ham",
+            "index": 0,
+            "classId": "class-0",
+            "truePositives": 75,
+            "falsePositives": 0,
+            "falseNegatives": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "support": 75
+          },
+          {
+            "name": "spam",
+            "index": 1,
+            "classId": "class-1",
+            "truePositives": 75,
+            "falsePositives": 0,
+            "falseNegatives": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "support": 75
+          }
+        ],
+        "warnings": []
+      },
+      "baseline": {
+        "accuracy": 0.5,
+        "correct": 75,
+        "incorrect": 75,
+        "total": 150,
+        "macroPrecision": 0.25,
+        "macroRecall": 0.5,
+        "macroF1": 0.3333333333333333,
+        "weightedF1": 0.3333333333333333,
+        "perClass": [
+          {
+            "name": "ham",
+            "index": 0,
+            "classId": "class-0",
+            "truePositives": 75,
+            "falsePositives": 75,
+            "falseNegatives": 0,
+            "precision": 0.5,
+            "recall": 1,
+            "f1": 0.6666666666666666,
+            "support": 75
+          },
+          {
+            "name": "spam",
+            "index": 1,
+            "classId": "class-1",
+            "truePositives": 0,
+            "falsePositives": 0,
+            "falseNegatives": 75,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 75
+          }
+        ],
+        "warnings": [
+          "spam: no predicted positives; precision is defined as zero."
+        ]
+      },
+      "maxDifference": 0,
+      "memory": {
+        "mainThreadUsedJSHeapBytes": 76461893,
+        "approximate": true,
+        "workerHeapIncluded": false
+      }
+    },
+    {
+      "rows": 1000,
+      "algorithm": "tfidf-naive-bayes",
+      "config": {
+        "algorithm": "tfidf-naive-bayes",
+        "alpha": 1,
+        "prior": "empirical"
+      },
+      "characters": {
+        "min": 243,
+        "max": 287,
+        "mean": 265.89
+      },
+      "parseMs": 29.5,
+      "analysisMs": 7.300000011920929,
+      "preparationMs": 282,
+      "timings": {
+        "analysisMs": 73.60000002384186,
+        "cleaningMs": 131.89999997615814,
+        "vocabularyMs": 31.799999982118607,
+        "vectorizationMs": 44.099999994039536
+      },
+      "preparationHeartbeats": 37,
+      "trainingMs": 13.200000017881393,
+      "uiHeartbeatsWhileTrainingWorker": 8,
+      "evaluationMs": 1.2999999821186066,
+      "singleRowMs": 0.4000000059604645,
+      "warmMedianMs": 0.09999999403953552,
+      "warmP95Ms": 0.20000001788139343,
+      "warmSamples": 100,
+      "serializationMs": 19.5,
+      "restoreMs": 34.599999994039536,
+      "exportMs": 37.599999994039536,
+      "importMs": 90,
+      "vocabulary": 713,
+      "nonzeros": 7200,
+      "approximateNumericSparseBytes": 119200,
+      "artifactBytes": 87607,
+      "archiveBytes": 11926,
+      "iterations": 0,
+      "test": {
+        "accuracy": 1,
+        "loss": 0.0000040116287623026175,
+        "correct": 150,
+        "incorrect": 0,
+        "total": 150,
+        "macroPrecision": 1,
+        "macroRecall": 1,
+        "macroF1": 1,
+        "weightedF1": 1,
+        "perClass": [
+          {
+            "name": "ham",
+            "index": 0,
+            "classId": "class-0",
+            "truePositives": 75,
+            "falsePositives": 0,
+            "falseNegatives": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "support": 75
+          },
+          {
+            "name": "spam",
+            "index": 1,
+            "classId": "class-1",
+            "truePositives": 75,
+            "falsePositives": 0,
+            "falseNegatives": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "support": 75
+          }
+        ],
+        "warnings": []
+      },
+      "baseline": {
+        "accuracy": 0.5,
+        "correct": 75,
+        "incorrect": 75,
+        "total": 150,
+        "macroPrecision": 0.25,
+        "macroRecall": 0.5,
+        "macroF1": 0.3333333333333333,
+        "weightedF1": 0.3333333333333333,
+        "perClass": [
+          {
+            "name": "ham",
+            "index": 0,
+            "classId": "class-0",
+            "truePositives": 75,
+            "falsePositives": 75,
+            "falseNegatives": 0,
+            "precision": 0.5,
+            "recall": 1,
+            "f1": 0.6666666666666666,
+            "support": 75
+          },
+          {
+            "name": "spam",
+            "index": 1,
+            "classId": "class-1",
+            "truePositives": 0,
+            "falsePositives": 0,
+            "falseNegatives": 75,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 75
+          }
+        ],
+        "warnings": [
+          "spam: no predicted positives; precision is defined as zero."
+        ]
+      },
+      "maxDifference": 0,
+      "memory": {
+        "mainThreadUsedJSHeapBytes": 44888574,
+        "approximate": true,
+        "workerHeapIncluded": false
+      }
+    },
+    {
+      "rows": 1000,
+      "algorithm": "tfidf-logistic-regression",
+      "config": {
+        "algorithm": "tfidf-logistic-regression",
+        "learningRate": 0.5,
+        "maxIterations": 200,
+        "regularization": 0.001,
+        "tolerance": 1e-7
+      },
+      "characters": {
+        "min": 243,
+        "max": 287,
+        "mean": 265.89
+      },
+      "parseMs": 29.5,
+      "analysisMs": 7.300000011920929,
+      "preparationMs": 282,
+      "timings": {
+        "analysisMs": 73.60000002384186,
+        "cleaningMs": 131.89999997615814,
+        "vocabularyMs": 31.799999982118607,
+        "vectorizationMs": 44.099999994039536
+      },
+      "preparationHeartbeats": 37,
+      "trainingMs": 395.5,
+      "uiHeartbeatsWhileTrainingWorker": 46,
+      "evaluationMs": 2.5,
+      "singleRowMs": 0.5,
+      "warmMedianMs": 0.09999999403953552,
+      "warmP95Ms": 0.20000001788139343,
+      "warmSamples": 100,
+      "serializationMs": 13.699999988079071,
+      "restoreMs": 30.30000001192093,
+      "exportMs": 39.19999998807907,
+      "importMs": 73.30000001192093,
+      "vocabulary": 713,
+      "nonzeros": 7200,
+      "approximateNumericSparseBytes": 119200,
+      "artifactBytes": 109799,
+      "archiveBytes": 17681,
+      "iterations": 200,
+      "test": {
+        "accuracy": 1,
+        "loss": 0.01139039347266014,
+        "correct": 150,
+        "incorrect": 0,
+        "total": 150,
+        "macroPrecision": 1,
+        "macroRecall": 1,
+        "macroF1": 1,
+        "weightedF1": 1,
+        "perClass": [
+          {
+            "name": "ham",
+            "index": 0,
+            "classId": "class-0",
+            "truePositives": 75,
+            "falsePositives": 0,
+            "falseNegatives": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "support": 75
+          },
+          {
+            "name": "spam",
+            "index": 1,
+            "classId": "class-1",
+            "truePositives": 75,
+            "falsePositives": 0,
+            "falseNegatives": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "support": 75
+          }
+        ],
+        "warnings": []
+      },
+      "baseline": {
+        "accuracy": 0.5,
+        "correct": 75,
+        "incorrect": 75,
+        "total": 150,
+        "macroPrecision": 0.25,
+        "macroRecall": 0.5,
+        "macroF1": 0.3333333333333333,
+        "weightedF1": 0.3333333333333333,
+        "perClass": [
+          {
+            "name": "ham",
+            "index": 0,
+            "classId": "class-0",
+            "truePositives": 75,
+            "falsePositives": 75,
+            "falseNegatives": 0,
+            "precision": 0.5,
+            "recall": 1,
+            "f1": 0.6666666666666666,
+            "support": 75
+          },
+          {
+            "name": "spam",
+            "index": 1,
+            "classId": "class-1",
+            "truePositives": 0,
+            "falsePositives": 0,
+            "falseNegatives": 75,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 75
+          }
+        ],
+        "warnings": [
+          "spam: no predicted positives; precision is defined as zero."
+        ]
+      },
+      "maxDifference": 0,
+      "memory": {
+        "mainThreadUsedJSHeapBytes": 43649410,
+        "approximate": true,
+        "workerHeapIncluded": false
+      }
+    },
+    {
+      "rows": 5000,
+      "algorithm": "tfidf-naive-bayes",
+      "config": {
+        "algorithm": "tfidf-naive-bayes",
+        "alpha": 1,
+        "prior": "empirical"
+      },
+      "characters": {
+        "min": 48,
+        "max": 58,
+        "mean": 54.278
+      },
+      "parseMs": 33.5,
+      "analysisMs": 21.69999998807907,
+      "preparationMs": 432,
+      "timings": {
+        "analysisMs": 84.89999997615814,
+        "cleaningMs": 217.7000000178814,
+        "vocabularyMs": 54.20000001788139,
+        "vectorizationMs": 74.40000000596046
+      },
+      "preparationHeartbeats": 54,
+      "trainingMs": 32.19999998807907,
+      "uiHeartbeatsWhileTrainingWorker": 13,
+      "evaluationMs": 5.4000000059604645,
+      "singleRowMs": 2,
+      "warmMedianMs": 0.5,
+      "warmP95Ms": 0.6000000238418579,
+      "warmSamples": 100,
+      "serializationMs": 33.10000002384186,
+      "restoreMs": 54.89999997615814,
+      "exportMs": 92.5,
+      "importMs": 100.80000001192093,
+      "vocabulary": 3513,
+      "nonzeros": 36000,
+      "approximateNumericSparseBytes": 596000,
+      "artifactBytes": 391789,
+      "archiveBytes": 27159,
+      "iterations": 0,
+      "test": {
+        "accuracy": 1,
+        "loss": 4.876347454857137e-7,
+        "correct": 750,
+        "incorrect": 0,
+        "total": 750,
+        "macroPrecision": 1,
+        "macroRecall": 1,
+        "macroF1": 1,
+        "weightedF1": 1,
+        "perClass": [
+          {
+            "name": "ham",
+            "index": 0,
+            "classId": "class-0",
+            "truePositives": 375,
+            "falsePositives": 0,
+            "falseNegatives": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "support": 375
+          },
+          {
+            "name": "spam",
+            "index": 1,
+            "classId": "class-1",
+            "truePositives": 375,
+            "falsePositives": 0,
+            "falseNegatives": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "support": 375
+          }
+        ],
+        "warnings": []
+      },
+      "baseline": {
+        "accuracy": 0.5,
+        "correct": 375,
+        "incorrect": 375,
+        "total": 750,
+        "macroPrecision": 0.25,
+        "macroRecall": 0.5,
+        "macroF1": 0.3333333333333333,
+        "weightedF1": 0.3333333333333333,
+        "perClass": [
+          {
+            "name": "ham",
+            "index": 0,
+            "classId": "class-0",
+            "truePositives": 375,
+            "falsePositives": 375,
+            "falseNegatives": 0,
+            "precision": 0.5,
+            "recall": 1,
+            "f1": 0.6666666666666666,
+            "support": 375
+          },
+          {
+            "name": "spam",
+            "index": 1,
+            "classId": "class-1",
+            "truePositives": 0,
+            "falsePositives": 0,
+            "falseNegatives": 375,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 375
+          }
+        ],
+        "warnings": [
+          "spam: no predicted positives; precision is defined as zero."
+        ]
+      },
+      "maxDifference": 0,
+      "memory": {
+        "mainThreadUsedJSHeapBytes": 90356776,
+        "approximate": true,
+        "workerHeapIncluded": false
+      }
+    },
+    {
+      "rows": 5000,
+      "algorithm": "tfidf-logistic-regression",
+      "config": {
+        "algorithm": "tfidf-logistic-regression",
+        "learningRate": 0.5,
+        "maxIterations": 200,
+        "regularization": 0.001,
+        "tolerance": 1e-7
+      },
+      "characters": {
+        "min": 48,
+        "max": 58,
+        "mean": 54.278
+      },
+      "parseMs": 33.5,
+      "analysisMs": 21.69999998807907,
+      "preparationMs": 432,
+      "timings": {
+        "analysisMs": 84.89999997615814,
+        "cleaningMs": 217.7000000178814,
+        "vocabularyMs": 54.20000001788139,
+        "vectorizationMs": 74.40000000596046
+      },
+      "preparationHeartbeats": 54,
+      "trainingMs": 1600.5,
+      "uiHeartbeatsWhileTrainingWorker": 167,
+      "evaluationMs": 6.800000011920929,
+      "singleRowMs": 1.4000000059604645,
+      "warmMedianMs": 0.5,
+      "warmP95Ms": 0.6000000238418579,
+      "warmSamples": 100,
+      "serializationMs": 25.19999998807907,
+      "restoreMs": 56.30000001192093,
+      "exportMs": 99.09999999403954,
+      "importMs": 130.2999999821186,
+      "vocabulary": 3513,
+      "nonzeros": 36000,
+      "approximateNumericSparseBytes": 596000,
+      "artifactBytes": 430569,
+      "archiveBytes": 33207,
+      "iterations": 200,
+      "test": {
+        "accuracy": 1,
+        "loss": 0.002050898224126624,
+        "correct": 750,
+        "incorrect": 0,
+        "total": 750,
+        "macroPrecision": 1,
+        "macroRecall": 1,
+        "macroF1": 1,
+        "weightedF1": 1,
+        "perClass": [
+          {
+            "name": "ham",
+            "index": 0,
+            "classId": "class-0",
+            "truePositives": 375,
+            "falsePositives": 0,
+            "falseNegatives": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "support": 375
+          },
+          {
+            "name": "spam",
+            "index": 1,
+            "classId": "class-1",
+            "truePositives": 375,
+            "falsePositives": 0,
+            "falseNegatives": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "support": 375
+          }
+        ],
+        "warnings": []
+      },
+      "baseline": {
+        "accuracy": 0.5,
+        "correct": 375,
+        "incorrect": 375,
+        "total": 750,
+        "macroPrecision": 0.25,
+        "macroRecall": 0.5,
+        "macroF1": 0.3333333333333333,
+        "weightedF1": 0.3333333333333333,
+        "perClass": [
+          {
+            "name": "ham",
+            "index": 0,
+            "classId": "class-0",
+            "truePositives": 375,
+            "falsePositives": 375,
+            "falseNegatives": 0,
+            "precision": 0.5,
+            "recall": 1,
+            "f1": 0.6666666666666666,
+            "support": 375
+          },
+          {
+            "name": "spam",
+            "index": 1,
+            "classId": "class-1",
+            "truePositives": 0,
+            "falsePositives": 0,
+            "falseNegatives": 375,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 375
+          }
+        ],
+        "warnings": [
+          "spam: no predicted positives; precision is defined as zero."
+        ]
+      },
+      "maxDifference": 0,
+      "memory": {
+        "mainThreadUsedJSHeapBytes": 68231007,
+        "approximate": true,
+        "workerHeapIncluded": false
+      }
+    },
+    {
+      "rows": 5000,
+      "algorithm": "tfidf-naive-bayes",
+      "config": {
+        "algorithm": "tfidf-naive-bayes",
+        "alpha": 1,
+        "prior": "empirical"
+      },
+      "characters": {
+        "min": 243,
+        "max": 288,
+        "mean": 266.778
+      },
+      "parseMs": 70.90000000596046,
+      "analysisMs": 40.099999994039536,
+      "preparationMs": 1068.5,
+      "timings": {
+        "analysisMs": 206.19999998807907,
+        "cleaningMs": 605.0999999940395,
+        "vocabularyMs": 102.40000000596046,
+        "vectorizationMs": 154.2000000178814
+      },
+      "preparationHeartbeats": 22,
+      "trainingMs": 32.400000005960464,
+      "uiHeartbeatsWhileTrainingWorker": 15,
+      "evaluationMs": 5.699999988079071,
+      "singleRowMs": 1.800000011920929,
+      "warmMedianMs": 0.5,
+      "warmP95Ms": 0.7000000178813934,
+      "warmSamples": 100,
+      "serializationMs": 62.5,
+      "restoreMs": 61.599999994039536,
+      "exportMs": 84.90000000596046,
+      "importMs": 145,
+      "vocabulary": 3513,
+      "nonzeros": 36000,
+      "approximateNumericSparseBytes": 596000,
+      "artifactBytes": 391813,
+      "archiveBytes": 27181,
+      "iterations": 0,
+      "test": {
+        "accuracy": 1,
+        "loss": 1.0295248429036054e-7,
+        "correct": 750,
+        "incorrect": 0,
+        "total": 750,
+        "macroPrecision": 1,
+        "macroRecall": 1,
+        "macroF1": 1,
+        "weightedF1": 1,
+        "perClass": [
+          {
+            "name": "ham",
+            "index": 0,
+            "classId": "class-0",
+            "truePositives": 375,
+            "falsePositives": 0,
+            "falseNegatives": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "support": 375
+          },
+          {
+            "name": "spam",
+            "index": 1,
+            "classId": "class-1",
+            "truePositives": 375,
+            "falsePositives": 0,
+            "falseNegatives": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "support": 375
+          }
+        ],
+        "warnings": []
+      },
+      "baseline": {
+        "accuracy": 0.5,
+        "correct": 375,
+        "incorrect": 375,
+        "total": 750,
+        "macroPrecision": 0.25,
+        "macroRecall": 0.5,
+        "macroF1": 0.3333333333333333,
+        "weightedF1": 0.3333333333333333,
+        "perClass": [
+          {
+            "name": "ham",
+            "index": 0,
+            "classId": "class-0",
+            "truePositives": 375,
+            "falsePositives": 375,
+            "falseNegatives": 0,
+            "precision": 0.5,
+            "recall": 1,
+            "f1": 0.6666666666666666,
+            "support": 375
+          },
+          {
+            "name": "spam",
+            "index": 1,
+            "classId": "class-1",
+            "truePositives": 0,
+            "falsePositives": 0,
+            "falseNegatives": 375,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 375
+          }
+        ],
+        "warnings": [
+          "spam: no predicted positives; precision is defined as zero."
+        ]
+      },
+      "maxDifference": 0,
+      "memory": {
+        "mainThreadUsedJSHeapBytes": 82493850,
+        "approximate": true,
+        "workerHeapIncluded": false
+      }
+    },
+    {
+      "rows": 5000,
+      "algorithm": "tfidf-logistic-regression",
+      "config": {
+        "algorithm": "tfidf-logistic-regression",
+        "learningRate": 0.5,
+        "maxIterations": 200,
+        "regularization": 0.001,
+        "tolerance": 1e-7
+      },
+      "characters": {
+        "min": 243,
+        "max": 288,
+        "mean": 266.778
+      },
+      "parseMs": 70.90000000596046,
+      "analysisMs": 40.099999994039536,
+      "preparationMs": 1068.5,
+      "timings": {
+        "analysisMs": 206.19999998807907,
+        "cleaningMs": 605.0999999940395,
+        "vocabularyMs": 102.40000000596046,
+        "vectorizationMs": 154.2000000178814
+      },
+      "preparationHeartbeats": 22,
+      "trainingMs": 1600.0999999940395,
+      "uiHeartbeatsWhileTrainingWorker": 190,
+      "evaluationMs": 6,
+      "singleRowMs": 1.5,
+      "warmMedianMs": 0.5,
+      "warmP95Ms": 0.7999999821186066,
+      "warmSamples": 100,
+      "serializationMs": 23.100000023841858,
+      "restoreMs": 52,
+      "exportMs": 79,
+      "importMs": 109.5,
+      "vocabulary": 3513,
+      "nonzeros": 36000,
+      "approximateNumericSparseBytes": 596000,
+      "artifactBytes": 441345,
+      "archiveBytes": 33165,
+      "iterations": 200,
+      "test": {
+        "accuracy": 1,
+        "loss": 0.010927803886970771,
+        "correct": 750,
+        "incorrect": 0,
+        "total": 750,
+        "macroPrecision": 1,
+        "macroRecall": 1,
+        "macroF1": 1,
+        "weightedF1": 1,
+        "perClass": [
+          {
+            "name": "ham",
+            "index": 0,
+            "classId": "class-0",
+            "truePositives": 375,
+            "falsePositives": 0,
+            "falseNegatives": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "support": 375
+          },
+          {
+            "name": "spam",
+            "index": 1,
+            "classId": "class-1",
+            "truePositives": 375,
+            "falsePositives": 0,
+            "falseNegatives": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "support": 375
+          }
+        ],
+        "warnings": []
+      },
+      "baseline": {
+        "accuracy": 0.5,
+        "correct": 375,
+        "incorrect": 375,
+        "total": 750,
+        "macroPrecision": 0.25,
+        "macroRecall": 0.5,
+        "macroF1": 0.3333333333333333,
+        "weightedF1": 0.3333333333333333,
+        "perClass": [
+          {
+            "name": "ham",
+            "index": 0,
+            "classId": "class-0",
+            "truePositives": 375,
+            "falsePositives": 375,
+            "falseNegatives": 0,
+            "precision": 0.5,
+            "recall": 1,
+            "f1": 0.6666666666666666,
+            "support": 375
+          },
+          {
+            "name": "spam",
+            "index": 1,
+            "classId": "class-1",
+            "truePositives": 0,
+            "falsePositives": 0,
+            "falseNegatives": 375,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 375
+          }
+        ],
+        "warnings": [
+          "spam: no predicted positives; precision is defined as zero."
+        ]
+      },
+      "maxDifference": 0,
+      "memory": {
+        "mainThreadUsedJSHeapBytes": 128673443,
+        "approximate": true,
+        "workerHeapIncluded": false
+      }
+    },
+    {
+      "rows": 10000,
+      "algorithm": "tfidf-naive-bayes",
+      "config": {
+        "algorithm": "tfidf-naive-bayes",
+        "alpha": 1,
+        "prior": "empirical"
+      },
+      "characters": {
+        "min": 48,
+        "max": 58,
+        "mean": 54.389
+      },
+      "parseMs": 34.5,
+      "analysisMs": 54.400000005960464,
+      "preparationMs": 740.6999999880791,
+      "timings": {
+        "analysisMs": 132,
+        "cleaningMs": 418.19999998807907,
+        "vocabularyMs": 71.90000000596046,
+        "vectorizationMs": 117.80000001192093
+      },
+      "preparationHeartbeats": 87,
+      "trainingMs": 116.69999998807907,
+      "uiHeartbeatsWhileTrainingWorker": 29,
+      "evaluationMs": 7.5,
+      "singleRowMs": 2.7000000178813934,
+      "warmMedianMs": 0.7000000178813934,
+      "warmP95Ms": 1.800000011920929,
+      "warmSamples": 100,
+      "serializationMs": 35.29999998211861,
+      "restoreMs": 75.2000000178814,
+      "exportMs": 108,
+      "importMs": 143.59999999403954,
+      "vocabulary": 5000,
+      "nonzeros": 69987,
+      "approximateNumericSparseBytes": 1159792,
+      "artifactBytes": 560055,
+      "archiveBytes": 34129,
+      "iterations": 0,
+      "test": {
+        "accuracy": 1,
+        "loss": 1.0000000494736333e-7,
+        "correct": 1500,
+        "incorrect": 0,
+        "total": 1500,
+        "macroPrecision": 1,
+        "macroRecall": 1,
+        "macroF1": 1,
+        "weightedF1": 1,
+        "perClass": [
+          {
+            "name": "ham",
+            "index": 0,
+            "classId": "class-0",
+            "truePositives": 750,
+            "falsePositives": 0,
+            "falseNegatives": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "support": 750
+          },
+          {
+            "name": "spam",
+            "index": 1,
+            "classId": "class-1",
+            "truePositives": 750,
+            "falsePositives": 0,
+            "falseNegatives": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "support": 750
+          }
+        ],
+        "warnings": []
+      },
+      "baseline": {
+        "accuracy": 0.5,
+        "correct": 750,
+        "incorrect": 750,
+        "total": 1500,
+        "macroPrecision": 0.25,
+        "macroRecall": 0.5,
+        "macroF1": 0.3333333333333333,
+        "weightedF1": 0.3333333333333333,
+        "perClass": [
+          {
+            "name": "ham",
+            "index": 0,
+            "classId": "class-0",
+            "truePositives": 750,
+            "falsePositives": 750,
+            "falseNegatives": 0,
+            "precision": 0.5,
+            "recall": 1,
+            "f1": 0.6666666666666666,
+            "support": 750
+          },
+          {
+            "name": "spam",
+            "index": 1,
+            "classId": "class-1",
+            "truePositives": 0,
+            "falsePositives": 0,
+            "falseNegatives": 750,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 750
+          }
+        ],
+        "warnings": [
+          "spam: no predicted positives; precision is defined as zero."
+        ]
+      },
+      "maxDifference": 0,
+      "memory": {
+        "mainThreadUsedJSHeapBytes": 82556182,
+        "approximate": true,
+        "workerHeapIncluded": false
+      }
+    },
+    {
+      "rows": 10000,
+      "algorithm": "tfidf-logistic-regression",
+      "config": {
+        "algorithm": "tfidf-logistic-regression",
+        "learningRate": 0.5,
+        "maxIterations": 200,
+        "regularization": 0.001,
+        "tolerance": 1e-7
+      },
+      "characters": {
+        "min": 48,
+        "max": 58,
+        "mean": 54.389
+      },
+      "parseMs": 34.5,
+      "analysisMs": 54.400000005960464,
+      "preparationMs": 740.6999999880791,
+      "timings": {
+        "analysisMs": 132,
+        "cleaningMs": 418.19999998807907,
+        "vocabularyMs": 71.90000000596046,
+        "vectorizationMs": 117.80000001192093
+      },
+      "preparationHeartbeats": 87,
+      "trainingMs": 2022.199999988079,
+      "uiHeartbeatsWhileTrainingWorker": 218,
+      "evaluationMs": 7.5999999940395355,
+      "singleRowMs": 1.100000023841858,
+      "warmMedianMs": 0.4000000059604645,
+      "warmP95Ms": 0.5999999940395355,
+      "warmSamples": 100,
+      "serializationMs": 19.099999994039536,
+      "restoreMs": 42.5,
+      "exportMs": 55.400000005960464,
+      "importMs": 76.7999999821186,
+      "vocabulary": 5000,
+      "nonzeros": 69987,
+      "approximateNumericSparseBytes": 1159792,
+      "artifactBytes": 612752,
+      "archiveBytes": 40097,
+      "iterations": 200,
+      "test": {
+        "accuracy": 1,
+        "loss": 0.0029431032192657014,
+        "correct": 1500,
+        "incorrect": 0,
+        "total": 1500,
+        "macroPrecision": 1,
+        "macroRecall": 1,
+        "macroF1": 1,
+        "weightedF1": 1,
+        "perClass": [
+          {
+            "name": "ham",
+            "index": 0,
+            "classId": "class-0",
+            "truePositives": 750,
+            "falsePositives": 0,
+            "falseNegatives": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "support": 750
+          },
+          {
+            "name": "spam",
+            "index": 1,
+            "classId": "class-1",
+            "truePositives": 750,
+            "falsePositives": 0,
+            "falseNegatives": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "support": 750
+          }
+        ],
+        "warnings": []
+      },
+      "baseline": {
+        "accuracy": 0.5,
+        "correct": 750,
+        "incorrect": 750,
+        "total": 1500,
+        "macroPrecision": 0.25,
+        "macroRecall": 0.5,
+        "macroF1": 0.3333333333333333,
+        "weightedF1": 0.3333333333333333,
+        "perClass": [
+          {
+            "name": "ham",
+            "index": 0,
+            "classId": "class-0",
+            "truePositives": 750,
+            "falsePositives": 750,
+            "falseNegatives": 0,
+            "precision": 0.5,
+            "recall": 1,
+            "f1": 0.6666666666666666,
+            "support": 750
+          },
+          {
+            "name": "spam",
+            "index": 1,
+            "classId": "class-1",
+            "truePositives": 0,
+            "falsePositives": 0,
+            "falseNegatives": 750,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 750
+          }
+        ],
+        "warnings": [
+          "spam: no predicted positives; precision is defined as zero."
+        ]
+      },
+      "maxDifference": 0,
+      "memory": {
+        "mainThreadUsedJSHeapBytes": 140028815,
+        "approximate": true,
+        "workerHeapIncluded": false
+      }
+    },
+    {
+      "rows": 10000,
+      "algorithm": "tfidf-naive-bayes",
+      "config": {
+        "algorithm": "tfidf-naive-bayes",
+        "alpha": 1,
+        "prior": "empirical"
+      },
+      "characters": {
+        "min": 243,
+        "max": 288,
+        "mean": 266.889
+      },
+      "parseMs": 95.59999999403954,
+      "analysisMs": 59.900000005960464,
+      "preparationMs": 807.3000000119209,
+      "timings": {
+        "analysisMs": 146.69999998807907,
+        "cleaningMs": 466.10000002384186,
+        "vocabularyMs": 79.2000000178814,
+        "vectorizationMs": 115
+      },
+      "preparationHeartbeats": 97,
+      "trainingMs": 16.400000005960464,
+      "uiHeartbeatsWhileTrainingWorker": 8,
+      "evaluationMs": 6.0999999940395355,
+      "singleRowMs": 2.0999999940395355,
+      "warmMedianMs": 0.5999999940395355,
+      "warmP95Ms": 0.7000000178813934,
+      "warmSamples": 100,
+      "serializationMs": 28,
+      "restoreMs": 38.900000005960464,
+      "exportMs": 53.099999994039536,
+      "importMs": 69.09999999403954,
+      "vocabulary": 5000,
+      "nonzeros": 69987,
+      "approximateNumericSparseBytes": 1159792,
+      "artifactBytes": 565062,
+      "archiveBytes": 34212,
+      "iterations": 0,
+      "test": {
+        "accuracy": 1,
+        "loss": 1.0000000494736333e-7,
+        "correct": 1500,
+        "incorrect": 0,
+        "total": 1500,
+        "macroPrecision": 1,
+        "macroRecall": 1,
+        "macroF1": 1,
+        "weightedF1": 1,
+        "perClass": [
+          {
+            "name": "ham",
+            "index": 0,
+            "classId": "class-0",
+            "truePositives": 750,
+            "falsePositives": 0,
+            "falseNegatives": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "support": 750
+          },
+          {
+            "name": "spam",
+            "index": 1,
+            "classId": "class-1",
+            "truePositives": 750,
+            "falsePositives": 0,
+            "falseNegatives": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "support": 750
+          }
+        ],
+        "warnings": []
+      },
+      "baseline": {
+        "accuracy": 0.5,
+        "correct": 750,
+        "incorrect": 750,
+        "total": 1500,
+        "macroPrecision": 0.25,
+        "macroRecall": 0.5,
+        "macroF1": 0.3333333333333333,
+        "weightedF1": 0.3333333333333333,
+        "perClass": [
+          {
+            "name": "ham",
+            "index": 0,
+            "classId": "class-0",
+            "truePositives": 750,
+            "falsePositives": 750,
+            "falseNegatives": 0,
+            "precision": 0.5,
+            "recall": 1,
+            "f1": 0.6666666666666666,
+            "support": 750
+          },
+          {
+            "name": "spam",
+            "index": 1,
+            "classId": "class-1",
+            "truePositives": 0,
+            "falsePositives": 0,
+            "falseNegatives": 750,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 750
+          }
+        ],
+        "warnings": [
+          "spam: no predicted positives; precision is defined as zero."
+        ]
+      },
+      "maxDifference": 0,
+      "memory": {
+        "mainThreadUsedJSHeapBytes": 140104233,
+        "approximate": true,
+        "workerHeapIncluded": false
+      }
+    },
+    {
+      "rows": 10000,
+      "algorithm": "tfidf-logistic-regression",
+      "config": {
+        "algorithm": "tfidf-logistic-regression",
+        "learningRate": 0.5,
+        "maxIterations": 200,
+        "regularization": 0.001,
+        "tolerance": 1e-7
+      },
+      "characters": {
+        "min": 243,
+        "max": 288,
+        "mean": 266.889
+      },
+      "parseMs": 95.59999999403954,
+      "analysisMs": 59.900000005960464,
+      "preparationMs": 807.3000000119209,
+      "timings": {
+        "analysisMs": 146.69999998807907,
+        "cleaningMs": 466.10000002384186,
+        "vocabularyMs": 79.2000000178814,
+        "vectorizationMs": 115
+      },
+      "preparationHeartbeats": 97,
+      "trainingMs": 1110.3999999761581,
+      "uiHeartbeatsWhileTrainingWorker": 118,
+      "evaluationMs": 5.9000000059604645,
+      "singleRowMs": 1.4000000059604645,
+      "warmMedianMs": 0.4000000059604645,
+      "warmP95Ms": 0.5999999940395355,
+      "warmSamples": 100,
+      "serializationMs": 21.30000001192093,
+      "restoreMs": 47.29999998211861,
+      "exportMs": 69.5,
+      "importMs": 88.59999999403954,
+      "vocabulary": 5000,
+      "nonzeros": 69987,
+      "approximateNumericSparseBytes": 1159792,
+      "artifactBytes": 630478,
+      "archiveBytes": 40175,
+      "iterations": 200,
+      "test": {
+        "accuracy": 1,
+        "loss": 0.011151755797919183,
+        "correct": 1500,
+        "incorrect": 0,
+        "total": 1500,
+        "macroPrecision": 1,
+        "macroRecall": 1,
+        "macroF1": 1,
+        "weightedF1": 1,
+        "perClass": [
+          {
+            "name": "ham",
+            "index": 0,
+            "classId": "class-0",
+            "truePositives": 750,
+            "falsePositives": 0,
+            "falseNegatives": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "support": 750
+          },
+          {
+            "name": "spam",
+            "index": 1,
+            "classId": "class-1",
+            "truePositives": 750,
+            "falsePositives": 0,
+            "falseNegatives": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "support": 750
+          }
+        ],
+        "warnings": []
+      },
+      "baseline": {
+        "accuracy": 0.5,
+        "correct": 750,
+        "incorrect": 750,
+        "total": 1500,
+        "macroPrecision": 0.25,
+        "macroRecall": 0.5,
+        "macroF1": 0.3333333333333333,
+        "weightedF1": 0.3333333333333333,
+        "perClass": [
+          {
+            "name": "ham",
+            "index": 0,
+            "classId": "class-0",
+            "truePositives": 750,
+            "falsePositives": 750,
+            "falseNegatives": 0,
+            "precision": 0.5,
+            "recall": 1,
+            "f1": 0.6666666666666666,
+            "support": 750
+          },
+          {
+            "name": "spam",
+            "index": 1,
+            "classId": "class-1",
+            "truePositives": 0,
+            "falsePositives": 0,
+            "falseNegatives": 750,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 750
+          }
+        ],
+        "warnings": [
+          "spam: no predicted positives; precision is defined as zero."
+        ]
+      },
+      "maxDifference": 0,
+      "memory": {
+        "mainThreadUsedJSHeapBytes": 142971386,
+        "approximate": true,
+        "workerHeapIncluded": false
+      }
+    }
+  ]
+}

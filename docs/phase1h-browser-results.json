@@ -1,0 +1,557 @@
+{
+  "beforeReload": {
+    "outcomes": [
+      {
+        "scenario": "Exact Linear",
+        "algorithm": "linear-regression",
+        "config": {
+          "algorithm": "linear-regression",
+          "fitIntercept": true,
+          "rankTolerance": 1e-10
+        },
+        "validation": {
+          "count": 23,
+          "mae": 1.6218910272784897e-15,
+          "mse": 6.928256645854104e-30,
+          "rmse": 2.6321581726511238e-15,
+          "r2": 1,
+          "bias": -1.544658121217608e-16,
+          "maxAbsoluteError": 7.105427357601002e-15,
+          "warnings": []
+        },
+        "test": {
+          "count": 22,
+          "mae": 2.5636058932253618e-15,
+          "mse": 1.2308022987141469e-29,
+          "rmse": 3.5082792059842484e-15,
+          "r2": 1,
+          "bias": -1.1102230246251565e-15,
+          "maxAbsoluteError": 7.105427357601002e-15,
+          "warnings": []
+        },
+        "baseline": {
+          "count": 22,
+          "mae": 11.806614405088514,
+          "mse": 202.19279945646508,
+          "rmse": 14.219451447101083,
+          "r2": -0.02090111723355781,
+          "bias": -2.0345846035868504,
+          "maxAbsoluteError": 27.566118573237745,
+          "warnings": []
+        },
+        "exploratory": false,
+        "trainingMs": 9.600000023841858,
+        "uiHeartbeats": 38,
+        "projectId": "825a4f0f-5c49-44f9-9c43-c6ce057ed6e2",
+        "solver": {
+          "method": "column-pivoted-householder-qr",
+          "rank": 3,
+          "columns": 3,
+          "rows": 105,
+          "rankDeficient": false,
+          "warnings": []
+        }
+      },
+      {
+        "scenario": "Exact Linear",
+        "algorithm": "ridge-regression",
+        "config": {
+          "algorithm": "ridge-regression",
+          "fitIntercept": true,
+          "rankTolerance": 1e-10,
+          "alpha": 1
+        },
+        "validation": {
+          "count": 23,
+          "mae": 0.13550951633458624,
+          "mse": 0.027452402402789775,
+          "rmse": 0.16568766521014705,
+          "r2": 0.999887240294058,
+          "bias": 0.050578379187929914,
+          "maxAbsoluteError": 0.3066624631404693,
+          "warnings": []
+        },
+        "test": {
+          "count": 22,
+          "mae": 0.11895374032218997,
+          "mse": 0.020524177490752048,
+          "rmse": 0.14326261721311687,
+          "r2": 0.9998963704158262,
+          "bias": -0.020625478552923016,
+          "maxAbsoluteError": 0.27783850287591605,
+          "warnings": []
+        },
+        "baseline": {
+          "count": 22,
+          "mae": 11.806614405088514,
+          "mse": 202.19279945646508,
+          "rmse": 14.219451447101083,
+          "r2": -0.02090111723355781,
+          "bias": -2.0345846035868504,
+          "maxAbsoluteError": 27.566118573237745,
+          "warnings": []
+        },
+        "exploratory": true,
+        "trainingMs": 5.300000011920929,
+        "uiHeartbeats": 34,
+        "projectId": "825a4f0f-5c49-44f9-9c43-c6ce057ed6e2",
+        "solver": {
+          "method": "column-pivoted-householder-qr",
+          "rank": 3,
+          "columns": 3,
+          "rows": 105,
+          "rankDeficient": false,
+          "warnings": []
+        }
+      },
+      {
+        "scenario": "Exact Linear",
+        "algorithm": "random-forest-regressor",
+        "config": {
+          "algorithm": "random-forest-regressor",
+          "trees": 20,
+          "maxDepth": 6,
+          "minSplit": 2,
+          "minLeaf": 1,
+          "maxFeatures": "sqrt",
+          "seed": 42
+        },
+        "validation": {
+          "count": 23,
+          "mae": 2.7226306105453477,
+          "mse": 11.38302485390999,
+          "rmse": 3.373873864552436,
+          "r2": 0.9532446553702081,
+          "bias": 0.13354935853050431,
+          "maxAbsoluteError": 6.71055569637489,
+          "warnings": []
+        },
+        "test": {
+          "count": 22,
+          "mae": 2.0228437743864767,
+          "mse": 5.8743340765827,
+          "rmse": 2.4237025553030844,
+          "r2": 0.9703396251602041,
+          "bias": -0.8190824278298998,
+          "maxAbsoluteError": 4.383317715895828,
+          "warnings": []
+        },
+        "baseline": {
+          "count": 22,
+          "mae": 11.806614405088514,
+          "mse": 202.19279945646508,
+          "rmse": 14.219451447101083,
+          "r2": -0.02090111723355781,
+          "bias": -2.0345846035868504,
+          "maxAbsoluteError": 27.566118573237745,
+          "warnings": []
+        },
+        "exploratory": true,
+        "trainingMs": 56.19999998807907,
+        "uiHeartbeats": 39,
+        "projectId": "825a4f0f-5c49-44f9-9c43-c6ce057ed6e2",
+        "solver": {
+          "nodes": 1608,
+          "leaves": 814,
+          "depth": 6
+        }
+      },
+      {
+        "scenario": "Correlated Linear",
+        "algorithm": "linear-regression",
+        "config": {
+          "algorithm": "linear-regression",
+          "fitIntercept": true,
+          "rankTolerance": 1e-10
+        },
+        "validation": {
+          "count": 23,
+          "mae": 0,
+          "mse": 0,
+          "rmse": 0,
+          "r2": 1,
+          "bias": 0,
+          "maxAbsoluteError": 0,
+          "warnings": []
+        },
+        "test": {
+          "count": 22,
+          "mae": 0,
+          "mse": 0,
+          "rmse": 0,
+          "r2": 1,
+          "bias": 0,
+          "maxAbsoluteError": 0,
+          "warnings": []
+        },
+        "baseline": {
+          "count": 22,
+          "mae": 31.563134466914775,
+          "mse": 1111.365626595532,
+          "rmse": 33.33715084699848,
+          "r2": -8.65278712770039,
+          "bias": -31.563134466914775,
+          "maxAbsoluteError": 47.71346271463803,
+          "warnings": []
+        },
+        "exploratory": false,
+        "trainingMs": 5.300000011920929,
+        "uiHeartbeats": 35,
+        "projectId": "11ff9048-4975-40ec-83a9-b48afed530fc",
+        "solver": {
+          "method": "column-pivoted-householder-qr",
+          "rank": 2,
+          "columns": 3,
+          "rows": 105,
+          "rankDeficient": true,
+          "warnings": [
+            "Rank deficient: dependent pivot coefficients set to zero; this is a basic least-squares solution, not a claimed unique/minimum-norm coefficient vector."
+          ]
+        }
+      },
+      {
+        "scenario": "Correlated Linear",
+        "algorithm": "ridge-regression",
+        "config": {
+          "algorithm": "ridge-regression",
+          "fitIntercept": true,
+          "rankTolerance": 1e-10,
+          "alpha": 1
+        },
+        "validation": {
+          "count": 23,
+          "mae": 0.15084040529975803,
+          "mse": 0.025454910181663855,
+          "rmse": 0.15954595006349692,
+          "r2": 0.999788403692828,
+          "bias": -0.15084040529975803,
+          "maxAbsoluteError": 0.22871351498321246,
+          "warnings": []
+        },
+        "test": {
+          "count": 22,
+          "mae": 0.14958831500907613,
+          "mse": 0.024962728298905147,
+          "rmse": 0.1579959755781936,
+          "r2": 0.9997831857521686,
+          "bias": -0.14958831500907613,
+          "maxAbsoluteError": 0.22613015504568068,
+          "warnings": []
+        },
+        "baseline": {
+          "count": 22,
+          "mae": 31.563134466914775,
+          "mse": 1111.365626595532,
+          "rmse": 33.33715084699848,
+          "r2": -8.65278712770039,
+          "bias": -31.563134466914775,
+          "maxAbsoluteError": 47.71346271463803,
+          "warnings": []
+        },
+        "exploratory": true,
+        "trainingMs": 7.5999999940395355,
+        "uiHeartbeats": 32,
+        "projectId": "11ff9048-4975-40ec-83a9-b48afed530fc",
+        "solver": {
+          "method": "column-pivoted-householder-qr",
+          "rank": 3,
+          "columns": 3,
+          "rows": 105,
+          "rankDeficient": false,
+          "warnings": []
+        }
+      },
+      {
+        "scenario": "Correlated Linear",
+        "algorithm": "random-forest-regressor",
+        "config": {
+          "algorithm": "random-forest-regressor",
+          "trees": 20,
+          "maxDepth": 6,
+          "minSplit": 2,
+          "minLeaf": 1,
+          "maxFeatures": "sqrt",
+          "seed": 42
+        },
+        "validation": {
+          "count": 23,
+          "mae": 0.3434340785257519,
+          "mse": 0.18730145234958895,
+          "rmse": 0.4327833780883792,
+          "r2": 0.9984430392658118,
+          "bias": -0.09681765983637292,
+          "maxAbsoluteError": 1.1696798214688826,
+          "warnings": []
+        },
+        "test": {
+          "count": 22,
+          "mae": 0.2939081559395121,
+          "mse": 0.15350070295484256,
+          "rmse": 0.3917916575870938,
+          "r2": 0.9986667667470386,
+          "bias": 0.10741261684222722,
+          "maxAbsoluteError": 0.9301846590824425,
+          "warnings": []
+        },
+        "baseline": {
+          "count": 22,
+          "mae": 31.563134466914775,
+          "mse": 1111.365626595532,
+          "rmse": 33.33715084699848,
+          "r2": -8.65278712770039,
+          "bias": -31.563134466914775,
+          "maxAbsoluteError": 47.71346271463803,
+          "warnings": []
+        },
+        "exploratory": true,
+        "trainingMs": 49.400000005960464,
+        "uiHeartbeats": 33,
+        "projectId": "11ff9048-4975-40ec-83a9-b48afed530fc",
+        "solver": {
+          "nodes": 1948,
+          "leaves": 984,
+          "depth": 6
+        }
+      },
+      {
+        "scenario": "Nonlinear Mixed",
+        "algorithm": "linear-regression",
+        "config": {
+          "algorithm": "linear-regression",
+          "fitIntercept": true,
+          "rankTolerance": 1e-10
+        },
+        "validation": {
+          "count": 23,
+          "mae": 26.479475001332148,
+          "mse": 908.7290083546122,
+          "rmse": 30.145132415609194,
+          "r2": 0.010535834847869574,
+          "bias": 6.371943741356766,
+          "maxAbsoluteError": 62.06983081032794,
+          "warnings": []
+        },
+        "test": {
+          "count": 22,
+          "mae": 24.070446228996623,
+          "mse": 794.6096971368825,
+          "rmse": 28.18882220201622,
+          "r2": -0.03469062618962471,
+          "bias": 0.8421710313444919,
+          "maxAbsoluteError": 54.249164561219516,
+          "warnings": []
+        },
+        "baseline": {
+          "count": 22,
+          "mae": 23.53947377565507,
+          "mse": 768.2537595084467,
+          "rmse": 27.717390921738048,
+          "r2": -0.00037158665758729725,
+          "bias": 0.5341973494657459,
+          "maxAbsoluteError": 61.246063041968554,
+          "warnings": []
+        },
+        "exploratory": false,
+        "trainingMs": 15.900000005960464,
+        "uiHeartbeats": 44,
+        "projectId": "cac6c64d-33f1-446e-9309-028e7feaa52e",
+        "solver": {
+          "method": "column-pivoted-householder-qr",
+          "rank": 6,
+          "columns": 12,
+          "rows": 105,
+          "rankDeficient": true,
+          "warnings": [
+            "Rank deficient: dependent pivot coefficients set to zero; this is a basic least-squares solution, not a claimed unique/minimum-norm coefficient vector."
+          ]
+        }
+      },
+      {
+        "scenario": "Nonlinear Mixed",
+        "algorithm": "ridge-regression",
+        "config": {
+          "algorithm": "ridge-regression",
+          "fitIntercept": true,
+          "rankTolerance": 1e-10,
+          "alpha": 1
+        },
+        "validation": {
+          "count": 23,
+          "mae": 26.49113312031438,
+          "mse": 909.4128046046101,
+          "rmse": 30.15647201853377,
+          "r2": 0.009791287376161417,
+          "bias": 6.370228522954292,
+          "maxAbsoluteError": 62.12632852153818,
+          "warnings": []
+        },
+        "test": {
+          "count": 22,
+          "mae": 24.057339024060195,
+          "mse": 794.0166037521258,
+          "rmse": 28.178300228227496,
+          "r2": -0.0339183373944163,
+          "bias": 0.8330688252263663,
+          "maxAbsoluteError": 54.34370695184674,
+          "warnings": []
+        },
+        "baseline": {
+          "count": 22,
+          "mae": 23.53947377565507,
+          "mse": 768.2537595084467,
+          "rmse": 27.717390921738048,
+          "r2": -0.00037158665758729725,
+          "bias": 0.5341973494657459,
+          "maxAbsoluteError": 61.246063041968554,
+          "warnings": []
+        },
+        "exploratory": true,
+        "trainingMs": 27.399999976158142,
+        "uiHeartbeats": 51,
+        "projectId": "cac6c64d-33f1-446e-9309-028e7feaa52e",
+        "solver": {
+          "method": "column-pivoted-householder-qr",
+          "rank": 12,
+          "columns": 12,
+          "rows": 105,
+          "rankDeficient": false,
+          "warnings": []
+        }
+      },
+      {
+        "scenario": "Nonlinear Mixed",
+        "algorithm": "random-forest-regressor",
+        "config": {
+          "algorithm": "random-forest-regressor",
+          "trees": 20,
+          "maxDepth": 6,
+          "minSplit": 2,
+          "minLeaf": 1,
+          "maxFeatures": "sqrt",
+          "seed": 42
+        },
+        "validation": {
+          "count": 23,
+          "mae": 15.749427670003262,
+          "mse": 377.94434637826373,
+          "rmse": 19.44079078582617,
+          "r2": 0.5884775508154512,
+          "bias": 3.4323908212109213,
+          "maxAbsoluteError": 53.175711109936195,
+          "warnings": []
+        },
+        "test": {
+          "count": 22,
+          "mae": 13.723747319651721,
+          "mse": 253.1381865814104,
+          "rmse": 15.910316985572926,
+          "r2": 0.6703794205757014,
+          "bias": 1.5465967979808435,
+          "maxAbsoluteError": 26.800746536119824,
+          "warnings": []
+        },
+        "baseline": {
+          "count": 22,
+          "mae": 23.53947377565507,
+          "mse": 768.2537595084467,
+          "rmse": 27.717390921738048,
+          "r2": -0.00037158665758729725,
+          "bias": 0.5341973494657459,
+          "maxAbsoluteError": 61.246063041968554,
+          "warnings": []
+        },
+        "exploratory": true,
+        "trainingMs": 45,
+        "uiHeartbeats": 42,
+        "projectId": "cac6c64d-33f1-446e-9309-028e7feaa52e",
+        "solver": {
+          "nodes": 698,
+          "leaves": 359,
+          "depth": 6
+        }
+      }
+    ]
+  },
+  "afterReload": {
+    "sourceRestored": true,
+    "exactPartitionsAndTransforms": true,
+    "historyRestored": true,
+    "lazyModels": true,
+    "reloadAbsoluteDifference": 0,
+    "reloadRelativeDifference": 0,
+    "zipAbsoluteDifference": 0,
+    "unitUnchanged": true,
+    "noRetraining": true
+  },
+  "recovery": {
+    "imageRegressionIsolation": true,
+    "repeatedSwitching": true,
+    "originalCSVAndImageRetained": true,
+    "duplicateDeleteSharedModelSafe": true,
+    "malformedCSVPreservedCommittedData": true,
+    "unknownCategoryWarning": true,
+    "cancelledWorkerTerminated": true,
+    "workersTerminated": 2,
+    "priorModelSurvivedCancellation": true,
+    "automaticSaveFailureRecoverable": true,
+    "unsavedWeightsBlockSwitch": true,
+    "quotaRollback": true,
+    "incompatibleArchiveRejectedBeforeAllocation": true
+  },
+  "standalone": [
+    {
+      "scenario": "Exact Linear",
+      "algorithm": "linear-regression",
+      "absoluteDifference": 0,
+      "relativeDifference": 0
+    },
+    {
+      "scenario": "Exact Linear",
+      "algorithm": "ridge-regression",
+      "absoluteDifference": 0,
+      "relativeDifference": 0
+    },
+    {
+      "scenario": "Exact Linear",
+      "algorithm": "random-forest-regressor",
+      "absoluteDifference": 0,
+      "relativeDifference": 0
+    },
+    {
+      "scenario": "Correlated Linear",
+      "algorithm": "linear-regression",
+      "absoluteDifference": 0,
+      "relativeDifference": 0
+    },
+    {
+      "scenario": "Correlated Linear",
+      "algorithm": "ridge-regression",
+      "absoluteDifference": 0,
+      "relativeDifference": 0
+    },
+    {
+      "scenario": "Correlated Linear",
+      "algorithm": "random-forest-regressor",
+      "absoluteDifference": 0,
+      "relativeDifference": 0
+    },
+    {
+      "scenario": "Nonlinear Mixed",
+      "algorithm": "linear-regression",
+      "absoluteDifference": 0,
+      "relativeDifference": 0
+    },
+    {
+      "scenario": "Nonlinear Mixed",
+      "algorithm": "ridge-regression",
+      "absoluteDifference": 0,
+      "relativeDifference": 0
+    },
+    {
+      "scenario": "Nonlinear Mixed",
+      "algorithm": "random-forest-regressor",
+      "absoluteDifference": 0,
+      "relativeDifference": 0
+    }
+  ]
+}

@@ -1,0 +1,1069 @@
+{
+  "environment": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+  "fixture": "Project-authored seeded synthetic numerical blobs; public Iris and real/physical-device acceptance are reported separately.",
+  "timingNote": "Fit includes all starts; initialization is also broken out. Worker startup is outside internal fit/preparation timers. Analysis wall time includes reconstruction/Worker/profiles; metric duration is separate. Warm prediction includes frozen preprocessing/all centroid distances. Heap excludes Worker heap and is approximate, not model-exclusive.",
+  "results": [
+    {
+      "rows": 150,
+      "dimensions": 2,
+      "k": 3,
+      "nInit": 5,
+      "maxIterations": 100,
+      "heldout": false,
+      "config": {
+        "algorithm": "k-means",
+        "k": 3,
+        "initialization": "kmeans++",
+        "nInit": 5,
+        "maxIterations": 100,
+        "tolerance": 0.0001,
+        "seed": 42
+      },
+      "encodedDimensions": 2,
+      "parseMs": 3.5,
+      "explorationMs": 2.600000023841858,
+      "preparationMs": 12,
+      "preparationHeartbeats": 11,
+      "trainingMs": 12.099999994039536,
+      "initializationMs": 4.899999976158142,
+      "winningInitialization": 0,
+      "iterations": 1,
+      "starts": [
+        {
+          "index": 0,
+          "seed": 42,
+          "inertia": 0.12882395392348603,
+          "iterations": 1,
+          "converged": true,
+          "durationMs": 4.799999982118607,
+          "initializationMs": 2.2000000178813934,
+          "recoveries": 0
+        },
+        {
+          "index": 1,
+          "seed": 2654435811,
+          "inertia": 0.12882395392348603,
+          "iterations": 1,
+          "converged": true,
+          "durationMs": 1.5,
+          "initializationMs": 0.699999988079071,
+          "recoveries": 0
+        },
+        {
+          "index": 2,
+          "seed": 1013904284,
+          "inertia": 0.12882395392348603,
+          "iterations": 1,
+          "converged": true,
+          "durationMs": 1.300000011920929,
+          "initializationMs": 0.5999999940395355,
+          "recoveries": 0
+        },
+        {
+          "index": 3,
+          "seed": 3668340053,
+          "inertia": 0.12882395392348603,
+          "iterations": 1,
+          "converged": true,
+          "durationMs": 1.300000011920929,
+          "initializationMs": 0.699999988079071,
+          "recoveries": 0
+        },
+        {
+          "index": 4,
+          "seed": 2027808526,
+          "inertia": 0.12882395392348603,
+          "iterations": 1,
+          "converged": true,
+          "durationMs": 1.199999988079071,
+          "initializationMs": 0.699999988079071,
+          "recoveries": 0
+        }
+      ],
+      "converged": true,
+      "distanceCoordinateOperations": 16530,
+      "fitInertia": 0.12882395392348603,
+      "evaluation": {
+        "id": "8293e8e2-5a6d-408e-8283-675c71cc9135",
+        "runId": "c08083e3-ecdf-409b-8579-f8b94d566a0b",
+        "snapshotId": "1c011301-7dfa-41ac-b8e6-bbeca2610132",
+        "evaluatedAt": "2026-12-16T10:39:37.161Z",
+        "partition": "fit",
+        "scope": "in-sample exploratory",
+        "inertia": 0.12882395392348603,
+        "meanDistance": 0.02768671461619594,
+        "maxDistance": 0.048664303725678065,
+        "clusterSizes": [
+          50,
+          50,
+          50
+        ],
+        "silhouette": {
+          "used": 150,
+          "population": 150,
+          "seed": 42,
+          "sampling": "All observations in the stated evaluation partition",
+          "effectiveClusters": 3,
+          "value": 0.983245890951548,
+          "method": "exact",
+          "durationMs": 5,
+          "warnings": []
+        },
+        "durationMs": 7.100000023841858,
+        "warnings": []
+      },
+      "analysisWallMs": 84.40000000596046,
+      "multiK": {
+        "durationMs": 33.10000002384186,
+        "scope": "in-sample exploratory",
+        "results": [
+          {
+            "k": 1,
+            "inertia": 299.9999999999999,
+            "silhouette": null,
+            "method": "undefined",
+            "iterations": 1
+          },
+          {
+            "k": 2,
+            "inertia": 115.62409332967874,
+            "silhouette": 0.710104021335052,
+            "method": "exact",
+            "iterations": 1
+          },
+          {
+            "k": 3,
+            "inertia": 0.12882395392348603,
+            "silhouette": 0.983245890951548,
+            "method": "exact",
+            "iterations": 1
+          },
+          {
+            "k": 4,
+            "inertia": 0.11136575438085711,
+            "silhouette": 0.7855738902896594,
+            "method": "exact",
+            "iterations": 2
+          }
+        ]
+      },
+      "singleRowMs": 0.7000000178813934,
+      "warmSamples": 100,
+      "warmMedianMs": 0,
+      "warmP95Ms": 0.09999999403953552,
+      "serializationMs": 15.5,
+      "restoreMs": 18.100000023841858,
+      "exportMs": 53.599999994039536,
+      "importMs": 75.19999998807907,
+      "artifactBytes": 8168,
+      "archiveBytes": 6874,
+      "matrixBytes": 2400,
+      "trainingHeartbeats": 7,
+      "maximumDifference": 0,
+      "clusterEquivalent": true,
+      "memory": {
+        "mainThreadUsedJSHeapBytes": 46771231,
+        "approximate": true,
+        "workerHeapIncluded": false
+      }
+    },
+    {
+      "rows": 1000,
+      "dimensions": 2,
+      "k": 3,
+      "nInit": 5,
+      "maxIterations": 100,
+      "heldout": false,
+      "config": {
+        "algorithm": "k-means",
+        "k": 3,
+        "initialization": "kmeans++",
+        "nInit": 5,
+        "maxIterations": 100,
+        "tolerance": 0.0001,
+        "seed": 42
+      },
+      "encodedDimensions": 2,
+      "parseMs": 6.199999988079071,
+      "explorationMs": 6.300000011920929,
+      "preparationMs": 28.69999998807907,
+      "preparationHeartbeats": 12,
+      "trainingMs": 36.30000001192093,
+      "initializationMs": 19.69999998807907,
+      "winningInitialization": 0,
+      "iterations": 1,
+      "starts": [
+        {
+          "index": 0,
+          "seed": 42,
+          "inertia": 0.849283790330493,
+          "iterations": 1,
+          "converged": true,
+          "durationMs": 7.799999982118607,
+          "initializationMs": 3.800000011920929,
+          "recoveries": 0
+        },
+        {
+          "index": 1,
+          "seed": 2654435811,
+          "inertia": 0.849283790330493,
+          "iterations": 1,
+          "converged": true,
+          "durationMs": 6.200000017881393,
+          "initializationMs": 4.199999988079071,
+          "recoveries": 0
+        },
+        {
+          "index": 2,
+          "seed": 1013904284,
+          "inertia": 0.849283790330493,
+          "iterations": 1,
+          "converged": true,
+          "durationMs": 5.5999999940395355,
+          "initializationMs": 3.899999976158142,
+          "recoveries": 0
+        },
+        {
+          "index": 3,
+          "seed": 3668340053,
+          "inertia": 0.849283790330493,
+          "iterations": 1,
+          "converged": true,
+          "durationMs": 5.700000017881393,
+          "initializationMs": 4,
+          "recoveries": 0
+        },
+        {
+          "index": 4,
+          "seed": 2027808526,
+          "inertia": 0.849283790330493,
+          "iterations": 1,
+          "converged": true,
+          "durationMs": 5.5999999940395355,
+          "initializationMs": 3.800000011920929,
+          "recoveries": 0
+        }
+      ],
+      "converged": true,
+      "distanceCoordinateOperations": 110030,
+      "fitInertia": 0.849283790330493,
+      "evaluation": {
+        "id": "522895d6-8c56-415d-b4c5-95a58de5ac11",
+        "runId": "e72367f3-8767-45c0-b5df-4343243aaaaf",
+        "snapshotId": "96078795-5952-4a4c-9781-921bbf0518b0",
+        "evaluatedAt": "2026-12-16T10:39:37.722Z",
+        "partition": "fit",
+        "scope": "in-sample exploratory",
+        "inertia": 0.849283790330493,
+        "meanDistance": 0.0272518131587978,
+        "maxDistance": 0.050906342436831696,
+        "clusterSizes": [
+          334,
+          333,
+          333
+        ],
+        "silhouette": {
+          "used": 500,
+          "population": 1000,
+          "seed": 42,
+          "sampling": "Seeded uniform sampling without replacement; silhouette computed on the induced subset",
+          "effectiveClusters": 3,
+          "value": 0.9835548900902887,
+          "method": "sampled",
+          "durationMs": 14.599999994039536,
+          "warnings": [
+            "Approximate silhouette on a deterministic induced subset; small groups can be absent or become singletons."
+          ]
+        },
+        "durationMs": 18.099999994039536,
+        "warnings": []
+      },
+      "analysisWallMs": 104.30000001192093,
+      "multiK": null,
+      "singleRowMs": 0,
+      "warmSamples": 100,
+      "warmMedianMs": 0,
+      "warmP95Ms": 0.09999999403953552,
+      "serializationMs": 12.400000005960464,
+      "restoreMs": 19.099999994039536,
+      "exportMs": 23.80000001192093,
+      "importMs": 39.79999998211861,
+      "artifactBytes": 8141,
+      "archiveBytes": 6880,
+      "matrixBytes": 16000,
+      "trainingHeartbeats": 9,
+      "maximumDifference": 0,
+      "clusterEquivalent": true,
+      "memory": {
+        "mainThreadUsedJSHeapBytes": 61370505,
+        "approximate": true,
+        "workerHeapIncluded": false
+      }
+    },
+    {
+      "rows": 5000,
+      "dimensions": 2,
+      "k": 3,
+      "nInit": 5,
+      "maxIterations": 100,
+      "heldout": false,
+      "config": {
+        "algorithm": "k-means",
+        "k": 3,
+        "initialization": "kmeans++",
+        "nInit": 5,
+        "maxIterations": 100,
+        "tolerance": 0.0001,
+        "seed": 42
+      },
+      "encodedDimensions": 2,
+      "parseMs": 23.900000005960464,
+      "explorationMs": 32.5,
+      "preparationMs": 103.30000001192093,
+      "preparationHeartbeats": 22,
+      "trainingMs": 95.40000000596046,
+      "initializationMs": 53.19999998807907,
+      "winningInitialization": 0,
+      "iterations": 1,
+      "starts": [
+        {
+          "index": 0,
+          "seed": 42,
+          "inertia": 4.382305502427717,
+          "iterations": 1,
+          "converged": true,
+          "durationMs": 22.5,
+          "initializationMs": 12.400000005960464,
+          "recoveries": 0
+        },
+        {
+          "index": 1,
+          "seed": 2654435811,
+          "inertia": 4.382305502427717,
+          "iterations": 1,
+          "converged": true,
+          "durationMs": 13.800000011920929,
+          "initializationMs": 9.599999994039536,
+          "recoveries": 0
+        },
+        {
+          "index": 2,
+          "seed": 1013904284,
+          "inertia": 4.382305502427717,
+          "iterations": 1,
+          "converged": true,
+          "durationMs": 13.300000011920929,
+          "initializationMs": 10.699999988079071,
+          "recoveries": 0
+        },
+        {
+          "index": 3,
+          "seed": 3668340053,
+          "inertia": 4.382305502427717,
+          "iterations": 1,
+          "converged": true,
+          "durationMs": 15.199999988079071,
+          "initializationMs": 10.599999994039536,
+          "recoveries": 0
+        },
+        {
+          "index": 4,
+          "seed": 2027808526,
+          "inertia": 4.382305502427717,
+          "iterations": 1,
+          "converged": true,
+          "durationMs": 12.5,
+          "initializationMs": 9.900000005960464,
+          "recoveries": 0
+        }
+      ],
+      "converged": true,
+      "distanceCoordinateOperations": 550030,
+      "fitInertia": 4.382305502427717,
+      "evaluation": {
+        "id": "e4cef4fd-3f81-49b3-b109-d9e8d7336271",
+        "runId": "f95bca23-8fc2-4786-87c0-825dd3d61c5c",
+        "snapshotId": "18b1fd76-efb6-4cac-acc8-55ac8db955ae",
+        "evaluatedAt": "2026-12-16T10:39:38.389Z",
+        "partition": "fit",
+        "scope": "in-sample exploratory",
+        "inertia": 4.382305502427717,
+        "meanDistance": 0.02773938069525172,
+        "maxDistance": 0.05113451026899551,
+        "clusterSizes": [
+          1667,
+          1666,
+          1667
+        ],
+        "silhouette": {
+          "used": 500,
+          "population": 5000,
+          "seed": 42,
+          "sampling": "Seeded uniform sampling without replacement; silhouette computed on the induced subset",
+          "effectiveClusters": 3,
+          "value": 0.983612982447236,
+          "method": "sampled",
+          "durationMs": 13.400000005960464,
+          "warnings": [
+            "Approximate silhouette on a deterministic induced subset; small groups can be absent or become singletons."
+          ]
+        },
+        "durationMs": 18.69999998807907,
+        "warnings": []
+      },
+      "analysisWallMs": 140.80000001192093,
+      "multiK": null,
+      "singleRowMs": 0,
+      "warmSamples": 100,
+      "warmMedianMs": 0,
+      "warmP95Ms": 0.09999999403953552,
+      "serializationMs": 7.100000023841858,
+      "restoreMs": 14,
+      "exportMs": 26.5,
+      "importMs": 45.39999997615814,
+      "artifactBytes": 8136,
+      "archiveBytes": 6873,
+      "matrixBytes": 80000,
+      "trainingHeartbeats": 16,
+      "maximumDifference": 0,
+      "clusterEquivalent": true,
+      "memory": {
+        "mainThreadUsedJSHeapBytes": 67863380,
+        "approximate": true,
+        "workerHeapIncluded": false
+      }
+    },
+    {
+      "rows": 10000,
+      "dimensions": 2,
+      "k": 3,
+      "nInit": 5,
+      "maxIterations": 100,
+      "heldout": false,
+      "config": {
+        "algorithm": "k-means",
+        "k": 3,
+        "initialization": "kmeans++",
+        "nInit": 5,
+        "maxIterations": 100,
+        "tolerance": 0.0001,
+        "seed": 42
+      },
+      "encodedDimensions": 2,
+      "parseMs": 21.400000005960464,
+      "explorationMs": 57.19999998807907,
+      "preparationMs": 108.40000000596046,
+      "preparationHeartbeats": 21,
+      "trainingMs": 141.5,
+      "initializationMs": 79.90000000596046,
+      "winningInitialization": 0,
+      "iterations": 1,
+      "starts": [
+        {
+          "index": 0,
+          "seed": 42,
+          "inertia": 8.753902814917591,
+          "iterations": 1,
+          "converged": true,
+          "durationMs": 26.099999994039536,
+          "initializationMs": 17,
+          "recoveries": 0
+        },
+        {
+          "index": 1,
+          "seed": 2654435811,
+          "inertia": 8.753902814917591,
+          "iterations": 1,
+          "converged": true,
+          "durationMs": 20.700000017881393,
+          "initializationMs": 15.400000005960464,
+          "recoveries": 0
+        },
+        {
+          "index": 2,
+          "seed": 1013904284,
+          "inertia": 8.753902814917591,
+          "iterations": 1,
+          "converged": true,
+          "durationMs": 24.299999982118607,
+          "initializationMs": 18.599999994039536,
+          "recoveries": 0
+        },
+        {
+          "index": 3,
+          "seed": 3668340053,
+          "inertia": 8.753902814917591,
+          "iterations": 1,
+          "converged": true,
+          "durationMs": 27.200000017881393,
+          "initializationMs": 12.699999988079071,
+          "recoveries": 0
+        },
+        {
+          "index": 4,
+          "seed": 2027808526,
+          "inertia": 8.753902814917591,
+          "iterations": 1,
+          "converged": true,
+          "durationMs": 24.799999982118607,
+          "initializationMs": 16.200000017881393,
+          "recoveries": 0
+        }
+      ],
+      "converged": true,
+      "distanceCoordinateOperations": 1100030,
+      "fitInertia": 8.753902814917591,
+      "evaluation": {
+        "id": "81592498-f206-4104-bbf3-8c8fc51d75a1",
+        "runId": "8b67b1fa-ec60-407c-bc28-1f72b25c68d2",
+        "snapshotId": "674fa22b-81b3-433c-9233-abe3792e7ae2",
+        "evaluatedAt": "2026-12-16T10:39:39.182Z",
+        "partition": "fit",
+        "scope": "in-sample exploratory",
+        "inertia": 8.753902814917591,
+        "meanDistance": 0.027720872621167684,
+        "maxDistance": 0.05082876684155525,
+        "clusterSizes": [
+          3334,
+          3333,
+          3333
+        ],
+        "silhouette": {
+          "used": 500,
+          "population": 10000,
+          "seed": 42,
+          "sampling": "Seeded uniform sampling without replacement; silhouette computed on the induced subset",
+          "effectiveClusters": 3,
+          "value": 0.9838805380239256,
+          "method": "sampled",
+          "durationMs": 20.30000001192093,
+          "warnings": [
+            "Approximate silhouette on a deterministic induced subset; small groups can be absent or become singletons."
+          ]
+        },
+        "durationMs": 31.400000005960464,
+        "warnings": []
+      },
+      "analysisWallMs": 242.7999999821186,
+      "multiK": {
+        "durationMs": 377.7000000178814,
+        "scope": "in-sample exploratory",
+        "results": [
+          {
+            "k": 1,
+            "inertia": 19999.999999999967,
+            "silhouette": null,
+            "method": "undefined",
+            "iterations": 1
+          },
+          {
+            "k": 2,
+            "inertia": 7698.267714068154,
+            "silhouette": 0.7296545465160584,
+            "method": "sampled",
+            "iterations": 1
+          },
+          {
+            "k": 3,
+            "inertia": 8.753902814917591,
+            "silhouette": 0.9838805380239256,
+            "method": "sampled",
+            "iterations": 1
+          },
+          {
+            "k": 4,
+            "inertia": 7.7278237324954455,
+            "silhouette": 0.7427199997318479,
+            "method": "sampled",
+            "iterations": 10
+          }
+        ]
+      },
+      "singleRowMs": 0,
+      "warmSamples": 100,
+      "warmMedianMs": 0,
+      "warmP95Ms": 0.09999999403953552,
+      "serializationMs": 8.900000005960464,
+      "restoreMs": 13.099999994039536,
+      "exportMs": 19.099999994039536,
+      "importMs": 35.80000001192093,
+      "artifactBytes": 8153,
+      "archiveBytes": 6886,
+      "matrixBytes": 160000,
+      "trainingHeartbeats": 18,
+      "maximumDifference": 0,
+      "clusterEquivalent": true,
+      "memory": {
+        "mainThreadUsedJSHeapBytes": 70439612,
+        "approximate": true,
+        "workerHeapIncluded": false
+      }
+    },
+    {
+      "rows": 1000,
+      "dimensions": 8,
+      "k": 5,
+      "nInit": 3,
+      "maxIterations": 100,
+      "config": {
+        "algorithm": "k-means",
+        "k": 5,
+        "initialization": "kmeans++",
+        "nInit": 3,
+        "maxIterations": 100,
+        "tolerance": 0.0001,
+        "seed": 42
+      },
+      "encodedDimensions": 8,
+      "parseMs": 5,
+      "explorationMs": 12,
+      "preparationMs": 36.5,
+      "preparationHeartbeats": 9,
+      "trainingMs": 79.5,
+      "initializationMs": 10.300000011920929,
+      "winningInitialization": 2,
+      "iterations": 24,
+      "starts": [
+        {
+          "index": 0,
+          "seed": 42,
+          "inertia": 10.898497523650256,
+          "iterations": 21,
+          "converged": true,
+          "durationMs": 35,
+          "initializationMs": 4.800000011920929,
+          "recoveries": 0
+        },
+        {
+          "index": 1,
+          "seed": 2654435811,
+          "inertia": 10.856366217019804,
+          "iterations": 26,
+          "converged": true,
+          "durationMs": 19.899999976158142,
+          "initializationMs": 2.7000000178813934,
+          "recoveries": 0
+        },
+        {
+          "index": 2,
+          "seed": 1013904284,
+          "inertia": 10.72119020595857,
+          "iterations": 24,
+          "converged": true,
+          "durationMs": 18.799999982118607,
+          "initializationMs": 2.7999999821186066,
+          "recoveries": 0
+        }
+      ],
+      "converged": true,
+      "distanceCoordinateOperations": 3178840,
+      "fitInertia": 10.72119020595857,
+      "evaluation": {
+        "id": "52cce5c0-8ab6-4e8e-97bb-3a6a5bf678d7",
+        "runId": "2bb3ff50-f355-48be-a587-f012f927734e",
+        "snapshotId": "3482768d-9737-42ff-a4f7-13eeb993c3e7",
+        "evaluatedAt": "2026-12-16T10:39:40.122Z",
+        "partition": "fit",
+        "scope": "in-sample exploratory",
+        "inertia": 10.72119020595857,
+        "meanDistance": 0.10168127799815674,
+        "maxDistance": 0.15781325408437225,
+        "clusterSizes": [
+          166,
+          334,
+          178,
+          167,
+          155
+        ],
+        "silhouette": {
+          "used": 500,
+          "population": 1000,
+          "seed": 42,
+          "sampling": "Seeded uniform sampling without replacement; silhouette computed on the induced subset",
+          "effectiveClusters": 5,
+          "value": 0.3992280759107359,
+          "method": "sampled",
+          "durationMs": 13.099999994039536,
+          "warnings": [
+            "Approximate silhouette on a deterministic induced subset; small groups can be absent or become singletons."
+          ]
+        },
+        "durationMs": 16.599999994039536,
+        "warnings": []
+      },
+      "analysisWallMs": 162.40000000596046,
+      "multiK": null,
+      "singleRowMs": 0,
+      "warmSamples": 100,
+      "warmMedianMs": 0,
+      "warmP95Ms": 0.09999999403953552,
+      "serializationMs": 9,
+      "restoreMs": 19,
+      "exportMs": 28.400000005960464,
+      "importMs": 35.099999994039536,
+      "artifactBytes": 15487,
+      "archiveBytes": 9660,
+      "matrixBytes": 64000,
+      "trainingHeartbeats": 12,
+      "maximumDifference": 0,
+      "clusterEquivalent": true,
+      "memory": {
+        "mainThreadUsedJSHeapBytes": 73003217,
+        "approximate": true,
+        "workerHeapIncluded": false
+      }
+    },
+    {
+      "rows": 10000,
+      "dimensions": 8,
+      "k": 5,
+      "nInit": 3,
+      "maxIterations": 50,
+      "config": {
+        "algorithm": "k-means",
+        "k": 5,
+        "initialization": "kmeans++",
+        "nInit": 3,
+        "maxIterations": 50,
+        "tolerance": 0.0001,
+        "seed": 42
+      },
+      "encodedDimensions": 8,
+      "parseMs": 114.80000001192093,
+      "explorationMs": 213.19999998807907,
+      "preparationMs": 485.09999999403954,
+      "preparationHeartbeats": 62,
+      "trainingMs": 696,
+      "initializationMs": 144.59999999403954,
+      "winningInitialization": 2,
+      "iterations": 39,
+      "starts": [
+        {
+          "index": 0,
+          "seed": 42,
+          "inertia": 107.11169449832126,
+          "iterations": 17,
+          "converged": true,
+          "durationMs": 145.69999998807907,
+          "initializationMs": 44.099999994039536,
+          "recoveries": 0
+        },
+        {
+          "index": 1,
+          "seed": 2654435811,
+          "inertia": 108.82897217579382,
+          "iterations": 50,
+          "converged": false,
+          "durationMs": 190.7999999821186,
+          "initializationMs": 40.599999994039536,
+          "recoveries": 0
+        },
+        {
+          "index": 2,
+          "seed": 1013904284,
+          "inertia": 107.106854720757,
+          "iterations": 39,
+          "converged": true,
+          "durationMs": 317.7000000178814,
+          "initializationMs": 59.900000005960464,
+          "recoveries": 0
+        }
+      ],
+      "converged": true,
+      "distanceCoordinateOperations": 45764240,
+      "fitInertia": 107.106854720757,
+      "evaluation": {
+        "id": "36040371-7fee-43b7-8bfa-90d58d771071",
+        "runId": "9b8fa87e-d81d-4c57-94b1-6485a1225317",
+        "snapshotId": "3afaab59-948c-4ddd-a137-f2ba9ef169fe",
+        "evaluatedAt": "2026-12-16T10:39:42.435Z",
+        "partition": "fit",
+        "scope": "in-sample exploratory",
+        "inertia": 107.106854720757,
+        "meanDistance": 0.10176035109167693,
+        "maxDistance": 0.16197488768856802,
+        "clusterSizes": [
+          3333,
+          1649,
+          1686,
+          1648,
+          1684
+        ],
+        "silhouette": {
+          "used": 500,
+          "population": 10000,
+          "seed": 42,
+          "sampling": "Seeded uniform sampling without replacement; silhouette computed on the induced subset",
+          "effectiveClusters": 5,
+          "value": 0.37233874274602147,
+          "method": "sampled",
+          "durationMs": 30.200000017881393,
+          "warnings": [
+            "Approximate silhouette on a deterministic induced subset; small groups can be absent or become singletons."
+          ]
+        },
+        "durationMs": 49,
+        "warnings": []
+      },
+      "analysisWallMs": 606.5,
+      "multiK": null,
+      "singleRowMs": 0,
+      "warmSamples": 100,
+      "warmMedianMs": 0,
+      "warmP95Ms": 0.09999999403953552,
+      "serializationMs": 11.099999994039536,
+      "restoreMs": 18.200000017881393,
+      "exportMs": 24.799999982118607,
+      "importMs": 61.70000001788139,
+      "artifactBytes": 18245,
+      "archiveBytes": 10456,
+      "matrixBytes": 640000,
+      "trainingHeartbeats": 76,
+      "maximumDifference": 0,
+      "clusterEquivalent": true,
+      "memory": {
+        "mainThreadUsedJSHeapBytes": 54376470,
+        "approximate": true,
+        "workerHeapIncluded": false
+      }
+    },
+    {
+      "rows": 10000,
+      "dimensions": 20,
+      "k": 6,
+      "nInit": 2,
+      "maxIterations": 50,
+      "config": {
+        "algorithm": "k-means",
+        "k": 6,
+        "initialization": "kmeans++",
+        "nInit": 2,
+        "maxIterations": 50,
+        "tolerance": 0.0001,
+        "seed": 42
+      },
+      "encodedDimensions": 20,
+      "parseMs": 270.40000000596046,
+      "explorationMs": 628.0999999940395,
+      "preparationMs": 1771.5999999940395,
+      "preparationHeartbeats": 41,
+      "trainingMs": 1277.5,
+      "initializationMs": 211,
+      "winningInitialization": 0,
+      "iterations": 49,
+      "starts": [
+        {
+          "index": 0,
+          "seed": 42,
+          "inertia": 316.7199423274267,
+          "iterations": 49,
+          "converged": true,
+          "durationMs": 598.6999999880791,
+          "initializationMs": 112.09999999403954,
+          "recoveries": 0
+        },
+        {
+          "index": 1,
+          "seed": 2654435811,
+          "inertia": 318.47231422622076,
+          "iterations": 50,
+          "converged": false,
+          "durationMs": 591.8000000119209,
+          "initializationMs": 98.90000000596046,
+          "recoveries": 0
+        }
+      ],
+      "converged": true,
+      "distanceCoordinateOperations": 125611880,
+      "fitInertia": 316.7199423274267,
+      "evaluation": {
+        "id": "7083b46e-5871-4748-bfab-4372be36b3d2",
+        "runId": "a4d09be7-f944-4bcf-b63e-7b235d84b8b5",
+        "snapshotId": "5393d5e1-d3af-4320-86f5-7d015b2a3cf6",
+        "evaluatedAt": "2026-12-16T10:39:51.127Z",
+        "partition": "fit",
+        "scope": "in-sample exploratory",
+        "inertia": 316.7199423274267,
+        "meanDistance": 0.17692681242171493,
+        "maxDistance": 0.24126074723280533,
+        "clusterSizes": [
+          1641,
+          1693,
+          1653,
+          1640,
+          1693,
+          1680
+        ],
+        "silhouette": {
+          "used": 500,
+          "population": 10000,
+          "seed": 42,
+          "sampling": "Seeded uniform sampling without replacement; silhouette computed on the induced subset",
+          "effectiveClusters": 6,
+          "value": 0.03914912966181969,
+          "method": "sampled",
+          "durationMs": 25.200000017881393,
+          "warnings": [
+            "Approximate silhouette on a deterministic induced subset; small groups can be absent or become singletons."
+          ]
+        },
+        "durationMs": 45.400000005960464,
+        "warnings": []
+      },
+      "analysisWallMs": 1474.0999999940395,
+      "multiK": null,
+      "singleRowMs": 0.09999999403953552,
+      "warmSamples": 100,
+      "warmMedianMs": 0,
+      "warmP95Ms": 0.10000002384185791,
+      "serializationMs": 10.699999988079071,
+      "restoreMs": 21,
+      "exportMs": 31.5,
+      "importMs": 48.80000001192093,
+      "artifactBytes": 28174,
+      "archiveBytes": 14109,
+      "matrixBytes": 1600000,
+      "trainingHeartbeats": 140,
+      "maximumDifference": 0,
+      "clusterEquivalent": true,
+      "memory": {
+        "mainThreadUsedJSHeapBytes": 135639665,
+        "approximate": true,
+        "workerHeapIncluded": false
+      }
+    },
+    {
+      "rows": 10000,
+      "dimensions": 2,
+      "k": 3,
+      "nInit": 5,
+      "maxIterations": 100,
+      "heldout": true,
+      "config": {
+        "algorithm": "k-means",
+        "k": 3,
+        "initialization": "kmeans++",
+        "nInit": 5,
+        "maxIterations": 100,
+        "tolerance": 0.0001,
+        "seed": 42
+      },
+      "encodedDimensions": 2,
+      "parseMs": 24.80000001192093,
+      "explorationMs": 63.69999998807907,
+      "preparationMs": 224.7999999821186,
+      "preparationHeartbeats": 34,
+      "trainingMs": 135.5,
+      "initializationMs": 81.10000002384186,
+      "winningInitialization": 0,
+      "iterations": 1,
+      "starts": [
+        {
+          "index": 0,
+          "seed": 42,
+          "inertia": 7.039011072535269,
+          "iterations": 1,
+          "converged": true,
+          "durationMs": 29.400000005960464,
+          "initializationMs": 21.200000017881393,
+          "recoveries": 0
+        },
+        {
+          "index": 1,
+          "seed": 2654435811,
+          "inertia": 7.039011072535269,
+          "iterations": 1,
+          "converged": true,
+          "durationMs": 20.30000001192093,
+          "initializationMs": 13.299999982118607,
+          "recoveries": 0
+        },
+        {
+          "index": 2,
+          "seed": 1013904284,
+          "inertia": 7.039011072535269,
+          "iterations": 1,
+          "converged": true,
+          "durationMs": 28.30000001192093,
+          "initializationMs": 23.30000001192093,
+          "recoveries": 0
+        },
+        {
+          "index": 3,
+          "seed": 3668340053,
+          "inertia": 7.039011072535269,
+          "iterations": 1,
+          "converged": true,
+          "durationMs": 22.400000005960464,
+          "initializationMs": 12,
+          "recoveries": 0
+        },
+        {
+          "index": 4,
+          "seed": 2027808526,
+          "inertia": 7.039011072535269,
+          "iterations": 1,
+          "converged": true,
+          "durationMs": 17.400000005960464,
+          "initializationMs": 11.300000011920929,
+          "recoveries": 0
+        }
+      ],
+      "converged": true,
+      "distanceCoordinateOperations": 880030,
+      "fitInertia": 7.039011072535269,
+      "evaluation": {
+        "id": "45828923-5cd8-4eae-aa68-2f552d1794a1",
+        "runId": "568d2cd1-e1fd-48c6-8b28-820d8cd0a4da",
+        "snapshotId": "71afa0cb-93b4-4c2e-b487-2959f860681f",
+        "evaluatedAt": "2026-12-16T10:39:52.359Z",
+        "partition": "evaluation",
+        "scope": "held-out validation",
+        "inertia": 1.7121555677660587,
+        "meanDistance": 0.02733014769879972,
+        "maxDistance": 0.05104479494059689,
+        "clusterSizes": [
+          672,
+          656,
+          672
+        ],
+        "silhouette": {
+          "used": 500,
+          "population": 2000,
+          "seed": 42,
+          "sampling": "Seeded uniform sampling without replacement; silhouette computed on the induced subset",
+          "effectiveClusters": 3,
+          "value": 0.9833490158629571,
+          "method": "sampled",
+          "durationMs": 14.099999994039536,
+          "warnings": [
+            "Approximate silhouette on a deterministic induced subset; small groups can be absent or become singletons."
+          ]
+        },
+        "durationMs": 18.099999994039536,
+        "warnings": []
+      },
+      "analysisWallMs": 245.2000000178814,
+      "multiK": null,
+      "singleRowMs": 0,
+      "warmSamples": 100,
+      "warmMedianMs": 0,
+      "warmP95Ms": 0,
+      "serializationMs": 9.599999994039536,
+      "restoreMs": 16.5,
+      "exportMs": 18.700000017881393,
+      "importMs": 30,
+      "artifactBytes": 8144,
+      "archiveBytes": 6876,
+      "matrixBytes": 160000,
+      "trainingHeartbeats": 19,
+      "maximumDifference": 0,
+      "clusterEquivalent": true,
+      "memory": {
+        "mainThreadUsedJSHeapBytes": 77236095,
+        "approximate": true,
+        "workerHeapIncluded": false
+      }
+    }
+  ]
+}

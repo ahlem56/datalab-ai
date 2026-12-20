@@ -1,0 +1,28 @@
+import {RuntimeModelRegistry,loadedModelCapacity} from '../../core/registry/ModelRegistry'
+import {SerializerRegistry} from '../../core/registry/SerializerRegistry'
+import {OperationController} from '../../core/lifecycle/operation'
+import type {OperationContext} from '../../core/lifecycle/operation'
+import type {EngineCapabilities} from '../../core/capabilities/engineCapabilities'
+import {mlOperations} from '../../operationCoordinator'
+import {prepareClustering} from './preparation'
+import {clusteringWorker} from './execution'
+import type {ClusteringFitInput} from './runtime'
+import {squaredDistance} from './distance'
+import {transformInput} from '../../tabular/features'
+import {serializeClustering,deserializeClustering,CLUSTER_ENGINE_ID} from './artifact'
+import type {ClusteringDataset,ClusteringPreprocessingConfiguration,PreparedClusteringDataset,KMeansModel,KMeansConfiguration,ClusteringHandle,ClusteringPredictionInput,ClusteringPredictionResult,ClusteringDatasetSnapshot,ClusterAnalysis,ClusterCountAnalysis} from './types'
+export class ClusteringEngine{
+ readonly id=CLUSTER_ENGINE_ID;readonly task='clustering' as const;readonly version='1.0.0';readonly algorithmIds=['k-means'] as const
+ readonly capabilities:EngineCapabilities={requiresLabels:false,validationPartitions:true,testPartitions:false,epochs:false,batches:false,checkpoints:false,cancellation:'cooperative',progress:['stages','iterations'],classScores:false,numericalPredictions:false,clusterAssignment:true,webcamInput:false,imageInput:false,featureImportance:false,serialization:true,standaloneExport:true}
+ readonly registry=new RuntimeModelRegistry<KMeansModel,ClusteringHandle,undefined>(()=>{},loadedModelCapacity);readonly operation=new OperationController();readonly serializers=new SerializerRegistry()
+ constructor(){this.serializers.register({identity:{task:this.task,engineId:this.id,algorithmId:'k-means',format:'datalab-kmeans-json',version:'1.0.0'},restore:async input=>this.register(await deserializeClustering(input))})}
+ register(model:KMeansModel,origin:ClusteringHandle['origin']='trained'){const handle:ClusteringHandle={origin,id:crypto.randomUUID(),task:this.task,engineId:this.id,algorithmId:'k-means',runId:model.runId,snapshotId:model.snapshotId,preprocessing:{id:'clustering-features',version:'1.0.0'},runtime:{id:'typescript-kmeans',version:'1.0.0'}};this.registry.register(model,handle,undefined);return handle}
+ readonly dataset={validate:(input:{dataset:ClusteringDataset;config:ClusteringPreprocessingConfiguration})=>{try{prepareClustering(input.dataset,input.config);return {valid:true,issues:[]}}catch(error){return {valid:false,issues:[{code:'CLUSTER_DATA',severity:'error' as const,message:String(error)}]}}},prepare:(input:{dataset:ClusteringDataset;config:ClusteringPreprocessingConfiguration},context:OperationContext)=>{context.throwIfCancelled();context.stage('preparing');return clusteringWorker<PreparedClusteringDataset>({kind:'prepare',...input},context.signal,(completed,total,stage)=>context.report({kind:'stages',completed,total,stage}))}}
+ readonly training={train:async(input:ClusteringFitInput,config:KMeansConfiguration,context:OperationContext)=>{this.registry.assertCapacity();context.throwIfCancelled();context.stage('training');const model=await clusteringWorker<KMeansModel>({kind:'fit',input,config},context.signal,(completed,total,stage)=>context.report({kind:'stages',completed,total,stage}));context.throwIfCancelled();return this.register(model)}}
+ train(input:ClusteringFitInput,config:KMeansConfiguration){return this.operation.run(async context=>{context.onCleanup(mlOperations.acquire('clustering training'));return this.training.train(input,config,context)})}
+ readonly prediction={predict:async(handle:ClusteringHandle,input:ClusteringPredictionInput,context:OperationContext):Promise<ClusteringPredictionResult>=>{context.throwIfCancelled();const lease=this.registry.acquire(handle.id),start=performance.now();try{const model=lease.model,transformed=transformInput(model.fitted,input),squared=model.learned.centroids.map(c=>squaredDistance(transformed.values,c)),cluster=squared.indexOf(Math.min(...squared)),distances=squared.map(Math.sqrt);return {cluster,name:model.names[cluster],distance:distances[cluster],distances,warnings:[...transformed.warnings,'Centroid distances are not probabilities; cluster IDs belong to this fitted model.'],durationMs:performance.now()-start}}finally{lease.release()}}}
+ readonly evaluation={analyze:async(handle:ClusteringHandle,dataset:ClusteringDataset,snapshot:ClusteringDatasetSnapshot,context:OperationContext,partition?:'fit'|'evaluation')=>{const lease=this.registry.acquire(handle.id),release=mlOperations.acquire('clustering evaluation');try{return await clusteringWorker<ClusterAnalysis>({kind:'analyze',dataset,snapshot,model:lease.model,partition},context.signal,(completed,total,stage)=>context.report({kind:'stages',completed,total,stage}))}finally{lease.release();release()}},explore:(prepared:PreparedClusteringDataset,config:KMeansConfiguration,ks:readonly number[],context:OperationContext)=>clusteringWorker<ClusterCountAnalysis>({kind:'explore',prepared,config,ks},context.signal,(completed,total,stage)=>context.report({kind:'stages',completed,total,stage}))}
+ readonly serialization={serialize:async(handle:ClusteringHandle)=>{const lease=this.registry.acquire(handle.id);try{return await serializeClustering(lease.model)}finally{lease.release()}},restore:async(input:unknown)=>this.serializers.restore(input)}
+ readonly models={dispose:(handle:ClusteringHandle)=>this.registry.remove(handle.id)}
+}
+export const clusteringEngine=new ClusteringEngine()

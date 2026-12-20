@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-17",
+  "phase": 5,
+  "native": {
+    "passed": 233,
+    "failed": 0,
+    "baselineExisting": 214,
+    "newFocused": 19,
+    "suites": {
+      "core": 13,
+      "projects": 10,
+      "dataset": 14,
+      "training": 11,
+      "evaluation": 10,
+      "persistence": 3,
+      "export": 2,
+      "benchmark": 3,
+      "inference": 7,
+      "tabular": 22,
+      "regression": 20,
+      "nlp": 25,
+      "clustering": 27,
+      "platform": 5,
+      "datasetStudio": 17,
+      "trainingStudio": 25,
+      "evaluationStudio": 19
+    },
+    "evidence": [
+      "node_modules/.tmp/phase5-native.log",
+      "node_modules/.tmp/phase5-focused-final.log"
+    ],
+    "baselineAttempt": "Initial known autosave timing assertion failed (pending vs failed); complete subsequent regression passed without assertion changes."
+  },
+  "checks": {
+    "strictTypeScriptAndProductionBuild": "passed",
+    "eslint": "passed",
+    "browserModesPassed": 25,
+    "browserModesFailed": 0
+  },
+  "evaluationStudio": {
+    "before": {
+      "outcomes": [
+        {
+          "task": "tabular-classification",
+          "metrics": true,
+          "confusionInteraction": true,
+          "inspectedExamples": 12,
+          "reportMatchesStored": true,
+          "defaultReportExcludesExamples": true,
+          "weightsUnchanged": true,
+          "reopenWithoutEvaluation": true,
+          "incompatibleSourceBlocked": true,
+          "historicalResultPreserved": true,
+          "playgroundHandoff": true
+        },
+        {
+          "task": "regression",
+          "metrics": true,
+          "confusionInteraction": false,
+          "inspectedExamples": 22,
+          "reportMatchesStored": true,
+          "defaultReportExcludesExamples": true,
+          "weightsUnchanged": true,
+          "reopenWithoutEvaluation": true,
+          "incompatibleSourceBlocked": true,
+          "historicalResultPreserved": true,
+          "playgroundHandoff": true
+        },
+        {
+          "task": "text-classification",
+          "metrics": true,
+          "confusionInteraction": true,
+          "inspectedExamples": 11,
+          "reportMatchesStored": true,
+          "defaultReportExcludesExamples": true,
+          "weightsUnchanged": true,
+          "reopenWithoutEvaluation": true,
+          "incompatibleSourceBlocked": true,
+          "historicalResultPreserved": true,
+          "playgroundHandoff": true
+        },
+        {
+          "task": "clustering",
+          "metrics": true,
+          "confusionInteraction": false,
+          "inspectedExamples": 0,
+          "reportMatchesStored": true,
+          "defaultReportExcludesExamples": true,
+          "weightsUnchanged": true,
+          "reopenWithoutEvaluation": true,
+          "incompatibleSourceBlocked": true,
+          "historicalResultPreserved": true,
+          "playgroundHandoff": true
+        },
+        {
+          "task": "image-classification",
+          "confusionInteraction": true,
+          "selectedSampleExport": true,
+          "defaultReportExcludesExamples": true,
+          "reportMatchesStored": true,
+          "headWeightsUnchanged": true,
+          "backboneWeightsUnchanged": true,
+          "persistentEvaluation": true
+        }
+      ],
+      "source": "Controlled synthetic CSVs and image pixels, actual fitted models, frozen snapshots and stored metrics; no real-world accuracy claim."
+    },
+    "after": {
+      "storedImageEvaluationRestored": true,
+      "snapshot": "98cc5b65-9fe6-463c-95d1-19efa18bdff9@2026-12-17T21:47:41.793Z",
+      "recordId": "a5cf4ceb-f087-4b6e-a0c8-0a08eea0ab5b",
+      "samples": 12,
+      "noFreshEvaluationRequested": true
+    }
+  },
+  "network": {
+    "nonReadRequests": 0,
+    "payloadRequests": 0,
+    "externalDuringPrivatePhase": 0,
+    "scope": "All latest successful modes; public pretrained dependency download phases are explicit."
+  },
+  "constraints": {
+    "dependenciesChanged": 0,
+    "schemaChanges": 0,
+    "databaseVersion": 7,
+    "newMLAlgorithms": 0,
+    "trainingBehaviorChanged": false,
+    "phase6Started": false
+  },
+  "limits": [
+    "Synthetic integration is not real-dataset or production-quality acceptance.",
+    "Native print/PDF, intended spreadsheet applications, screen readers, physical cameras and target-device stress remain manual.",
+    "Classical tabular/regression evaluation is synchronous and has no mid-computation cancellation.",
+    "Historical raw data is not automatically archived; missing original previews are unavailable.",
+    "Existing bundle-size advisory remains."
+  ],
+  "screenshots": [
+    "phase5-evaluation-desktop.png",
+    "phase5-evaluation-mobile.png"
+  ]
+}

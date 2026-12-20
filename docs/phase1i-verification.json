@@ -1,0 +1,262 @@
+{
+  "date": "2026-12-16T09:36:11.547Z",
+  "runtime": "v24.24.0",
+  "scope": "Local Windows, headless Chromium 158/SwiftShader and CPU fallback. Public reference/native and synthetic/browser contexts reported separately.",
+  "initialBaseline": {
+    "pass": 115,
+    "fail": 0
+  },
+  "suites": [
+    {
+      "name": "core",
+      "pass": 13,
+      "fail": 0
+    },
+    {
+      "name": "existing-tests",
+      "pass": 102,
+      "fail": 0
+    },
+    {
+      "name": "nlp-tests",
+      "pass": 25,
+      "fail": 0
+    }
+  ],
+  "previousBaseline": 115,
+  "newNLPTests": 25,
+  "total": 140,
+  "naiveBayesFirst": {
+    "status": "passed before Logistic Regression implementation/availability",
+    "controlledBrowserDatasets": [
+      "Controlled Spam",
+      "Controlled Sentiment",
+      "Controlled Multiclass"
+    ],
+    "reload": {
+      "sourceRestored": true,
+      "exactPartitionsVocabularyIDF": true,
+      "lazyModels": true,
+      "historyRestored": true,
+      "reloadMaxDifference": 0,
+      "zipMaxDifference": 0,
+      "classEquivalent": true,
+      "noRetraining": true,
+      "emptyRejected": true,
+      "unknownOnlyWarning": true
+    },
+    "standalone": [
+      {
+        "scenario": "Controlled Spam",
+        "algorithm": "tfidf-naive-bayes",
+        "absoluteDifference": 0,
+        "relativeDifference": 0
+      },
+      {
+        "scenario": "Controlled Sentiment",
+        "algorithm": "tfidf-naive-bayes",
+        "absoluteDifference": 0,
+        "relativeDifference": 0
+      },
+      {
+        "scenario": "Controlled Multiclass",
+        "algorithm": "tfidf-naive-bayes",
+        "absoluteDifference": 0,
+        "relativeDifference": 0
+      }
+    ]
+  },
+  "strictTypeScript": "passed via core type tests and tsc -b production build",
+  "build": "passed; pre-existing large image-runtime chunk advisory",
+  "eslint": "passed",
+  "mobileNetSmoke": {
+    "status": "passed",
+    "exitCode": 0,
+    "backend": "cpu",
+    "featureDimension": 1280,
+    "repeatedPredictions": 5,
+    "stableTensors": 108
+  },
+  "browserModes": [
+    {
+      "mode": "nlp",
+      "status": "passed",
+      "network": {
+        "requests": 466,
+        "nonReadRequests": 0,
+        "payloadRequests": 0,
+        "destinations": [
+          "127.0.0.1",
+          "tfhub.dev",
+          "www.kaggle.com",
+          "storage.googleapis.com"
+        ],
+        "externalDuringPrivatePhase": 0
+      }
+    },
+    {
+      "mode": "nlp-benchmark",
+      "status": "passed",
+      "network": {
+        "requests": 255,
+        "nonReadRequests": 0,
+        "payloadRequests": 0,
+        "destinations": [
+          "127.0.0.1",
+          "tfhub.dev",
+          "www.kaggle.com",
+          "storage.googleapis.com"
+        ],
+        "externalDuringPrivatePhase": 0
+      }
+    },
+    {
+      "mode": "nlp-production",
+      "status": "passed",
+      "network": {
+        "requests": 31,
+        "nonReadRequests": 0,
+        "payloadRequests": 0,
+        "destinations": [
+          "127.0.0.1",
+          "tfhub.dev",
+          "www.kaggle.com",
+          "storage.googleapis.com"
+        ],
+        "externalDuringPrivatePhase": 0
+      }
+    },
+    {
+      "mode": "regression",
+      "status": "passed",
+      "network": {
+        "requests": 581,
+        "nonReadRequests": 0,
+        "payloadRequests": 0,
+        "destinations": [
+          "127.0.0.1",
+          "tfhub.dev",
+          "www.kaggle.com",
+          "storage.googleapis.com"
+        ],
+        "externalDuringPrivatePhase": 0
+      }
+    },
+    {
+      "mode": "regression-benchmark",
+      "status": "passed",
+      "network": {
+        "requests": 213,
+        "nonReadRequests": 0,
+        "payloadRequests": 0,
+        "destinations": [
+          "127.0.0.1",
+          "tfhub.dev",
+          "www.kaggle.com",
+          "storage.googleapis.com"
+        ],
+        "externalDuringPrivatePhase": 0
+      }
+    },
+    {
+      "mode": "regression-production",
+      "status": "passed",
+      "network": {
+        "requests": 24,
+        "nonReadRequests": 0,
+        "payloadRequests": 0,
+        "destinations": [
+          "127.0.0.1",
+          "tfhub.dev",
+          "www.kaggle.com",
+          "storage.googleapis.com"
+        ],
+        "externalDuringPrivatePhase": 0
+      }
+    },
+    {
+      "mode": "tabular",
+      "status": "passed",
+      "network": {
+        "requests": 436,
+        "nonReadRequests": 0,
+        "payloadRequests": 0,
+        "destinations": [
+          "127.0.0.1",
+          "tfhub.dev",
+          "www.kaggle.com",
+          "storage.googleapis.com"
+        ],
+        "externalDuringPrivatePhase": 0
+      }
+    },
+    {
+      "mode": "architecture",
+      "status": "passed",
+      "network": {
+        "requests": 666,
+        "nonReadRequests": 0,
+        "payloadRequests": 0,
+        "destinations": [
+          "127.0.0.1",
+          "tfhub.dev",
+          "www.kaggle.com",
+          "storage.googleapis.com",
+          "cdn.jsdelivr.net"
+        ],
+        "externalDuringPrivatePhase": 0
+      }
+    },
+    {
+      "mode": "projects",
+      "status": "passed",
+      "network": {
+        "requests": 596,
+        "nonReadRequests": 0,
+        "payloadRequests": 0,
+        "destinations": [
+          "127.0.0.1",
+          "tfhub.dev",
+          "www.kaggle.com",
+          "storage.googleapis.com"
+        ],
+        "externalDuringPrivatePhase": 0
+      }
+    },
+    {
+      "mode": "ui --cpu",
+      "status": "passed",
+      "network": {
+        "requests": 215,
+        "nonReadRequests": 0,
+        "payloadRequests": 0,
+        "destinations": [
+          "127.0.0.1",
+          "tfhub.dev",
+          "www.kaggle.com",
+          "storage.googleapis.com"
+        ],
+        "externalDuringPrivatePhase": 0
+      }
+    }
+  ],
+  "fixtureHashes": {
+    "uci-sms.csv": "e057cee3d0a42c2cd8f805d0333fc98159627fb10d2161829a9c0d30afdd1d77",
+    "uci-sentiment.csv": "5d9919f8fd73e097643a9855260176257067b73c4e73ecd3ff51981ae2b194ea",
+    "uci-sms-original-readme.txt": "8753cd2d3cab68f80c8257851b8c2037778c267f55accb6fd1b5a2e32d36a84e",
+    "uci-sentiment-original-readme.txt": "736c26aa54e3614459e50314ece0698051f0923d108ed53938dcb1aa0483bfd4"
+  },
+  "limitations": [
+    "Default 200-iteration logistic SMS model equals majority baseline; validate configuration/convergence before practical use",
+    "Uncalibrated scores; no universal linguistic or Derja sentiment claim",
+    "Main-thread heap readings are approximate and exclude Worker heap"
+  ],
+  "pendingManual": [
+    "Regular browser close/reopen on the target device",
+    "Physical-device speed/peak memory",
+    "Longer or high-cardinality/diverse real corpora near combined limits",
+    "Independent French/Arabic/Derja labelled datasets",
+    "Inherited real Bank Marketing, real TrashNet, physical camera and 500-image acceptance"
+  ],
+  "phase1J": "not started"
+}

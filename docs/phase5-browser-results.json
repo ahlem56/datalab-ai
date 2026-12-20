@@ -1,0 +1,76 @@
+{
+  "before": {
+    "outcomes": [
+      {
+        "task": "tabular-classification",
+        "metrics": true,
+        "confusionInteraction": true,
+        "inspectedExamples": 12,
+        "reportMatchesStored": true,
+        "defaultReportExcludesExamples": true,
+        "weightsUnchanged": true,
+        "reopenWithoutEvaluation": true,
+        "incompatibleSourceBlocked": true,
+        "historicalResultPreserved": true,
+        "playgroundHandoff": true
+      },
+      {
+        "task": "regression",
+        "metrics": true,
+        "confusionInteraction": false,
+        "inspectedExamples": 22,
+        "reportMatchesStored": true,
+        "defaultReportExcludesExamples": true,
+        "weightsUnchanged": true,
+        "reopenWithoutEvaluation": true,
+        "incompatibleSourceBlocked": true,
+        "historicalResultPreserved": true,
+        "playgroundHandoff": true
+      },
+      {
+        "task": "text-classification",
+        "metrics": true,
+        "confusionInteraction": true,
+        "inspectedExamples": 11,
+        "reportMatchesStored": true,
+        "defaultReportExcludesExamples": true,
+        "weightsUnchanged": true,
+        "reopenWithoutEvaluation": true,
+        "incompatibleSourceBlocked": true,
+        "historicalResultPreserved": true,
+        "playgroundHandoff": true
+      },
+      {
+        "task": "clustering",
+        "metrics": true,
+        "confusionInteraction": false,
+        "inspectedExamples": 0,
+        "reportMatchesStored": true,
+        "defaultReportExcludesExamples": true,
+        "weightsUnchanged": true,
+        "reopenWithoutEvaluation": true,
+        "incompatibleSourceBlocked": true,
+        "historicalResultPreserved": true,
+        "playgroundHandoff": true
+      },
+      {
+        "task": "image-classification",
+        "confusionInteraction": true,
+        "selectedSampleExport": true,
+        "defaultReportExcludesExamples": true,
+        "reportMatchesStored": true,
+        "headWeightsUnchanged": true,
+        "backboneWeightsUnchanged": true,
+        "persistentEvaluation": true
+      }
+    ],
+    "source": "Controlled synthetic CSVs and image pixels, actual fitted models, frozen snapshots and stored metrics; no real-world accuracy claim."
+  },
+  "after": {
+    "storedImageEvaluationRestored": true,
+    "snapshot": "98cc5b65-9fe6-463c-95d1-19efa18bdff9@2026-12-17T21:47:41.793Z",
+    "recordId": "a5cf4ceb-f087-4b6e-a0c8-0a08eea0ab5b",
+    "samples": 12,
+    "noFreshEvaluationRequested": true
+  }
+}

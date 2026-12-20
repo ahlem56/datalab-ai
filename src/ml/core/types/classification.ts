@@ -1,0 +1,5 @@
+import type { LabelMapping } from './domain'
+export interface PerClassMetrics { readonly classId: string; readonly name: string; readonly index: number; readonly truePositives: number; readonly falsePositives: number; readonly falseNegatives: number; readonly precision: number; readonly recall: number; readonly f1: number; readonly support: number }
+export interface ClassificationMetrics { readonly accuracy: number; readonly loss?: number; readonly correct: number; readonly incorrect: number; readonly total: number; readonly macroPrecision: number; readonly macroRecall: number; readonly macroF1: number; readonly weightedF1: number; readonly perClass: readonly PerClassMetrics[]; readonly warnings: readonly string[] }
+export interface ConfusionMatrix { readonly labels: LabelMapping; readonly counts: readonly (readonly number[])[]; readonly normalized: readonly (readonly number[])[] }
+export interface ClassificationReport { readonly runId: string; readonly snapshotId: string; readonly metrics: ClassificationMetrics }

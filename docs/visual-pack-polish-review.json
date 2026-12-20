@@ -1,0 +1,219 @@
+{
+  "scope": "Focused visual-pack UI polish; Phase 7 not started",
+  "images": 10,
+  "unitTests": {
+    "interface": 8,
+    "platform": 5,
+    "failed": 0
+  },
+  "checks": {
+    "typescript": true,
+    "build": true,
+    "lint": true
+  },
+  "browser": {
+    "before": {
+      "created": [
+        "Recognize images",
+        "Predict a category",
+        "Predict a value",
+        "Classify text",
+        "Discover groups"
+      ],
+      "fiveStepWorkflow": true,
+      "gridAndList": true,
+      "goalThenNaming": true,
+      "search": true,
+      "modeChangesPreserveProjectAndWeights": true,
+      "realRegressionPrediction": 2.6645352591003757e-15,
+      "fontsReady": "loaded",
+      "visualPackImagesLoaded": 10,
+      "scrollAndFocus": true,
+      "ordinaryInputRetainsScroll": true,
+      "cardOverflowActions": true,
+      "csvDrop": true
+    },
+    "after": {
+      "expertPreferenceSurvivesReload": true,
+      "projectAndParametersSurviveReload": true
+    },
+    "viewports": [
+      {
+        "page": "landing",
+        "viewport": "desktop",
+        "overflow": false,
+        "brokenImages": 0,
+        "background": "rgb(12, 12, 13)"
+      },
+      {
+        "page": "projects",
+        "viewport": "desktop",
+        "overflow": false,
+        "brokenImages": 0,
+        "background": "rgb(12, 12, 13)"
+      },
+      {
+        "page": "dataset",
+        "viewport": "desktop",
+        "overflow": false,
+        "brokenImages": 0,
+        "background": "rgb(12, 12, 13)"
+      },
+      {
+        "page": "training",
+        "viewport": "desktop",
+        "overflow": false,
+        "brokenImages": 0,
+        "background": "rgb(12, 12, 13)"
+      },
+      {
+        "page": "evaluation",
+        "viewport": "desktop",
+        "overflow": false,
+        "brokenImages": 0,
+        "background": "rgb(12, 12, 13)"
+      },
+      {
+        "page": "playground",
+        "viewport": "desktop",
+        "overflow": false,
+        "brokenImages": 0,
+        "background": "rgb(12, 12, 13)"
+      },
+      {
+        "page": "library",
+        "viewport": "desktop",
+        "overflow": false,
+        "brokenImages": 0,
+        "background": "rgb(12, 12, 13)"
+      },
+      {
+        "page": "settings",
+        "viewport": "desktop",
+        "overflow": false,
+        "brokenImages": 0,
+        "background": "rgb(12, 12, 13)"
+      },
+      {
+        "page": "landing",
+        "viewport": "tablet",
+        "overflow": false,
+        "brokenImages": 0,
+        "background": "rgb(12, 12, 13)"
+      },
+      {
+        "page": "projects",
+        "viewport": "tablet",
+        "overflow": false,
+        "brokenImages": 0,
+        "background": "rgb(12, 12, 13)"
+      },
+      {
+        "page": "dataset",
+        "viewport": "tablet",
+        "overflow": false,
+        "brokenImages": 0,
+        "background": "rgb(12, 12, 13)"
+      },
+      {
+        "page": "training",
+        "viewport": "tablet",
+        "overflow": false,
+        "brokenImages": 0,
+        "background": "rgb(12, 12, 13)"
+      },
+      {
+        "page": "evaluation",
+        "viewport": "tablet",
+        "overflow": false,
+        "brokenImages": 0,
+        "background": "rgb(12, 12, 13)"
+      },
+      {
+        "page": "playground",
+        "viewport": "tablet",
+        "overflow": false,
+        "brokenImages": 0,
+        "background": "rgb(12, 12, 13)"
+      },
+      {
+        "page": "library",
+        "viewport": "tablet",
+        "overflow": false,
+        "brokenImages": 0,
+        "background": "rgb(12, 12, 13)"
+      },
+      {
+        "page": "settings",
+        "viewport": "tablet",
+        "overflow": false,
+        "brokenImages": 0,
+        "background": "rgb(12, 12, 13)"
+      },
+      {
+        "page": "landing",
+        "viewport": "mobile",
+        "overflow": false,
+        "brokenImages": 0,
+        "background": "rgb(12, 12, 13)"
+      },
+      {
+        "page": "projects",
+        "viewport": "mobile",
+        "overflow": false,
+        "brokenImages": 0,
+        "background": "rgb(12, 12, 13)"
+      },
+      {
+        "page": "dataset",
+        "viewport": "mobile",
+        "overflow": false,
+        "brokenImages": 0,
+        "background": "rgb(12, 12, 13)"
+      },
+      {
+        "page": "training",
+        "viewport": "mobile",
+        "overflow": false,
+        "brokenImages": 0,
+        "background": "rgb(12, 12, 13)"
+      },
+      {
+        "page": "evaluation",
+        "viewport": "mobile",
+        "overflow": false,
+        "brokenImages": 0,
+        "background": "rgb(12, 12, 13)"
+      },
+      {
+        "page": "playground",
+        "viewport": "mobile",
+        "overflow": false,
+        "brokenImages": 0,
+        "background": "rgb(12, 12, 13)"
+      },
+      {
+        "page": "library",
+        "viewport": "mobile",
+        "overflow": false,
+        "brokenImages": 0,
+        "background": "rgb(12, 12, 13)"
+      },
+      {
+        "page": "settings",
+        "viewport": "mobile",
+        "overflow": false,
+        "brokenImages": 0,
+        "background": "rgb(12, 12, 13)"
+      }
+    ]
+  },
+  "remainingManualChecks": [
+    "Physical-device drag and drop and touch file pickers",
+    "Full keyboard and screen-reader acceptance",
+    "Real datasets across all engines; no broad engine suite repeated"
+  ],
+  "deferred": [
+    "Broader chart redesign and additional screenshot-based tutorials"
+  ]
+}

@@ -1,0 +1,11 @@
+# Phase 1J implementation plan
+
+Audit V2 CLU-01–06 and F/F.1/G/H/I architecture before changes. Preserve the uncommitted working tree and all old payload versions. Establish the 140-test baseline; run files sequentially when asynchronous autosave tests compete for CPU rather than relaxing their assertions.
+
+Reuse CSV import/explorer, numerical/categorical feature fitting and frozen transformation, connected observation groups, deterministic RNG, structured repository/session/autosave, global lifecycle/leases/capacity, Worker transport and secure artifact/ZIP dispatch. Add only two clustering stores in additive database v7, reusing the existing original CSV store. Clustering types contain no target/labels/probabilities.
+
+Default exploratory fit-all; optional grouped seeded 80/20 fit/held-out validation, with fit-only preprocessing and immutable centroids. No supervised three-way split. Implement bounded Float64 squared distance, seeded k-means++ and optional random distinct initialization, Lloyd iterations, deterministic ties, documented farthest-observation empty recovery, consistent final assignments/inertia, multiple starts and genuine convergence history. Validate independently known centroids/distances/inertia before exposing the engine.
+
+Silhouette uses Euclidean distances: exact below a work/sample cap, deterministic uniform induced-subset sampling otherwise, with singleton zero and undefined conditions explicit. Multi-K uses the same frozen protocol, temporary unregistered candidates, a combined work budget, and held-out validation for selection when present. Visualization selects encoded axes without refitting in 2D; no PCA dependency. Profiles use original-scale observed summaries and bounded representative row references; names are user interpretations. Raw-data CSV export is explicit and spreadsheet-formula-safe; model ZIPs omit records/profiles containing examples.
+
+Implement mathematical/native tests, persistent end-to-end workflow, real-browser recovery/portability/five-engine isolation, compiled standalone checks and 150/1k/5k/10k benchmarks. Reuse attributed Iris numerical features, excluding species, plus project-authored separated/overlapping/customer fixtures. Perform the five-engine acceptance matrix, preserve pending NLP imbalance/physical/real-photo checks and do not begin Phase 2.

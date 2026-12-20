@@ -1,0 +1,163 @@
+{
+  "backend": "webgl",
+  "fixture": "90 synthetic PNGs, genuine MobileNet features; not a real-photo accuracy benchmark",
+  "preparationMs": 69090.39999997616,
+  "inputDimension": 1280,
+  "parameters": 164355,
+  "trainShape": [
+    63,
+    1280
+  ],
+  "validationShape": [
+    15,
+    1280
+  ],
+  "firstRun": {
+    "durationMs": 13512.599999964237,
+    "history": [
+      {
+        "epoch": 1,
+        "loss": 1.349487543106079,
+        "accuracy": 0.444444477558136,
+        "validationLoss": 1.030139684677124,
+        "validationAccuracy": 0.46666669845581055,
+        "durationMs": 8528.199999988079,
+        "elapsedMs": 8925.199999988079,
+        "timestamp": "2026-12-17T11:01:32.914Z"
+      },
+      {
+        "epoch": 2,
+        "loss": 0.9221839308738708,
+        "accuracy": 0.6666666865348816,
+        "validationLoss": 0.3778792917728424,
+        "validationAccuracy": 0.7333333492279053,
+        "durationMs": 795.5,
+        "elapsedMs": 10362.300000011921,
+        "timestamp": "2026-12-17T11:01:34.351Z"
+      },
+      {
+        "epoch": 3,
+        "loss": 0.4172520935535431,
+        "accuracy": 0.7936508655548096,
+        "validationLoss": 0.17323333024978638,
+        "validationAccuracy": 0.9333333969116211,
+        "durationMs": 967.4000000357628,
+        "elapsedMs": 11386.300000011921,
+        "timestamp": "2026-12-17T11:01:35.375Z"
+      },
+      {
+        "epoch": 4,
+        "loss": 0.1779995560646057,
+        "accuracy": 0.9365079998970032,
+        "validationLoss": 0.14378495514392853,
+        "validationAccuracy": 0.9333333969116211,
+        "durationMs": 979.3000000119209,
+        "elapsedMs": 12446.800000011921,
+        "timestamp": "2026-12-17T11:01:36.435Z"
+      },
+      {
+        "epoch": 5,
+        "loss": 0.10701729357242584,
+        "accuracy": 0.968254029750824,
+        "validationLoss": 0.057864684611558914,
+        "validationAccuracy": 1.0000001192092896,
+        "durationMs": 898.3999999761581,
+        "elapsedMs": 13449.699999988079,
+        "timestamp": "2026-12-17T11:01:37.438Z"
+      }
+    ],
+    "checkpoint": {
+      "epoch": 5,
+      "metrics": {
+        "epoch": 5,
+        "loss": 0.10701729357242584,
+        "accuracy": 0.968254029750824,
+        "validationLoss": 0.057864684611558914,
+        "validationAccuracy": 1.0000001192092896,
+        "durationMs": 898.3999999761581,
+        "elapsedMs": 13449.699999988079,
+        "timestamp": "2026-12-17T11:01:37.438Z"
+      },
+      "restored": true
+    },
+    "memory": {
+      "before": {
+        "tensors": 108,
+        "bytes": 13956396,
+        "unreliable": false
+      },
+      "cleanupComplete": true,
+      "afterPreparation": {
+        "tensors": 118,
+        "bytes": 15014120,
+        "unreliable": false
+      },
+      "afterCleanup": {
+        "tensors": 112,
+        "bytes": 14613816,
+        "unreliable": false
+      }
+    },
+    "warnings": []
+  },
+  "secondRun": {
+    "durationMs": 9117,
+    "checkpoint": {
+      "epoch": 5,
+      "metrics": {
+        "epoch": 5,
+        "loss": 0.600974440574646,
+        "accuracy": 0.6507936716079712,
+        "validationLoss": 0.43656662106513977,
+        "validationAccuracy": 0.7333333492279053,
+        "durationMs": 449.19999998807907,
+        "elapsedMs": 8966.399999976158,
+        "timestamp": "2026-12-17T11:01:46.820Z"
+      },
+      "restored": true
+    },
+    "memory": {
+      "before": {
+        "tensors": 112,
+        "bytes": 14613816,
+        "unreliable": false
+      },
+      "cleanupComplete": true,
+      "afterPreparation": {
+        "tensors": 122,
+        "bytes": 15671540,
+        "unreliable": false
+      },
+      "afterCleanup": {
+        "tensors": 116,
+        "bytes": 15271236,
+        "unreliable": false
+      }
+    }
+  },
+  "cancelled": "cancelled",
+  "memoryAfterCancellation": {
+    "before": {
+      "tensors": 116,
+      "bytes": 15271236,
+      "unreliable": false
+    },
+    "cleanupComplete": true,
+    "afterPreparation": {
+      "tensors": 126,
+      "bytes": 16328960,
+      "unreliable": false
+    },
+    "afterCleanup": {
+      "tensors": 116,
+      "bytes": 15271236,
+      "unreliable": false
+    }
+  },
+  "baseline": 108,
+  "tensorsAfterRemoval": 108,
+  "backboneWeightsUnchanged": true,
+  "reservedTestAccesses": 0,
+  "historicalMappingPreserved": true,
+  "outdatedBlocked": true
+}

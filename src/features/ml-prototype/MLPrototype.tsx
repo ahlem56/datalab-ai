@@ -4,6 +4,7 @@ import { getMemory, getRuntimeState, getTensorFlowVersion } from '../../ml/runti
 import { prepareImage } from '../../ml/preprocessing'
 import { extractEmbedding } from '../../ml/embeddings'
 import type { EmbeddingResult, PreparedImage } from '../../ml/types'
+import { mlOperations } from '../../ml/operationCoordinator'
 import './MLPrototype.css'
 
 export function MLPrototype() {
@@ -52,11 +53,13 @@ export function MLPrototype() {
   async function extract() {
     if (!image) return
     setBusy(true); setError(''); setResult(undefined)
+    let release:(()=>void)|undefined
     try {
+      release=mlOperations.acquire('ML diagnostics')
       const next = await extractEmbedding(image)
       if (mounted.current) setResult(next)
     } catch (cause) { if (mounted.current) setError(String(cause)) }
-    finally { if (mounted.current) setBusy(false) }
+    finally { release?.();if (mounted.current) setBusy(false) }
   }
   return <main>
     <header><p className="eyebrow">DATALAB AI / PHASE 1A</p><h1>Machine learning diagnostics</h1>

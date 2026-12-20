@@ -1,0 +1,1 @@
+export const ARTIFACT_LIMITS = Object.freeze({ maxModels: 25, maxTotalBytes: 100 * 1024 * 1024, maxRecordBytes: 16 * 1024 * 1024, maxArchiveBytes: 16 * 1024 * 1024, maxExpandedBytes: 24 * 1024 * 1024, maxEntries: 16, maxJsonBytes: 2 * 1024 * 1024, maxWeightBytes: 8 * 1024 * 1024 })

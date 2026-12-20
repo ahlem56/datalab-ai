@@ -1,0 +1,360 @@
+{
+  "beforeReload": {
+    "outcomes": [
+      {
+        "scenario": "Separated Blobs",
+        "protocol": "exploratory",
+        "partitions": {
+          "fit": 150,
+          "evaluation": 0
+        },
+        "features": [
+          "x",
+          "y"
+        ],
+        "fitInertia": 0.12882395392348603,
+        "iterations": 1,
+        "converged": true,
+        "winningInitialization": 0,
+        "clusterSizes": [
+          50,
+          50,
+          50
+        ],
+        "evaluation": {
+          "id": "7c4fdd8a-0689-4726-bf54-5f0afc181c68",
+          "runId": "a3369a7c-abf6-4efd-b462-09813f977864",
+          "snapshotId": "22d7c23c-8808-4bca-8840-ba91add172e2",
+          "evaluatedAt": "2026-12-16T10:38:58.919Z",
+          "partition": "fit",
+          "scope": "in-sample exploratory",
+          "inertia": 0.12882395392348603,
+          "meanDistance": 0.02768671461619594,
+          "maxDistance": 0.048664303725678065,
+          "clusterSizes": [
+            50,
+            50,
+            50
+          ],
+          "silhouette": {
+            "used": 150,
+            "population": 150,
+            "seed": 42,
+            "sampling": "All observations in the stated evaluation partition",
+            "effectiveClusters": 3,
+            "value": 0.983245890951548,
+            "method": "exact",
+            "durationMs": 8.800000011920929,
+            "warnings": []
+          },
+          "durationMs": 10.900000005960464,
+          "warnings": []
+        },
+        "trainingMs": 9,
+        "uiHeartbeats": 68,
+        "centroids": [
+          [
+            -0.0020432617574608473,
+            1.372447137944414
+          ],
+          [
+            -1.2234676585556472,
+            -0.9805469446891937
+          ],
+          [
+            1.2255109203131076,
+            -0.3919001932552202
+          ]
+        ]
+      },
+      {
+        "scenario": "Controlled Customers",
+        "protocol": "exploratory",
+        "partitions": {
+          "fit": 150,
+          "evaluation": 0
+        },
+        "features": [
+          "age",
+          "income",
+          "spending",
+          "plan#0",
+          "plan#1",
+          "plan#2",
+          "plan#3",
+          "plan#unknown"
+        ],
+        "fitInertia": 7.578139240642153,
+        "iterations": 1,
+        "converged": true,
+        "winningInitialization": 0,
+        "clusterSizes": [
+          50,
+          50,
+          50
+        ],
+        "evaluation": {
+          "id": "babcd4fa-0249-454b-8b8d-1c995840a88c",
+          "runId": "40528531-161a-447d-9a87-e67eac060917",
+          "snapshotId": "5e338a23-30ce-47e2-b0e3-21e3c9fdcd8b",
+          "evaluatedAt": "2026-12-16T10:39:07.247Z",
+          "partition": "fit",
+          "scope": "in-sample exploratory",
+          "inertia": 7.578139240642153,
+          "meanDistance": 0.2117839979154406,
+          "maxDistance": 0.3846552476706925,
+          "clusterSizes": [
+            50,
+            50,
+            50
+          ],
+          "silhouette": {
+            "used": 150,
+            "population": 150,
+            "seed": 42,
+            "sampling": "All observations in the stated evaluation partition",
+            "effectiveClusters": 3,
+            "value": 0.8986442018818502,
+            "method": "exact",
+            "durationMs": 5.9000000059604645,
+            "warnings": []
+          },
+          "durationMs": 8.400000005960464,
+          "warnings": []
+        },
+        "trainingMs": 26.700000017881393,
+        "uiHeartbeats": 39,
+        "centroids": [
+          [
+            1.1693585462699492,
+            0.012472620426576313,
+            -1.3152845068974663,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            -1.229665184174745,
+            -1.229811020219237,
+            1.0911517442653635,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0.06030663790479706,
+            1.2173383997926606,
+            0.2241327626321028,
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "scenario": "Held-out Blobs",
+        "protocol": "heldout",
+        "partitions": {
+          "fit": 120,
+          "evaluation": 30
+        },
+        "features": [
+          "x",
+          "y"
+        ],
+        "fitInertia": 0.10368387189821499,
+        "iterations": 1,
+        "converged": true,
+        "winningInitialization": 0,
+        "clusterSizes": [
+          39,
+          40,
+          41
+        ],
+        "evaluation": {
+          "id": "8b5dd04b-1391-4741-aef9-1bb46f0f3e00",
+          "runId": "243948e6-ac30-4d0b-abc6-6803454bc5fb",
+          "snapshotId": "a4ddaafd-1f54-4caf-80bf-da4b465d6eb2",
+          "evaluatedAt": "2026-12-16T10:39:10.748Z",
+          "partition": "evaluation",
+          "scope": "held-out validation",
+          "inertia": 0.026275807831474866,
+          "meanDistance": 0.02743500366190369,
+          "maxDistance": 0.04756068663969997,
+          "clusterSizes": [
+            11,
+            10,
+            9
+          ],
+          "silhouette": {
+            "used": 30,
+            "population": 30,
+            "seed": 42,
+            "sampling": "All observations in the stated evaluation partition",
+            "effectiveClusters": 3,
+            "value": 0.9838737053953631,
+            "method": "exact",
+            "durationMs": 0.5,
+            "warnings": []
+          },
+          "durationMs": 1.399999976158142,
+          "warnings": []
+        },
+        "trainingMs": 9.699999988079071,
+        "uiHeartbeats": 36,
+        "centroids": [
+          [
+            -1.2434357883255864,
+            -0.9889484352938438
+          ],
+          [
+            -0.023758504315762312,
+            1.3721384353613537
+          ],
+          [
+            1.2059594126177644,
+            -0.3979645960486406
+          ]
+        ]
+      },
+      {
+        "scenario": "Public Iris",
+        "protocol": "exploratory",
+        "partitions": {
+          "fit": 150,
+          "evaluation": 0
+        },
+        "features": [
+          "sepal_length",
+          "sepal_width",
+          "petal_length",
+          "petal_width"
+        ],
+        "fitInertia": 141.15417813388657,
+        "iterations": 5,
+        "converged": true,
+        "winningInitialization": 0,
+        "clusterSizes": [
+          50,
+          56,
+          44
+        ],
+        "evaluation": {
+          "id": "bd8734af-1181-4069-91cb-0f176b1deb3c",
+          "runId": "575d53f2-e31a-441a-bb63-6b9077f3960f",
+          "snapshotId": "ef1b939e-e7a1-4843-a695-f2edacc7297d",
+          "evaluatedAt": "2026-12-16T10:39:14.633Z",
+          "partition": "fit",
+          "scope": "in-sample exploratory",
+          "inertia": 141.15417813388657,
+          "meanDistance": 0.8659600127767182,
+          "maxDistance": 2.6613963896620625,
+          "clusterSizes": [
+            50,
+            56,
+            44
+          ],
+          "silhouette": {
+            "used": 150,
+            "population": 150,
+            "seed": 42,
+            "sampling": "All observations in the stated evaluation partition",
+            "effectiveClusters": 3,
+            "value": 0.46214947389312033,
+            "method": "exact",
+            "durationMs": 5.300000011920929,
+            "warnings": []
+          },
+          "durationMs": 7.200000017881393,
+          "warnings": []
+        },
+        "trainingMs": 24.299999982118607,
+        "uiHeartbeats": 40,
+        "centroids": [
+          [
+            -1.0145789685148416,
+            0.8423067930806719,
+            -1.3048783542067126,
+            -1.2551286204516205
+          ],
+          [
+            -0.011395549720297379,
+            -0.8728850420445535,
+            0.37688422291543394,
+            0.31165354512211446
+          ],
+          [
+            1.16743407295633,
+            0.1537777886468446,
+            1.0031454824334343,
+            1.029632556721421
+          ]
+        ]
+      }
+    ],
+    "csvExport": {
+      "rows": 150,
+      "features": [
+        "x",
+        "y"
+      ]
+    }
+  },
+  "afterReload": {
+    "sourceRestored": true,
+    "exactPreprocessingPartitions": true,
+    "exactCentroids": true,
+    "displayNamesRestored": true,
+    "historyProfilesRestored": true,
+    "lazyModels": true,
+    "noRetraining": true,
+    "reloadMaxDifference": 0,
+    "zipMaxDifference": 0,
+    "clusterEquivalent": true
+  },
+  "recovery": {
+    "fiveEngineIsolation": true,
+    "otherStructuredEnginesTrainedAndSaved": true,
+    "imageBlobPreserved": true,
+    "repeatedSwitching": true,
+    "independentDuplicateAndSafeDeletion": true,
+    "malformedCSVPreservedSource": true,
+    "invalidKRecoverable": true,
+    "cancelledFitWorkerTerminated": true,
+    "multiKCancelledWithoutTemporaryModels": true,
+    "previousModelSurvived": true,
+    "saveFailureRetryAndSwitchProtection": true,
+    "quotaRollback": true,
+    "incompatibleArchiveRejected": true,
+    "workersTerminated": 6
+  },
+  "standalone": [
+    {
+      "scenario": "Separated Blobs",
+      "algorithm": "k-means",
+      "absoluteDifference": 0,
+      "relativeDifference": 0
+    },
+    {
+      "scenario": "Controlled Customers",
+      "absoluteDifference": 0,
+      "relativeDifference": 0
+    },
+    {
+      "scenario": "Held-out Blobs",
+      "absoluteDifference": 0,
+      "relativeDifference": 0
+    },
+    {
+      "scenario": "Public Iris",
+      "absoluteDifference": 0,
+      "relativeDifference": 0
+    }
+  ]
+}

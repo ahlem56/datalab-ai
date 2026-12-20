@@ -1,0 +1,26 @@
+import type {TrainingStudioState} from '../features/training-studio/model'
+import type { MLTask, MLProject } from '../ml/core/types/domain'
+import type { DatasetClass, ImageSample, ImageSampleMetadata, DatasetSplit, SplitConfig, PreparedDataset, PreparationSnapshot, DatasetValidationResult, LeakageReport, PreparationProgress } from '../ml/dataset/types'
+import type { TrainingConfig, TrainingRun } from '../ml/training/types'
+import type { EvaluationResult } from '../ml/evaluation/types'
+export interface ProjectRecord extends MLProject {
+  readonly schemaVersion: 1; readonly id: string; readonly name: string; readonly description: string
+  readonly task: MLTask; readonly engineId: string; readonly algorithmId: string; readonly datasetId: string
+  readonly createdAt: string; readonly updatedAt: string; readonly lastOpenedAt: string | null
+  readonly revision: number; readonly datasetRevision: number; readonly status: 'draft' | 'ready' | 'outdated'
+  readonly itemCount: number; readonly datasetBytes: number
+}
+export interface ImageDatasetRecord { readonly schemaVersion: 1; readonly id: string; readonly projectId: string; readonly task: 'image-classification'; readonly revision: number; readonly classes: readonly DatasetClass[]; readonly config: SplitConfig; readonly split?: DatasetSplit; readonly activeSnapshotId?: string; readonly signature: string; readonly quality: DatasetValidationResult }
+export interface ImageItemRecord extends Omit<ImageSampleMetadata, 'file'> { readonly schemaVersion: 1; readonly task: 'image-classification'; readonly projectId: string; readonly datasetId: string; readonly blobId: string; readonly validation: 'valid'; readonly position: number }
+export interface DatasetBlobRecord { readonly id: string; readonly projectId: string; readonly itemId: string; readonly original: Blob; readonly preview: Blob; readonly bytes: number }
+export interface SnapshotRecord { readonly id: string; readonly projectId: string; readonly datasetRevision: number; readonly snapshot: PreparationSnapshot; readonly leakage: LeakageReport; readonly progress: PreparationProgress; readonly durationMs: number }
+export interface FeatureRecord { readonly id: string; readonly projectId: string; readonly hash: string; readonly backbone: string; readonly backboneVersion: 2; readonly alpha: 1; readonly preprocessing: string; readonly dimension: number; readonly data: ArrayBuffer; readonly checksum: string; readonly createdAt: string; readonly lastAccessedAt: string }
+export interface ProjectExperiment { readonly projectId: string; readonly runId: string; readonly snapshotId: string | null; readonly run: TrainingRun; readonly modelSave: 'pending' | 'saved' | 'failed' | 'unavailable'; readonly modelRecordId?: string; readonly modelSaveError?: string }
+export interface ProjectEvaluation { readonly projectId: string; readonly id: string; readonly runId: string; readonly result: EvaluationResult }
+export interface ProjectModelLink { readonly projectId: string; readonly modelKey: string; readonly recordId: string; readonly storage: 'legacy' | 'engine'; readonly runId: string; readonly snapshotId: string; readonly modelId: string }
+export type WorkspaceRecord = { readonly trainingStudio?:TrainingStudioState; readonly kind: 'image'; readonly id: string; readonly projectId: string; readonly schemaVersion: 1; readonly tab: string; readonly task: 'image-classification'; readonly training: TrainingConfig; readonly operation?:'importing'|'preparing'; readonly consultations: readonly { readonly manifestHash: string; readonly keys: readonly string[]; readonly models: readonly string[] }[] } | { readonly kind: 'application'; readonly id: '@application'; readonly projectId: null; readonly lastActiveProjectId: string | null }
+export interface ImageDraft { readonly datasetId: string; readonly classes: readonly DatasetClass[]; readonly samples: readonly ImageSample[]; readonly config: SplitConfig; readonly split?: DatasetSplit; readonly prepared?: PreparedDataset }
+export interface ProjectCommit { readonly trainingStudio?:TrainingStudioState; readonly draft: ImageDraft; readonly training: TrainingConfig; readonly tab: string; readonly operation?:'importing'|'preparing'; readonly experiments: readonly ProjectExperiment[]; readonly evaluations: readonly ProjectEvaluation[]; readonly consultations: Extract<WorkspaceRecord, {kind: 'image'}>['consultations']; readonly name?: string; readonly description?: string }
+export interface OpenedProject { readonly project: ProjectRecord; readonly draft: ImageDraft; readonly workspace: Extract<WorkspaceRecord, {kind: 'image'}>; readonly experiments: readonly ProjectExperiment[]; readonly evaluations: readonly ProjectEvaluation[]; readonly links: readonly ProjectModelLink[]; readonly warnings: readonly string[]; readonly reusedFeatures: number }
+export const PROJECT_LIMITS = Object.freeze({ maxProjects: 20, maxProjectBytes: 512 * 1024 * 1024, maxDatasetBytes: 1024 * 1024 * 1024, maxFeatureBytes: 32 * 1024 * 1024, maxFeatureEntries: 1000, autosaveMs: 250 })
+export class ProjectError extends Error { readonly code: string; constructor(code: string, message: string) { super(message); this.name = 'ProjectError'; this.code = code } }

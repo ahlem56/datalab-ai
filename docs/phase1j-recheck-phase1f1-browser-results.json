@@ -1,0 +1,41 @@
+{
+  "beforeReload": {
+    "projectId": "0ce547ff-9f98-4d75-9108-f4df4b67c5ec",
+    "items": 90,
+    "classes": 3,
+    "features": 90,
+    "experiments": 2,
+    "autoSavedModels": 2,
+    "evaluations": 1,
+    "save": {
+      "status": "saved",
+      "savedAt": "2026-12-16T10:34:43.860Z"
+    },
+    "preparedAt": "2026-12-16T10:34:20.169Z",
+    "environment": "Headless Chromium / SwiftShader; actual MobileNet and training on synthetic images, not real photos"
+  },
+  "afterReload": {
+    "projectRestored": true,
+    "originalBlobHashesValidated": true,
+    "classesAnnotationsGroupsIdentical": true,
+    "partitionsIdentical": true,
+    "compatibleFeatureHits": 90,
+    "noModelsLoadedEagerly": true,
+    "experiments": 2,
+    "historicalEvaluations": 1,
+    "maxPredictionDifference": 0,
+    "noRetrainingForInference": true,
+    "syntheticCameraStoppedOnProjectSwitch": true,
+    "twoProjectsIsolated": true,
+    "staleCallbackIgnored": true,
+    "independentDuplication": true,
+    "sharedModelRetained": true,
+    "incompatibleFeaturesBlocked": true,
+    "interruptedPreparationReported": true,
+    "secondWindowConflictDetected": true,
+    "quotaRollbackReported": true,
+    "projects": 2,
+    "originalBlobs": 91,
+    "datasetBytes": 69552
+  }
+}

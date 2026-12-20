@@ -1,0 +1,170 @@
+{
+  "before": {
+    "results": [
+      {
+        "task": "tabular-classification",
+        "experiments": 3,
+        "algorithms": [
+          "logistic-regression",
+          "decision-tree",
+          "random-forest"
+        ],
+        "configurationModes": true,
+        "quickCompare": true,
+        "sameFrozenSnapshot": true,
+        "validationOnly": true,
+        "persistedNames": true,
+        "uiHeartbeats": 160,
+        "evaluationHandoff": true,
+        "metrics": {
+          "accuracy": 1,
+          "loss": 0.18219456841533585,
+          "correct": 24,
+          "incorrect": 0,
+          "total": 24,
+          "macroPrecision": 1,
+          "macroRecall": 1,
+          "macroF1": 1,
+          "weightedF1": 1,
+          "perClass": [
+            {
+              "name": "no",
+              "index": 0,
+              "classId": "class-0",
+              "truePositives": 14,
+              "falsePositives": 0,
+              "falseNegatives": 0,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1,
+              "support": 14
+            },
+            {
+              "name": "yes",
+              "index": 1,
+              "classId": "class-1",
+              "truePositives": 10,
+              "falsePositives": 0,
+              "falseNegatives": 0,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1,
+              "support": 10
+            }
+          ],
+          "warnings": []
+        }
+      },
+      {
+        "task": "regression",
+        "experiments": 3,
+        "algorithms": [
+          "linear-regression",
+          "ridge-regression",
+          "random-forest-regressor"
+        ],
+        "configurationModes": true,
+        "quickCompare": true,
+        "sameFrozenSnapshot": true,
+        "validationOnly": true,
+        "persistedNames": true,
+        "uiHeartbeats": 129,
+        "evaluationHandoff": true,
+        "metrics": {
+          "count": 23,
+          "mae": 2.7226306105453477,
+          "mse": 11.38302485390999,
+          "rmse": 3.373873864552436,
+          "r2": 0.9532446553702081,
+          "bias": 0.13354935853050431,
+          "maxAbsoluteError": 6.71055569637489,
+          "warnings": []
+        }
+      },
+      {
+        "task": "text-classification",
+        "experiments": 2,
+        "algorithms": [
+          "tfidf-naive-bayes",
+          "tfidf-logistic-regression"
+        ],
+        "configurationModes": true,
+        "quickCompare": true,
+        "sameFrozenSnapshot": true,
+        "validationOnly": true,
+        "persistedNames": true,
+        "uiHeartbeats": 140,
+        "evaluationHandoff": true,
+        "metrics": {
+          "accuracy": 1,
+          "loss": 0.004862902646819806,
+          "correct": 24,
+          "incorrect": 0,
+          "total": 24,
+          "macroPrecision": 1,
+          "macroRecall": 1,
+          "macroF1": 1,
+          "weightedF1": 1,
+          "perClass": [
+            {
+              "name": "ham",
+              "index": 0,
+              "classId": "class-0",
+              "truePositives": 12,
+              "falsePositives": 0,
+              "falseNegatives": 0,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1,
+              "support": 12
+            },
+            {
+              "name": "spam",
+              "index": 1,
+              "classId": "class-1",
+              "truePositives": 12,
+              "falsePositives": 0,
+              "falseNegatives": 0,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1,
+              "support": 12
+            }
+          ],
+          "warnings": []
+        }
+      },
+      {
+        "task": "clustering",
+        "experiments": 1,
+        "algorithms": [
+          "k-means"
+        ],
+        "configurationModes": true,
+        "quickCompare": false,
+        "sameFrozenSnapshot": true,
+        "validationOnly": true,
+        "persistedNames": true,
+        "uiHeartbeats": 59,
+        "evaluationHandoff": true,
+        "metrics": {
+          "fitInertia": 0.10368387189821499
+        }
+      },
+      {
+        "task": "image-classification",
+        "experiments": 2,
+        "realMobileNetFeatures": true,
+        "checkpointSelection": true,
+        "frozenBackbone": true,
+        "persistentModels": 2,
+        "comparison": true
+      }
+    ],
+    "source": "Synthetic CSVs and real synthetic image pixels; actual local fitting and model persistence."
+  },
+  "after": {
+    "projectId": "4057539b-81d5-4a30-916f-86973a488343",
+    "experimentNotesAndComparisonRestored": true
+  }
+}

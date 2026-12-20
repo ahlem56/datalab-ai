@@ -1,0 +1,435 @@
+{
+  "date": "2026-12-17",
+  "passed": 25,
+  "failed": 0,
+  "latest": [
+    {
+      "mode": "--evaluation-studio",
+      "arguments": [
+        "--evaluation-studio"
+      ],
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase5-retry-evaluation-studio.log"
+    },
+    {
+      "mode": "",
+      "arguments": [],
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase5-browser-default.log"
+    },
+    {
+      "mode": "--ui --cpu",
+      "arguments": [
+        "--ui",
+        "--cpu"
+      ],
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase5-browser-ui-cpu.log"
+    },
+    {
+      "mode": "--training",
+      "arguments": [
+        "--training"
+      ],
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase5-browser-training.log"
+    },
+    {
+      "mode": "--evaluation",
+      "arguments": [
+        "--evaluation"
+      ],
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase5-browser-evaluation.log"
+    },
+    {
+      "mode": "--persistence",
+      "arguments": [
+        "--persistence"
+      ],
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase5-browser-persistence.log"
+    },
+    {
+      "mode": "--benchmark",
+      "arguments": [
+        "--benchmark"
+      ],
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase5-browser-benchmark.log"
+    },
+    {
+      "mode": "--startup",
+      "arguments": [
+        "--startup"
+      ],
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase5-browser-startup.log"
+    },
+    {
+      "mode": "--architecture",
+      "arguments": [
+        "--architecture"
+      ],
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase5-browser-architecture.log"
+    },
+    {
+      "mode": "--projects",
+      "arguments": [
+        "--projects"
+      ],
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase5-browser-projects.log"
+    },
+    {
+      "mode": "--tabular",
+      "arguments": [
+        "--tabular"
+      ],
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase5-browser-tabular.log"
+    },
+    {
+      "mode": "--tabular-benchmark",
+      "arguments": [
+        "--tabular-benchmark"
+      ],
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase5-browser-tabular-benchmark.log"
+    },
+    {
+      "mode": "--tabular-production",
+      "arguments": [
+        "--tabular-production"
+      ],
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase5-browser-tabular-production.log"
+    },
+    {
+      "mode": "--regression",
+      "arguments": [
+        "--regression"
+      ],
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase5-browser-regression.log"
+    },
+    {
+      "mode": "--regression-benchmark",
+      "arguments": [
+        "--regression-benchmark"
+      ],
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase5-browser-regression-benchmark.log"
+    },
+    {
+      "mode": "--regression-production",
+      "arguments": [
+        "--regression-production"
+      ],
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase5-browser-regression-production.log"
+    },
+    {
+      "mode": "--nlp",
+      "arguments": [
+        "--nlp"
+      ],
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase5-browser-nlp.log"
+    },
+    {
+      "mode": "--nlp-benchmark",
+      "arguments": [
+        "--nlp-benchmark"
+      ],
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase5-browser-nlp-benchmark.log"
+    },
+    {
+      "mode": "--nlp-production",
+      "arguments": [
+        "--nlp-production"
+      ],
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase5-browser-nlp-production.log"
+    },
+    {
+      "mode": "--clustering",
+      "arguments": [
+        "--clustering"
+      ],
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase5-browser-clustering.log"
+    },
+    {
+      "mode": "--clustering-benchmark",
+      "arguments": [
+        "--clustering-benchmark"
+      ],
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase5-browser-clustering-benchmark.log"
+    },
+    {
+      "mode": "--clustering-production",
+      "arguments": [
+        "--clustering-production"
+      ],
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase5-browser-clustering-production.log"
+    },
+    {
+      "mode": "--platform",
+      "arguments": [
+        "--platform"
+      ],
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase5-browser-platform.log"
+    },
+    {
+      "mode": "--dataset-studio",
+      "arguments": [
+        "--dataset-studio"
+      ],
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase5-browser-dataset-studio.log"
+    },
+    {
+      "mode": "--training-studio",
+      "arguments": [
+        "--training-studio"
+      ],
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase5-retry-training-studio.log"
+    }
+  ],
+  "attempts": [
+    {
+      "mode": "--evaluation-studio",
+      "exitCode": 1,
+      "log": "node_modules/.tmp/phase5-browser-first.log",
+      "reason": "Test held an old DOM reference after the result panel remounted."
+    },
+    {
+      "mode": "--evaluation-studio",
+      "arguments": [
+        "--evaluation-studio"
+      ],
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase5-browser-evaluation-studio.log"
+    },
+    {
+      "mode": "",
+      "arguments": [],
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase5-browser-default.log"
+    },
+    {
+      "mode": "--ui --cpu",
+      "arguments": [
+        "--ui",
+        "--cpu"
+      ],
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase5-browser-ui-cpu.log"
+    },
+    {
+      "mode": "--training",
+      "arguments": [
+        "--training"
+      ],
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase5-browser-training.log"
+    },
+    {
+      "mode": "--evaluation",
+      "arguments": [
+        "--evaluation"
+      ],
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase5-browser-evaluation.log"
+    },
+    {
+      "mode": "--persistence",
+      "arguments": [
+        "--persistence"
+      ],
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase5-browser-persistence.log"
+    },
+    {
+      "mode": "--benchmark",
+      "arguments": [
+        "--benchmark"
+      ],
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase5-browser-benchmark.log"
+    },
+    {
+      "mode": "--startup",
+      "arguments": [
+        "--startup"
+      ],
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase5-browser-startup.log"
+    },
+    {
+      "mode": "--architecture",
+      "arguments": [
+        "--architecture"
+      ],
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase5-browser-architecture.log"
+    },
+    {
+      "mode": "--projects",
+      "arguments": [
+        "--projects"
+      ],
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase5-browser-projects.log"
+    },
+    {
+      "mode": "--tabular",
+      "arguments": [
+        "--tabular"
+      ],
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase5-browser-tabular.log"
+    },
+    {
+      "mode": "--tabular-benchmark",
+      "arguments": [
+        "--tabular-benchmark"
+      ],
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase5-browser-tabular-benchmark.log"
+    },
+    {
+      "mode": "--tabular-production",
+      "arguments": [
+        "--tabular-production"
+      ],
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase5-browser-tabular-production.log"
+    },
+    {
+      "mode": "--regression",
+      "arguments": [
+        "--regression"
+      ],
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase5-browser-regression.log"
+    },
+    {
+      "mode": "--regression-benchmark",
+      "arguments": [
+        "--regression-benchmark"
+      ],
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase5-browser-regression-benchmark.log"
+    },
+    {
+      "mode": "--regression-production",
+      "arguments": [
+        "--regression-production"
+      ],
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase5-browser-regression-production.log"
+    },
+    {
+      "mode": "--nlp",
+      "arguments": [
+        "--nlp"
+      ],
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase5-browser-nlp.log"
+    },
+    {
+      "mode": "--nlp-benchmark",
+      "arguments": [
+        "--nlp-benchmark"
+      ],
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase5-browser-nlp-benchmark.log"
+    },
+    {
+      "mode": "--nlp-production",
+      "arguments": [
+        "--nlp-production"
+      ],
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase5-browser-nlp-production.log"
+    },
+    {
+      "mode": "--clustering",
+      "arguments": [
+        "--clustering"
+      ],
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase5-browser-clustering.log"
+    },
+    {
+      "mode": "--clustering-benchmark",
+      "arguments": [
+        "--clustering-benchmark"
+      ],
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase5-browser-clustering-benchmark.log"
+    },
+    {
+      "mode": "--clustering-production",
+      "arguments": [
+        "--clustering-production"
+      ],
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase5-browser-clustering-production.log"
+    },
+    {
+      "mode": "--platform",
+      "arguments": [
+        "--platform"
+      ],
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase5-browser-platform.log"
+    },
+    {
+      "mode": "--dataset-studio",
+      "arguments": [
+        "--dataset-studio"
+      ],
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase5-browser-dataset-studio.log"
+    },
+    {
+      "mode": "--training-studio",
+      "arguments": [
+        "--training-studio"
+      ],
+      "exitCode": 1,
+      "log": "node_modules/.tmp/phase5-browser-training-studio.log"
+    },
+    {
+      "mode": "--training-studio",
+      "arguments": [
+        "--training-studio"
+      ],
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase5-retry-training-studio.log"
+    },
+    {
+      "mode": "--evaluation-studio",
+      "arguments": [
+        "--evaluation-studio"
+      ],
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase5-retry-evaluation-studio.log"
+    }
+  ],
+  "notes": [
+    "Actual mode arguments are recorded as typed string arrays.",
+    "The first direct new-mode attempt failed on a stale DOM reference after image result-panel remount; numerical, source-ownership, report privacy and unchanged-weight assertions were retained.",
+    "The final Training Studio functional/reload checks completed, but its initial network assertion caught eager public backbone downloads after the shortened startup wait. Both studio scenarios now explicitly finish public backbone warm-up before private CSV/fitting/evaluation checks. Zero non-read, payload and private-phase external assertions are unchanged.",
+    "Existing evaluation browser assertions now inspect the shared classification report and explicit matrix filters. No mathematical thresholds or model-weight assertions were relaxed."
+  ]
+}

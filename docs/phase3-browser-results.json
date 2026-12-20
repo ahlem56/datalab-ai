@@ -1,0 +1,62 @@
+{
+  "before": {
+    "results": [
+      {
+        "task": "tabular-classification",
+        "sourceRows": 150,
+        "preview": true,
+        "excludeRestore": true,
+        "prepared": true,
+        "replacementConfirmation": true,
+        "rejectedImportPreservedSnapshot": true,
+        "trainingTransition": true
+      },
+      {
+        "task": "regression",
+        "sourceRows": 150,
+        "preview": true,
+        "excludeRestore": true,
+        "prepared": true,
+        "replacementConfirmation": true,
+        "rejectedImportPreservedSnapshot": true,
+        "trainingTransition": true
+      },
+      {
+        "task": "text-classification",
+        "sourceRows": 150,
+        "preview": true,
+        "excludeRestore": true,
+        "prepared": true,
+        "replacementConfirmation": true,
+        "rejectedImportPreservedSnapshot": true,
+        "trainingTransition": true
+      },
+      {
+        "task": "clustering",
+        "sourceRows": 150,
+        "preview": true,
+        "excludeRestore": true,
+        "prepared": true,
+        "replacementConfirmation": true,
+        "rejectedImportPreservedSnapshot": true,
+        "trainingTransition": true
+      },
+      {
+        "task": "image-classification",
+        "sourceImages": 60,
+        "rejectedCorruptImages": 1,
+        "folderLabelReview": true,
+        "filenameSearch": true,
+        "realFeaturePreparation": true,
+        "reusedCachePreparation": true,
+        "trainingTransition": true
+      }
+    ],
+    "source": "Controlled synthetic fixtures; real pixels and CPU/WebGL feature extraction. No physical camera or real-dataset quality claim."
+  },
+  "after": {
+    "reloadPreparedImage": true,
+    "originalImagesAndFolderLabels": true,
+    "completedDatasetWorkflows": 5
+  }
+}

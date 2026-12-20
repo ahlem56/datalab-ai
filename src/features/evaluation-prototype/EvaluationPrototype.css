@@ -1,0 +1,12 @@
+.evaluation-prototype label, .inference-prototype label { display: grid; gap: 6px; margin: 12px 0; }
+.evaluation-prototype input:not([type=checkbox]), .evaluation-prototype select, .inference-prototype input:not([type=file]), .inference-prototype select { font: inherit; max-width: 100%; padding: 8px; border: 1px solid #aabcc5; border-radius: 4px; background: white; color: #192c3a; }
+.evaluation-prototype input[type=number] { width: 120px; }
+.evaluation-prototype button, .inference-prototype button { margin: 5px; font-size: .85rem; }
+.evaluation-prototype table { width: 100%; display: block; overflow-x: auto; border-collapse: collapse; font-size: .85rem; }
+.evaluation-prototype th, .evaluation-prototype td { padding: 10px; border-bottom: 1px solid #dce4e9; text-align: left; }
+.evaluation-prototype progress { width: 100%; accent-color: #126b68; }
+.diagnostic-row { display: flex; flex-wrap: wrap; align-items: end; gap: 12px; }
+.example-grid { display: grid; grid-template-columns: repeat(auto-fill,minmax(220px,1fr)); gap: 16px; }
+.example-grid article { border: 1px solid #dce4e9; padding: 12px; border-radius: 6px; overflow-wrap: anywhere; }
+.diagnostic-preview { max-width: 240px; width: 100%; height: 160px; object-fit: contain; }
+.prototype-nav { flex-wrap: wrap; }

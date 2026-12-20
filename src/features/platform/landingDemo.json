@@ -1,0 +1,19 @@
+{
+  "classification": {
+    "dataset": "Iris",
+    "partition": "validation",
+    "accuracy": 0.9166666666666666,
+    "correct": 22,
+    "total": 24,
+    "runId": "5b8f5245-74ad-4a8c-b551-1d700c33e5a6",
+    "source": "Recorded browser tabular acceptance run, 150-row Iris fixture; not a live score or general accuracy claim."
+  },
+  "prediction": {
+    "value": 2.6645352591003757e-15,
+    "inputs": {
+      "x1": 2,
+      "x2": 3
+    },
+    "source": "Recorded fitted synthetic regression demo in phase-061-browser-review.json; separate from Iris and image illustrations."
+  }
+}

@@ -1,0 +1,31 @@
+import type {MLTask} from '../../ml/core/types/domain'
+import {csvCell} from '../evaluation-studio/model'
+export const PLAYGROUND_LIMITS=Object.freeze({batchRows:100,imageFiles:20,totalImageBytes:32*1024*1024,csvBytes:2*1024*1024,history:100})
+export interface PredictionOutput {label:string;value?:number;unit?:string;scores?:readonly {label:string;value:number}[];distance?:number;distances?:readonly number[];durationMs:number;warnings:readonly string[];raw?:unknown}
+export interface PredictionRecord {id:string;modelId:string;task:MLTask;date:string;output:PredictionOutput;source:'single'|'batch'|'camera'}
+export interface BatchRow {id:string;position:number;status:'completed'|'failed';output?:PredictionOutput;error?:string;input?:unknown}
+export async function runPredictionBatch<T>(items:readonly {id:string;value:T}[],options:{signal:AbortSignal;limit?:number;predict:(value:T)=>Promise<PredictionOutput>;onRow:(row:BatchRow)=>void;onProgress:(done:number,total:number)=>void;retainInputs?:boolean}){
+ const limit=options.limit??PLAYGROUND_LIMITS.batchRows;if(items.length<1||items.length>limit)throw Error(`Choose 1–${limit} samples.`);
+ const rows:BatchRow[]=[];for(let position=0;position<items.length;position++){if(options.signal.aborted)break;const item=items[position];let row:BatchRow;
+  try{const output=await options.predict(item.value);if(options.signal.aborted)break;if(!Number.isFinite(output.durationMs)||output.value!==undefined&&!Number.isFinite(output.value)||output.distance!==undefined&&!Number.isFinite(output.distance))throw Error('Non-finite prediction output was rejected.');row={id:item.id,position,status:'completed',output,...(options.retainInputs?{input:item.value}: {})}}
+  catch(error){if(options.signal.aborted)break;row={id:item.id,position,status:'failed',error:error instanceof Error?error.message:String(error)}}
+  rows.push(row);options.onRow(row);options.onProgress(rows.length,items.length);await new Promise<void>(resolve=>setTimeout(resolve,0));
+ }
+ return {rows,cancelled:options.signal.aborted,completed:rows.filter(r=>r.status==='completed').length,failed:rows.filter(r=>r.status==='failed').length,unprocessed:items.length-rows.length,total:items.length}
+}
+export function predictionRowsCSV(rows:readonly BatchRow[],includeInputs=false){const data:unknown[][]=[['row_id','input_order_zero_based','status','prediction','value','unit','scores','distance','distances','latency_ms','error',...(includeInputs?['explicitly_included_input']:[])]];for(const r of rows)data.push([r.id,r.position,r.status,r.output?.label,r.output?.value,r.output?.unit,r.output?.scores,r.output?.distance,r.output?.distances,r.output?.durationMs,r.error,...(includeInputs?[r.input]:[])]);return '\uFEFF'+data.map(r=>r.map(csvCell).join(',')).join('\r\n')}
+const allowedTasks=['image-classification','tabular-classification','regression','text-classification','clustering'];
+function sanitizedOutput(output:PredictionOutput):PredictionOutput{return {label:String(output.label).slice(0,240),...(Number.isFinite(output.value)?{value:output.value}:{}),...(output.unit?{unit:output.unit.slice(0,80)}:{}),...(output.scores?{scores:output.scores.filter(s=>Number.isFinite(s.value)).slice(0,20).map(s=>({label:String(s.label).slice(0,120),value:s.value}))}:{}),...(Number.isFinite(output.distance)?{distance:output.distance}:{}),...(output.distances?{distances:output.distances.filter(Number.isFinite).slice(0,10)}:{}),durationMs:output.durationMs,warnings:output.warnings.slice(0,20).map(s=>String(s).slice(0,240))}}
+export class PredictionHistory {
+ private state:{records:readonly PredictionRecord[];persistent:boolean;error?:string}={records:[],persistent:false};private listeners=new Set<()=>void>();private storage?:Storage;
+ constructor(storage?:Storage){this.storage=storage;try{if(storage?.getItem('datalab-prediction-consent-v1')==='enabled'){const rows=JSON.parse(storage.getItem('datalab-predictions-v1')??'[]');if(!Array.isArray(rows)||rows.length>PLAYGROUND_LIMITS.history)throw Error('Invalid history');this.state={persistent:true,records:rows.filter(r=>allowedTasks.includes(r.task)&&typeof r.modelId==='string'&&typeof r.date==='string'&&r.output&&Number.isFinite(r.output.durationMs)&&r.source!=='camera').map(r=>({id:String(r.id).slice(0,100),modelId:r.modelId.slice(0,180),task:r.task,date:r.date,source:r.source==='batch'?'batch':'single',output:sanitizedOutput(r.output)}))}}}catch{this.state={records:[],persistent:false,error:'Stored prediction history could not be read; it was not used.'}}}
+ subscribe=(listener:()=>void)=>{this.listeners.add(listener);return()=>this.listeners.delete(listener)}
+ getSnapshot=()=>this.state
+ private emit(){if(this.state.persistent&&this.storage)try{this.storage.setItem('datalab-predictions-v1',JSON.stringify(this.state.records.filter(r=>r.source!=='camera')));this.state={...this.state,error:undefined}}catch{this.state={...this.state,error:'History remains in this session; persistent storage failed.'}}for(const listener of this.listeners)listener()}
+ persistence(enabled:boolean){try{if(enabled){if(!this.storage)throw Error('Persistent storage is unavailable.');this.storage.setItem('datalab-prediction-consent-v1','enabled')}else{this.storage?.removeItem('datalab-prediction-consent-v1');this.storage?.removeItem('datalab-predictions-v1')}this.state={...this.state,persistent:enabled,error:undefined};this.emit()}catch{this.state={...this.state,error:'History privacy preference could not be saved.'};for(const listener of this.listeners)listener()}}
+ add(task:MLTask,modelId:string,output:PredictionOutput,source:PredictionRecord['source']='single'){const row:PredictionRecord={id:crypto.randomUUID(),task,modelId,date:new Date().toISOString(),source,output:sanitizedOutput(output)};this.state={...this.state,records:[...this.state.records,row].slice(-PLAYGROUND_LIMITS.history)};this.emit();return row}
+ remove(id:string){this.state={...this.state,records:this.state.records.filter(r=>r.id!==id)};this.emit()}
+ clear(){this.state={...this.state,records:[]};this.emit()}
+}
+let storage:Storage|undefined;try{if(typeof localStorage!=='undefined')storage=localStorage}catch{/* Session-only when browser storage is unavailable. */}
+export const predictionHistory=new PredictionHistory(storage)

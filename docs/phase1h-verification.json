@@ -1,0 +1,174 @@
+{
+  "date": "2026-12-15T22:33:35.974Z",
+  "runtime": "v24.24.0",
+  "scope": "Local Windows; headless Chromium/SwiftShader and CPU fallback. Native public reference and synthetic tests reported separately.",
+  "baseline": 95,
+  "newRegressionTests": 20,
+  "total": 115,
+  "suites": [
+    {
+      "name": "core",
+      "pass": 13,
+      "fail": 0
+    },
+    {
+      "name": "projects",
+      "pass": 10,
+      "fail": 0
+    },
+    {
+      "name": "image-tests",
+      "pass": 50,
+      "fail": 0
+    },
+    {
+      "name": "tabular",
+      "pass": 22,
+      "fail": 0
+    },
+    {
+      "name": "regression-final",
+      "pass": 20,
+      "fail": 0
+    }
+  ],
+  "strictTypeScript": "passed via test:core and tsc -b production build",
+  "build": "passed; existing large-bundle advisory",
+  "eslint": "passed",
+  "browserModes": [
+    {
+      "mode": "regression",
+      "status": "passed",
+      "network": {
+        "requests": 423,
+        "nonReadRequests": 0,
+        "payloadRequests": 0,
+        "destinations": [
+          "127.0.0.1",
+          "tfhub.dev",
+          "www.kaggle.com",
+          "storage.googleapis.com"
+        ],
+        "externalDuringPrivatePhase": 0
+      }
+    },
+    {
+      "mode": "regression-benchmark",
+      "status": "passed",
+      "network": {
+        "requests": 203,
+        "nonReadRequests": 0,
+        "payloadRequests": 0,
+        "destinations": [
+          "127.0.0.1",
+          "tfhub.dev",
+          "www.kaggle.com",
+          "storage.googleapis.com"
+        ],
+        "externalDuringPrivatePhase": 0
+      }
+    },
+    {
+      "mode": "regression-production",
+      "status": "passed",
+      "network": {
+        "requests": 24,
+        "nonReadRequests": 0,
+        "payloadRequests": 0,
+        "destinations": [
+          "127.0.0.1",
+          "tfhub.dev",
+          "www.kaggle.com",
+          "storage.googleapis.com"
+        ],
+        "externalDuringPrivatePhase": 0
+      }
+    },
+    {
+      "mode": "tabular",
+      "status": "passed",
+      "network": {
+        "requests": 408,
+        "nonReadRequests": 0,
+        "payloadRequests": 0,
+        "destinations": [
+          "127.0.0.1",
+          "tfhub.dev",
+          "www.kaggle.com",
+          "storage.googleapis.com"
+        ],
+        "externalDuringPrivatePhase": 0
+      }
+    },
+    {
+      "mode": "architecture",
+      "status": "passed",
+      "network": {
+        "requests": 638,
+        "nonReadRequests": 0,
+        "payloadRequests": 0,
+        "destinations": [
+          "127.0.0.1",
+          "tfhub.dev",
+          "www.kaggle.com",
+          "storage.googleapis.com",
+          "cdn.jsdelivr.net"
+        ],
+        "externalDuringPrivatePhase": 0
+      }
+    },
+    {
+      "mode": "projects",
+      "status": "passed",
+      "network": {
+        "requests": 568,
+        "nonReadRequests": 0,
+        "payloadRequests": 0,
+        "destinations": [
+          "127.0.0.1",
+          "tfhub.dev",
+          "www.kaggle.com",
+          "storage.googleapis.com"
+        ],
+        "externalDuringPrivatePhase": 0
+      }
+    },
+    {
+      "mode": "ui --cpu",
+      "status": "passed",
+      "network": {
+        "requests": 201,
+        "nonReadRequests": 0,
+        "payloadRequests": 0,
+        "destinations": [
+          "127.0.0.1",
+          "tfhub.dev",
+          "www.kaggle.com",
+          "storage.googleapis.com"
+        ],
+        "externalDuringPrivatePhase": 0
+      }
+    }
+  ],
+  "fixtureHashes": {
+    "uci-housing.csv": "db56ae9d765219f38f8f28be03f270844262622e95aec196a6356acd8a2bbb55",
+    "uci-energy.csv": "98b7e60e12e7d415b0687b4cd8049b62fbb78c0fd2e0638ae49f926404d0128e"
+  },
+  "pendingManual": [
+    "Target-device performance and memory",
+    "Regular browser close/reopen",
+    "High-cardinality real data near limits",
+    "Real Bank Marketing acceptance",
+    "Real TrashNet, physical camera and 500-image acceptance"
+  ],
+  "phase1I": "not started",
+  "mobileNetSmoke": {
+    "command": "npm.cmd run test:ml",
+    "status": "passed",
+    "exitCode": 0,
+    "backend": "cpu",
+    "featureDimension": 1280,
+    "repeatedInferences": 5,
+    "tensorsAfter": 108
+  }
+}

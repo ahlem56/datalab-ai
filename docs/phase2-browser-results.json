@@ -1,0 +1,30 @@
+{
+  "before": {
+    "createdTasks": [
+      "image-classification",
+      "tabular-classification",
+      "regression",
+      "text-classification",
+      "clustering"
+    ],
+    "search": true,
+    "typeFilter": true,
+    "rename": true,
+    "independentDuplicate": true,
+    "deleteConfirmation": true,
+    "escapeCancellation": true,
+    "dialogFocus": true,
+    "sourceAndFeaturesPreserved": true,
+    "browserBackForward": true,
+    "modelLibrary": true,
+    "settings": true,
+    "origin": "http://127.0.0.1:5173"
+  },
+  "after": {
+    "reloadProjectAndFeatures": true,
+    "mobileWidth": 390,
+    "mobileNavigation": true,
+    "keyboardNavigation": true,
+    "noHorizontalOverflow": true
+  }
+}

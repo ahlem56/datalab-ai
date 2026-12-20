@@ -1,0 +1,201 @@
+{
+  "environment": "Headless Chrome / SwiftShader software WebGL; synthetic images, actual pretrained features and real training; synthetic canvas camera, no physical camera",
+  "testAccuracy": 1,
+  "testLoss": 0.13221618758697187,
+  "classificationReport": [
+    {
+      "classId": "306f55ad-8d8b-4032-b4f5-38f2146e7ce9",
+      "name": "Training fixture A",
+      "index": 0,
+      "truePositives": 4,
+      "falsePositives": 0,
+      "falseNegatives": 0,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "support": 4
+    },
+    {
+      "classId": "8bfbf963-098f-4728-8b9d-2eca43d6c613",
+      "name": "Training fixture B",
+      "index": 1,
+      "truePositives": 4,
+      "falsePositives": 0,
+      "falseNegatives": 0,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "support": 4
+    },
+    {
+      "classId": "a5550977-d41c-4e2b-a347-2319a494e47b",
+      "name": "Training fixture C",
+      "index": 2,
+      "truePositives": 4,
+      "falsePositives": 0,
+      "falseNegatives": 0,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "support": 4
+    }
+  ],
+  "macroF1": 1,
+  "weightedF1": 1,
+  "confusionMatrix": [
+    [
+      4,
+      0,
+      0
+    ],
+    [
+      0,
+      4,
+      0
+    ],
+    [
+      0,
+      0,
+      4
+    ]
+  ],
+  "errors": [],
+  "mode": "final-held-out",
+  "secondMode": "exploratory",
+  "evaluationMs": 647.5,
+  "headTiming": {
+    "scope": "classification-head batch prediction + output read, excluding warm-up; not full image inference",
+    "warmupBatches": 1,
+    "batchMs": [
+      14.900000005960464
+    ],
+    "totalMs": 14.900000005960464,
+    "amortizedMsPerSample": 1.241666667163372
+  },
+  "prediction": [
+    {
+      "top1": {
+        "classId": "a5550977-d41c-4e2b-a347-2319a494e47b",
+        "name": "Training fixture C",
+        "index": 2,
+        "score": 0.8704893589019775
+      },
+      "scores": [
+        {
+          "classId": "a5550977-d41c-4e2b-a347-2319a494e47b",
+          "name": "Training fixture C",
+          "index": 2,
+          "score": 0.8704893589019775
+        },
+        {
+          "classId": "8bfbf963-098f-4728-8b9d-2eca43d6c613",
+          "name": "Training fixture B",
+          "index": 1,
+          "score": 0.129259392619133
+        },
+        {
+          "classId": "306f55ad-8d8b-4032-b4f5-38f2146e7ce9",
+          "name": "Training fixture A",
+          "index": 0,
+          "score": 0.0002513382933102548
+        }
+      ],
+      "timing": {
+        "preprocessingMs": 137.40000000596046,
+        "embeddingMs": 442.09999999403954,
+        "headMs": 15.900000005960464,
+        "outputMs": 0,
+        "totalMs": 595.5999999940395
+      }
+    },
+    {
+      "top1": {
+        "classId": "a5550977-d41c-4e2b-a347-2319a494e47b",
+        "name": "Training fixture C",
+        "index": 2,
+        "score": 0.8154643774032593
+      },
+      "scores": [
+        {
+          "classId": "a5550977-d41c-4e2b-a347-2319a494e47b",
+          "name": "Training fixture C",
+          "index": 2,
+          "score": 0.8154643774032593
+        },
+        {
+          "classId": "8bfbf963-098f-4728-8b9d-2eca43d6c613",
+          "name": "Training fixture B",
+          "index": 1,
+          "score": 0.18356497585773468
+        },
+        {
+          "classId": "306f55ad-8d8b-4032-b4f5-38f2146e7ce9",
+          "name": "Training fixture A",
+          "index": 0,
+          "score": 0.0009705956908874214
+        }
+      ],
+      "timing": {
+        "preprocessingMs": 254.5,
+        "embeddingMs": 430.30000001192093,
+        "headMs": 31,
+        "outputMs": 0,
+        "totalMs": 715.9000000059605
+      }
+    },
+    {
+      "top1": {
+        "classId": "a5550977-d41c-4e2b-a347-2319a494e47b",
+        "name": "Training fixture C",
+        "index": 2,
+        "score": 0.8458215594291687
+      },
+      "scores": [
+        {
+          "classId": "a5550977-d41c-4e2b-a347-2319a494e47b",
+          "name": "Training fixture C",
+          "index": 2,
+          "score": 0.8458215594291687
+        },
+        {
+          "classId": "8bfbf963-098f-4728-8b9d-2eca43d6c613",
+          "name": "Training fixture B",
+          "index": 1,
+          "score": 0.15412043035030365
+        },
+        {
+          "classId": "306f55ad-8d8b-4032-b4f5-38f2146e7ce9",
+          "name": "Training fixture A",
+          "index": 0,
+          "score": 0.00005800547296530567
+        }
+      ],
+      "timing": {
+        "preprocessingMs": 152.40000000596046,
+        "embeddingMs": 373.2999999821186,
+        "headMs": 15.700000017881393,
+        "outputMs": 0.09999999403953552,
+        "totalMs": 541.5
+      }
+    }
+  ],
+  "benchmark": {
+    "count": 5,
+    "meanMs": 425.7799999892712,
+    "p50Ms": 421.59999999403954,
+    "p95Ms": 446.69999998807907,
+    "minMs": 411.59999999403954,
+    "maxMs": 446.69999998807907,
+    "backend": "webgl",
+    "warmupIterations": 1,
+    "scope": "end-to-end image decode + RGB/MobileNet + classification head + output; warm-ups excluded",
+    "modelId": "13ca69c0-b88c-4950-a8d2-8c8aefddd5e4"
+  },
+  "tensorsWithTwoModels": 116,
+  "tensorsAfterDisposal": 108,
+  "headWeightsUnchanged": true,
+  "backboneWeightsUnchanged": true,
+  "camera": "Controlled denial + real synthetic MediaStream predictions, stop, model switch and navigation cleanup passed",
+  "cameraSessions": 3,
+  "historyRecords": 2
+}

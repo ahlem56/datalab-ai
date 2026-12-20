@@ -1,0 +1,361 @@
+[
+  {
+    "exitCode": 0,
+    "mode": "",
+    "log": "node_modules/.tmp/phase1j-check-default.log",
+    "network": {
+      "requests": 397,
+      "nonReadRequests": 0,
+      "payloadRequests": 0,
+      "destinations": [
+        "127.0.0.1",
+        "tfhub.dev",
+        "www.kaggle.com",
+        "storage.googleapis.com"
+      ],
+      "externalDuringPrivatePhase": 0
+    }
+  },
+  {
+    "exitCode": 0,
+    "mode": "--ui --cpu",
+    "log": "node_modules/.tmp/phase1j-check-ui-cpu.log",
+    "network": {
+      "requests": 230,
+      "nonReadRequests": 0,
+      "payloadRequests": 0,
+      "destinations": [
+        "127.0.0.1",
+        "tfhub.dev",
+        "www.kaggle.com",
+        "storage.googleapis.com"
+      ],
+      "externalDuringPrivatePhase": 0
+    }
+  },
+  {
+    "exitCode": 0,
+    "mode": "--training",
+    "log": "node_modules/.tmp/phase1j-check-training.log",
+    "network": {
+      "requests": 399,
+      "nonReadRequests": 0,
+      "payloadRequests": 0,
+      "destinations": [
+        "127.0.0.1",
+        "tfhub.dev",
+        "www.kaggle.com",
+        "storage.googleapis.com"
+      ],
+      "externalDuringPrivatePhase": 0
+    }
+  },
+  {
+    "exitCode": 0,
+    "mode": "--evaluation",
+    "log": "node_modules/.tmp/phase1j-check-evaluation.log",
+    "network": {
+      "requests": 431,
+      "nonReadRequests": 0,
+      "payloadRequests": 0,
+      "destinations": [
+        "127.0.0.1",
+        "tfhub.dev",
+        "www.kaggle.com",
+        "storage.googleapis.com"
+      ],
+      "externalDuringPrivatePhase": 0
+    }
+  },
+  {
+    "exitCode": 0,
+    "mode": "--persistence",
+    "log": "node_modules/.tmp/phase1j-check-persistence.log",
+    "network": {
+      "requests": 671,
+      "nonReadRequests": 0,
+      "payloadRequests": 0,
+      "destinations": [
+        "127.0.0.1",
+        "tfhub.dev",
+        "www.kaggle.com",
+        "storage.googleapis.com",
+        "cdn.jsdelivr.net"
+      ],
+      "externalDuringPrivatePhase": 0
+    }
+  },
+  {
+    "exitCode": 0,
+    "mode": "--benchmark",
+    "log": "node_modules/.tmp/phase1j-check-benchmark.log",
+    "network": {
+      "requests": 491,
+      "nonReadRequests": 0,
+      "payloadRequests": 0,
+      "destinations": [
+        "127.0.0.1",
+        "tfhub.dev",
+        "www.kaggle.com",
+        "storage.googleapis.com"
+      ],
+      "externalDuringPrivatePhase": 0
+    }
+  },
+  {
+    "exitCode": 0,
+    "mode": "--startup",
+    "log": "node_modules/.tmp/phase1j-check-startup.log",
+    "network": {
+      "requests": 234,
+      "nonReadRequests": 0,
+      "payloadRequests": 0,
+      "destinations": [
+        "127.0.0.1",
+        "tfhub.dev",
+        "www.kaggle.com",
+        "storage.googleapis.com"
+      ],
+      "externalDuringPrivatePhase": 0
+    }
+  },
+  {
+    "exitCode": 0,
+    "mode": "--architecture",
+    "log": "node_modules/.tmp/phase1j-check-architecture.log",
+    "network": {
+      "requests": 697,
+      "nonReadRequests": 0,
+      "payloadRequests": 0,
+      "destinations": [
+        "127.0.0.1",
+        "tfhub.dev",
+        "www.kaggle.com",
+        "storage.googleapis.com",
+        "cdn.jsdelivr.net"
+      ],
+      "externalDuringPrivatePhase": 0
+    }
+  },
+  {
+    "exitCode": 0,
+    "mode": "--projects",
+    "log": "node_modules/.tmp/phase1j-check-projects-final.log",
+    "network": {
+      "requests": 626,
+      "nonReadRequests": 0,
+      "payloadRequests": 0,
+      "destinations": [
+        "127.0.0.1",
+        "tfhub.dev",
+        "www.kaggle.com",
+        "storage.googleapis.com"
+      ],
+      "externalDuringPrivatePhase": 0
+    }
+  },
+  {
+    "exitCode": 0,
+    "mode": "--tabular",
+    "log": "node_modules/.tmp/phase1j-check-tabular-final.log",
+    "network": {
+      "requests": 466,
+      "nonReadRequests": 0,
+      "payloadRequests": 0,
+      "destinations": [
+        "127.0.0.1",
+        "tfhub.dev",
+        "www.kaggle.com",
+        "storage.googleapis.com"
+      ],
+      "externalDuringPrivatePhase": 0
+    }
+  },
+  {
+    "exitCode": 0,
+    "mode": "--tabular-benchmark",
+    "log": "node_modules/.tmp/phase1j-check-tabular-benchmark-final.log",
+    "network": {
+      "requests": 230,
+      "nonReadRequests": 0,
+      "payloadRequests": 0,
+      "destinations": [
+        "127.0.0.1",
+        "tfhub.dev",
+        "www.kaggle.com",
+        "storage.googleapis.com"
+      ],
+      "externalDuringPrivatePhase": 0
+    }
+  },
+  {
+    "exitCode": 0,
+    "mode": "--tabular-production",
+    "log": "node_modules/.tmp/phase1j-check-tabular-production-final.log",
+    "network": {
+      "requests": 24,
+      "nonReadRequests": 0,
+      "payloadRequests": 0,
+      "destinations": [
+        "127.0.0.1",
+        "tfhub.dev",
+        "www.kaggle.com",
+        "storage.googleapis.com"
+      ],
+      "externalDuringPrivatePhase": 0
+    }
+  },
+  {
+    "exitCode": 0,
+    "mode": "--regression",
+    "log": "node_modules/.tmp/phase1j-check-regression-final.log",
+    "network": {
+      "requests": 481,
+      "nonReadRequests": 0,
+      "payloadRequests": 0,
+      "destinations": [
+        "127.0.0.1",
+        "tfhub.dev",
+        "www.kaggle.com",
+        "storage.googleapis.com"
+      ],
+      "externalDuringPrivatePhase": 0
+    }
+  },
+  {
+    "exitCode": 0,
+    "mode": "--regression-benchmark",
+    "log": "node_modules/.tmp/phase1j-check-regression-benchmark-final.log",
+    "network": {
+      "requests": 230,
+      "nonReadRequests": 0,
+      "payloadRequests": 0,
+      "destinations": [
+        "127.0.0.1",
+        "tfhub.dev",
+        "www.kaggle.com",
+        "storage.googleapis.com"
+      ],
+      "externalDuringPrivatePhase": 0
+    }
+  },
+  {
+    "exitCode": 0,
+    "mode": "--regression-production",
+    "log": "node_modules/.tmp/phase1j-check-regression-production-final.log",
+    "network": {
+      "requests": 21,
+      "nonReadRequests": 0,
+      "payloadRequests": 0,
+      "destinations": [
+        "127.0.0.1",
+        "tfhub.dev",
+        "www.kaggle.com",
+        "storage.googleapis.com"
+      ],
+      "externalDuringPrivatePhase": 0
+    }
+  },
+  {
+    "exitCode": 0,
+    "mode": "--nlp",
+    "log": "node_modules/.tmp/phase1j-check-nlp-final.log",
+    "network": {
+      "requests": 496,
+      "nonReadRequests": 0,
+      "payloadRequests": 0,
+      "destinations": [
+        "127.0.0.1",
+        "tfhub.dev",
+        "www.kaggle.com",
+        "storage.googleapis.com"
+      ],
+      "externalDuringPrivatePhase": 0
+    }
+  },
+  {
+    "exitCode": 0,
+    "mode": "--nlp-benchmark",
+    "log": "node_modules/.tmp/phase1j-check-nlp-benchmark-final.log",
+    "network": {
+      "requests": 246,
+      "nonReadRequests": 0,
+      "payloadRequests": 0,
+      "destinations": [
+        "127.0.0.1",
+        "tfhub.dev",
+        "www.kaggle.com",
+        "storage.googleapis.com"
+      ],
+      "externalDuringPrivatePhase": 0
+    }
+  },
+  {
+    "exitCode": 0,
+    "mode": "--nlp-production",
+    "log": "node_modules/.tmp/phase1j-check-nlp-production-final.log",
+    "network": {
+      "requests": 31,
+      "nonReadRequests": 0,
+      "payloadRequests": 0,
+      "destinations": [
+        "127.0.0.1",
+        "tfhub.dev",
+        "www.kaggle.com",
+        "storage.googleapis.com"
+      ],
+      "externalDuringPrivatePhase": 0
+    }
+  },
+  {
+    "exitCode": 0,
+    "mode": "--clustering",
+    "log": "node_modules/.tmp/phase1j-check-clustering-final.log",
+    "network": {
+      "requests": 490,
+      "nonReadRequests": 0,
+      "payloadRequests": 0,
+      "destinations": [
+        "127.0.0.1",
+        "tfhub.dev",
+        "www.kaggle.com",
+        "storage.googleapis.com"
+      ],
+      "externalDuringPrivatePhase": 0
+    }
+  },
+  {
+    "exitCode": 0,
+    "mode": "--clustering-benchmark",
+    "log": "node_modules/.tmp/phase1j-check-clustering-benchmark-final.log",
+    "network": {
+      "requests": 244,
+      "nonReadRequests": 0,
+      "payloadRequests": 0,
+      "destinations": [
+        "127.0.0.1",
+        "tfhub.dev",
+        "www.kaggle.com",
+        "storage.googleapis.com"
+      ],
+      "externalDuringPrivatePhase": 0
+    }
+  },
+  {
+    "exitCode": 0,
+    "mode": "--clustering-production",
+    "log": "node_modules/.tmp/phase1j-check-clustering-production-final.log",
+    "network": {
+      "requests": 28,
+      "nonReadRequests": 0,
+      "payloadRequests": 0,
+      "destinations": [
+        "127.0.0.1",
+        "tfhub.dev",
+        "www.kaggle.com",
+        "storage.googleapis.com"
+      ],
+      "externalDuringPrivatePhase": 0
+    }
+  }
+]

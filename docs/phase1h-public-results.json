@@ -1,0 +1,309 @@
+{
+  "runtime": "v24.24.0",
+  "scope": "Native JavaScript; UCI housing observations and simulated Energy Efficiency reference; fixed seed 42 grouped random split, not temporal/physical deployment validation",
+  "results": [
+    {
+      "reference": "uci-housing.csv",
+      "rows": 414,
+      "features": [
+        "house_age",
+        "distance_to_mrt",
+        "stores",
+        "latitude",
+        "longitude"
+      ],
+      "target": "price_per_unit_area",
+      "partitions": {
+        "train": 290,
+        "validation": 62,
+        "test": 62
+      },
+      "algorithm": "linear-regression",
+      "validation": {
+        "count": 62,
+        "mae": 6.731769309025764,
+        "mse": 102.61731842208914,
+        "rmse": 10.13002065259934,
+        "r2": 0.5030035765933144,
+        "bias": 0.425595841801794,
+        "maxAbsoluteError": 35.201380957339424,
+        "warnings": []
+      },
+      "test": {
+        "count": 62,
+        "mae": 5.459679089059051,
+        "mse": 44.073266166130594,
+        "rmse": 6.638769928693914,
+        "r2": 0.6199606506345503,
+        "bias": -3.060087339727893,
+        "maxAbsoluteError": 19.217558659883714,
+        "warnings": []
+      },
+      "baseline": {
+        "count": 62,
+        "mae": 9.144738598442714,
+        "mse": 119.09447425875493,
+        "rmse": 10.913041476085159,
+        "r2": -0.02693969490964032,
+        "bias": -1.7675417130144595,
+        "maxAbsoluteError": 25.086896551724138,
+        "warnings": []
+      },
+      "trainingMs": 25.012699999999995
+    },
+    {
+      "reference": "uci-housing.csv",
+      "rows": 414,
+      "features": [
+        "house_age",
+        "distance_to_mrt",
+        "stores",
+        "latitude",
+        "longitude"
+      ],
+      "target": "price_per_unit_area",
+      "partitions": {
+        "train": 290,
+        "validation": 62,
+        "test": 62
+      },
+      "algorithm": "ridge-regression",
+      "validation": {
+        "count": 62,
+        "mae": 6.736352298239983,
+        "mse": 102.63153015277187,
+        "rmse": 10.130722094341147,
+        "r2": 0.5029347463078583,
+        "bias": 0.41736800096290416,
+        "maxAbsoluteError": 35.193814204489414,
+        "warnings": []
+      },
+      "test": {
+        "count": 62,
+        "mae": 5.4706380669199275,
+        "mse": 44.262931524701,
+        "rmse": 6.6530392697398835,
+        "r2": 0.6183251852892645,
+        "bias": -3.0655541800481725,
+        "maxAbsoluteError": 19.219957257987595,
+        "warnings": []
+      },
+      "baseline": {
+        "count": 62,
+        "mae": 9.144738598442714,
+        "mse": 119.09447425875493,
+        "rmse": 10.913041476085159,
+        "r2": -0.02693969490964032,
+        "bias": -1.7675417130144595,
+        "maxAbsoluteError": 25.086896551724138,
+        "warnings": []
+      },
+      "trainingMs": 29.47849999999994
+    },
+    {
+      "reference": "uci-housing.csv",
+      "rows": 414,
+      "features": [
+        "house_age",
+        "distance_to_mrt",
+        "stores",
+        "latitude",
+        "longitude"
+      ],
+      "target": "price_per_unit_area",
+      "partitions": {
+        "train": 290,
+        "validation": 62,
+        "test": 62
+      },
+      "algorithm": "random-forest-regressor",
+      "validation": {
+        "count": 62,
+        "mae": 5.218018967650564,
+        "mse": 76.88266607135942,
+        "rmse": 8.768276117422365,
+        "r2": 0.6276417017421194,
+        "bias": 0.7419547097544488,
+        "maxAbsoluteError": 30.478410813530445,
+        "warnings": []
+      },
+      "test": {
+        "count": 62,
+        "mae": 3.71863348185352,
+        "mse": 23.32093248407474,
+        "rmse": 4.829175134955735,
+        "r2": 0.7989059405210526,
+        "bias": -0.9664076195138875,
+        "maxAbsoluteError": 16.662718501624965,
+        "warnings": []
+      },
+      "baseline": {
+        "count": 62,
+        "mae": 9.144738598442714,
+        "mse": 119.09447425875493,
+        "rmse": 10.913041476085159,
+        "r2": -0.02693969490964032,
+        "bias": -1.7675417130144595,
+        "maxAbsoluteError": 25.086896551724138,
+        "warnings": []
+      },
+      "trainingMs": 547.4993
+    },
+    {
+      "reference": "uci-energy.csv",
+      "rows": 768,
+      "features": [
+        "relative_compactness",
+        "surface_area",
+        "wall_area",
+        "roof_area",
+        "overall_height",
+        "orientation",
+        "glazing_area",
+        "glazing_distribution"
+      ],
+      "target": "heating_load",
+      "partitions": {
+        "train": 538,
+        "validation": 115,
+        "test": 115
+      },
+      "algorithm": "linear-regression",
+      "validation": {
+        "count": 115,
+        "mae": 1.8260502223582304,
+        "mse": 6.639333217723534,
+        "rmse": 2.576690361243185,
+        "r2": 0.9319876313347462,
+        "bias": -0.25966261018580017,
+        "maxAbsoluteError": 7.312190531870627,
+        "warnings": []
+      },
+      "test": {
+        "count": 115,
+        "mae": 2.0442656332474467,
+        "mse": 8.460949941668432,
+        "rmse": 2.908771208202603,
+        "r2": 0.9210547315133245,
+        "bias": 0.00858255390199325,
+        "maxAbsoluteError": 8.762029132771193,
+        "warnings": []
+      },
+      "baseline": {
+        "count": 115,
+        "mae": 9.557980927751737,
+        "mse": 107.41489434661838,
+        "rmse": 10.364115704999554,
+        "r2": -0.002239433175218686,
+        "bias": 0.4899091643769209,
+        "maxAbsoluteError": 20.15956133828997,
+        "warnings": []
+      },
+      "trainingMs": 35.2822000000001
+    },
+    {
+      "reference": "uci-energy.csv",
+      "rows": 768,
+      "features": [
+        "relative_compactness",
+        "surface_area",
+        "wall_area",
+        "roof_area",
+        "overall_height",
+        "orientation",
+        "glazing_area",
+        "glazing_distribution"
+      ],
+      "target": "heating_load",
+      "partitions": {
+        "train": 538,
+        "validation": 115,
+        "test": 115
+      },
+      "algorithm": "ridge-regression",
+      "validation": {
+        "count": 115,
+        "mae": 1.846359000261053,
+        "mse": 6.728295141400107,
+        "rmse": 2.5938957460545917,
+        "r2": 0.9310763182628085,
+        "bias": -0.2729150398618989,
+        "maxAbsoluteError": 7.413099697847123,
+        "warnings": []
+      },
+      "test": {
+        "count": 115,
+        "mae": 2.0377598778297603,
+        "mse": 8.476780950100775,
+        "rmse": 2.911491190112169,
+        "r2": 0.9209070195873915,
+        "bias": 0.005330819083408045,
+        "maxAbsoluteError": 8.696576621920958,
+        "warnings": []
+      },
+      "baseline": {
+        "count": 115,
+        "mae": 9.557980927751737,
+        "mse": 107.41489434661838,
+        "rmse": 10.364115704999554,
+        "r2": -0.002239433175218686,
+        "bias": 0.4899091643769209,
+        "maxAbsoluteError": 20.15956133828997,
+        "warnings": []
+      },
+      "trainingMs": 30.63110000000006
+    },
+    {
+      "reference": "uci-energy.csv",
+      "rows": 768,
+      "features": [
+        "relative_compactness",
+        "surface_area",
+        "wall_area",
+        "roof_area",
+        "overall_height",
+        "orientation",
+        "glazing_area",
+        "glazing_distribution"
+      ],
+      "target": "heating_load",
+      "partitions": {
+        "train": 538,
+        "validation": 115,
+        "test": 115
+      },
+      "algorithm": "random-forest-regressor",
+      "validation": {
+        "count": 115,
+        "mae": 1.0924486993285512,
+        "mse": 1.9597953854112933,
+        "rmse": 1.399926921453864,
+        "r2": 0.9799241396854068,
+        "bias": -0.324871432708436,
+        "maxAbsoluteError": 3.3661997659171092,
+        "warnings": []
+      },
+      "test": {
+        "count": 115,
+        "mae": 1.1892496411184648,
+        "mse": 2.2529732728155842,
+        "rmse": 1.500990763734269,
+        "r2": 0.9789785330084748,
+        "bias": -0.08651678207016067,
+        "maxAbsoluteError": 4.7058545691931215,
+        "warnings": []
+      },
+      "baseline": {
+        "count": 115,
+        "mae": 9.557980927751737,
+        "mse": 107.41489434661838,
+        "rmse": 10.364115704999554,
+        "r2": -0.002239433175218686,
+        "bias": 0.4899091643769209,
+        "maxAbsoluteError": 20.15956133828997,
+        "warnings": []
+      },
+      "trainingMs": 580.7714999999998
+    }
+  ]
+}

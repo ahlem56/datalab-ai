@@ -1,0 +1,412 @@
+{
+  "id": "3e50ab33-34bc-4e75-85ca-02e92216ef71",
+  "config": {
+    "scenario": "small",
+    "sourceKind": "synthetic",
+    "referenceDevice": "Headless Chromium / SwiftShader, not physical GPU",
+    "iterations": 20,
+    "warmup": 1
+  },
+  "environment": {
+    "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "os": "Win32",
+    "backend": "webgl",
+    "hardwareConcurrency": 8,
+    "deviceMemoryGiB": 8,
+    "acceleration": "unknown; WebGL backend alone does not identify hardware vs software rendering",
+    "tensorflowVersion": "4.22.0",
+    "mobileNet": "@tensorflow-models/mobilenet 2.1.1 / V2 alpha 1.0"
+  },
+  "samples": 90,
+  "counts": {
+    "train": 63,
+    "validation": 15,
+    "test": 12
+  },
+  "preparation": {
+    "coldMs": 33641.30000001192,
+    "warmMs": 483.09999999403954,
+    "coldProgress": {
+      "processed": 90,
+      "total": 90,
+      "elapsedMs": 33634,
+      "imageMs": 417.59999999403954,
+      "cacheHits": 0,
+      "cacheMisses": 90,
+      "newlyExtracted": 90,
+      "reused": 0
+    },
+    "warmProgress": {
+      "processed": 90,
+      "total": 90,
+      "elapsedMs": 474.7000000178814,
+      "imageMs": 0,
+      "cacheHits": 90,
+      "cacheMisses": 0,
+      "newlyExtracted": 0,
+      "reused": 90
+    },
+    "speedup": 69.63630718366174,
+    "cacheBytes": 460800
+  },
+  "leakage": {
+    "valid": true,
+    "errors": [],
+    "counts": {
+      "train": 63,
+      "validation": 15,
+      "test": 12
+    }
+  },
+  "training": {
+    "id": "65566c88-16a9-4287-bcaf-a464f3f3f832",
+    "snapshotId": "3e50ab33-34bc-4e75-85ca-02e92216ef71@2026-12-15T09:51:08.013Z",
+    "config": {
+      "epochs": 15,
+      "batchSize": 16,
+      "learningRate": 0.001,
+      "initializationSeed": 17
+    },
+    "status": "completed",
+    "startedAt": "2026-12-15T09:51:08.013Z",
+    "durationMs": 7210.700000017881,
+    "tensorflowVersion": "4.22.0",
+    "trainingSamples": 63,
+    "validationSamples": 15,
+    "history": [
+      {
+        "epoch": 1,
+        "loss": 1.7944281101226807,
+        "accuracy": 0.2698412835597992,
+        "validationLoss": 1.0898414850234985,
+        "validationAccuracy": 0.46666669845581055,
+        "durationMs": 624.6000000238419,
+        "elapsedMs": 879.2000000178814,
+        "timestamp": "2026-12-15T09:51:08.892Z"
+      },
+      {
+        "epoch": 2,
+        "loss": 1.2821508646011353,
+        "accuracy": 0.5714285969734192,
+        "validationLoss": 1.0284473896026611,
+        "validationAccuracy": 0.6000000238418579,
+        "durationMs": 616,
+        "elapsedMs": 1540,
+        "timestamp": "2026-12-15T09:51:09.553Z"
+      },
+      {
+        "epoch": 3,
+        "loss": 0.8622081279754639,
+        "accuracy": 0.6507936716079712,
+        "validationLoss": 0.5131851434707642,
+        "validationAccuracy": 0.9333333969116211,
+        "durationMs": 360.5,
+        "elapsedMs": 2007,
+        "timestamp": "2026-12-15T09:51:10.020Z"
+      },
+      {
+        "epoch": 4,
+        "loss": 0.5182144045829773,
+        "accuracy": 0.7936508655548096,
+        "validationLoss": 0.5238997340202332,
+        "validationAccuracy": 0.7333333492279053,
+        "durationMs": 653.0999999940395,
+        "elapsedMs": 2691.0999999940395,
+        "timestamp": "2026-12-15T09:51:10.704Z"
+      },
+      {
+        "epoch": 5,
+        "loss": 0.4707656800746918,
+        "accuracy": 0.8412699103355408,
+        "validationLoss": 0.2980769872665405,
+        "validationAccuracy": 1.0000001192092896,
+        "durationMs": 400.2999999821186,
+        "elapsedMs": 3205.5,
+        "timestamp": "2026-12-15T09:51:11.218Z"
+      },
+      {
+        "epoch": 6,
+        "loss": 0.31425440311431885,
+        "accuracy": 0.9206349849700928,
+        "validationLoss": 0.290436327457428,
+        "validationAccuracy": 0.9333333969116211,
+        "durationMs": 413.30000001192093,
+        "elapsedMs": 3715.2000000178814,
+        "timestamp": "2026-12-15T09:51:11.728Z"
+      },
+      {
+        "epoch": 7,
+        "loss": 0.24874845147132874,
+        "accuracy": 0.9523810148239136,
+        "validationLoss": 0.180858314037323,
+        "validationAccuracy": 1.0000001192092896,
+        "durationMs": 314.5,
+        "elapsedMs": 4064.800000011921,
+        "timestamp": "2026-12-15T09:51:12.078Z"
+      },
+      {
+        "epoch": 8,
+        "loss": 0.1626337170600891,
+        "accuracy": 0.9841270446777344,
+        "validationLoss": 0.16574729979038239,
+        "validationAccuracy": 1.0000001192092896,
+        "durationMs": 587.0999999940395,
+        "elapsedMs": 4695.9000000059605,
+        "timestamp": "2026-12-15T09:51:12.709Z"
+      },
+      {
+        "epoch": 9,
+        "loss": 0.1664280742406845,
+        "accuracy": 0.968254029750824,
+        "validationLoss": 0.12192870676517487,
+        "validationAccuracy": 1.0000001192092896,
+        "durationMs": 257.09999999403954,
+        "elapsedMs": 5003.5999999940395,
+        "timestamp": "2026-12-15T09:51:13.016Z"
+      },
+      {
+        "epoch": 10,
+        "loss": 0.1667475402355194,
+        "accuracy": 0.968254029750824,
+        "validationLoss": 0.11055756360292435,
+        "validationAccuracy": 1.0000001192092896,
+        "durationMs": 396.7999999821186,
+        "elapsedMs": 5433.5999999940395,
+        "timestamp": "2026-12-15T09:51:13.446Z"
+      },
+      {
+        "epoch": 11,
+        "loss": 0.11924885213375092,
+        "accuracy": 0.968254029750824,
+        "validationLoss": 0.09511630237102509,
+        "validationAccuracy": 1.0000001192092896,
+        "durationMs": 305.5,
+        "elapsedMs": 5823.5999999940395,
+        "timestamp": "2026-12-15T09:51:13.836Z"
+      },
+      {
+        "epoch": 12,
+        "loss": 0.08965785056352615,
+        "accuracy": 1,
+        "validationLoss": 0.076082244515419,
+        "validationAccuracy": 1.0000001192092896,
+        "durationMs": 265.30000001192093,
+        "elapsedMs": 6118.200000017881,
+        "timestamp": "2026-12-15T09:51:14.131Z"
+      },
+      {
+        "epoch": 13,
+        "loss": 0.07806872576475143,
+        "accuracy": 1,
+        "validationLoss": 0.06497347354888916,
+        "validationAccuracy": 1.0000001192092896,
+        "durationMs": 463.5,
+        "elapsedMs": 6613.800000011921,
+        "timestamp": "2026-12-15T09:51:14.627Z"
+      },
+      {
+        "epoch": 14,
+        "loss": 0.06332987546920776,
+        "accuracy": 1,
+        "validationLoss": 0.05468940734863281,
+        "validationAccuracy": 1.0000001192092896,
+        "durationMs": 239.5,
+        "elapsedMs": 6894.300000011921,
+        "timestamp": "2026-12-15T09:51:14.907Z"
+      },
+      {
+        "epoch": 15,
+        "loss": 0.06534069776535034,
+        "accuracy": 0.9841270446777344,
+        "validationLoss": 0.045860495418310165,
+        "validationAccuracy": 1.0000001192092896,
+        "durationMs": 251.90000000596046,
+        "elapsedMs": 7175,
+        "timestamp": "2026-12-15T09:51:15.188Z"
+      }
+    ],
+    "warnings": [
+      {
+        "code": "VALIDATION_STAGNATION",
+        "epochs": [
+          5,
+          6,
+          7
+        ],
+        "message": "Potential overfitting: training accuracy improved by at least five points while validation accuracy did not improve across three epochs. This is an advisory heuristic, not proof."
+      }
+    ],
+    "progress": {
+      "completedEpochs": 15,
+      "totalEpochs": 15,
+      "batch": 4,
+      "batchesPerEpoch": 4,
+      "percentage": 100,
+      "elapsedMs": 7175
+    },
+    "memory": {
+      "before": {
+        "tensors": 116,
+        "bytes": 15271236,
+        "unreliable": false
+      },
+      "cleanupComplete": true,
+      "afterPreparation": {
+        "tensors": 126,
+        "bytes": 16328960,
+        "unreliable": false
+      },
+      "afterCleanup": {
+        "tensors": 120,
+        "bytes": 15928656,
+        "unreliable": false
+      }
+    },
+    "backend": "webgl",
+    "architecture": {
+      "config": {
+        "inputDimension": 1280,
+        "classCount": 3,
+        "hiddenUnits": 128,
+        "dropout": 0.2,
+        "initializationSeed": 17
+      },
+      "summary": "__________________________________________________________________________________________\nLayer (type)                Input Shape               Output shape              Param #   \n==========================================================================================\ndense_Dense5 (Dense)        [[null,1280]]             [null,128]                163968    \n__________________________________________________________________________________________\ndropout_Dropout3 (Dropout)  [[null,128]]              [null,128]                0         \n__________________________________________________________________________________________\ndense_Dense6 (Dense)        [[null,128]]              [null,3]                  387       \n==========================================================================================\nTotal params: 164355\nTrainable params: 164355\nNon-trainable params: 0\n__________________________________________________________________________________________",
+      "trainableParameters": 164355,
+      "inputShape": [
+        null,
+        1280
+      ],
+      "outputShape": [
+        null,
+        3
+      ]
+    },
+    "finalMetrics": {
+      "epoch": 15,
+      "loss": 0.06534069776535034,
+      "accuracy": 0.9841270446777344,
+      "validationLoss": 0.045860495418310165,
+      "validationAccuracy": 1.0000001192092896,
+      "durationMs": 251.90000000596046,
+      "elapsedMs": 7175,
+      "timestamp": "2026-12-15T09:51:15.188Z"
+    },
+    "checkpoint": {
+      "epoch": 15,
+      "metrics": {
+        "epoch": 15,
+        "loss": 0.06534069776535034,
+        "accuracy": 0.9841270446777344,
+        "validationLoss": 0.045860495418310165,
+        "validationAccuracy": 1.0000001192092896,
+        "durationMs": 251.90000000596046,
+        "elapsedMs": 7175,
+        "timestamp": "2026-12-15T09:51:15.188Z"
+      },
+      "restored": true
+    },
+    "selectedMetrics": {
+      "epoch": 15,
+      "loss": 0.06534069776535034,
+      "accuracy": 0.9841270446777344,
+      "validationLoss": 0.045860495418310165,
+      "validationAccuracy": 1.0000001192092896,
+      "durationMs": 251.90000000596046,
+      "elapsedMs": 7175,
+      "timestamp": "2026-12-15T09:51:15.188Z"
+    },
+    "modelId": "d645ce48-4ec6-49cf-b740-1d4ce37af0a5",
+    "endedAt": "2026-12-15T09:51:15.223Z"
+  },
+  "evaluation": {
+    "metrics": {
+      "accuracy": 1,
+      "loss": 0.05943276332347982,
+      "correct": 12,
+      "incorrect": 0,
+      "total": 12,
+      "macroPrecision": 1,
+      "macroRecall": 1,
+      "macroF1": 1,
+      "weightedF1": 1,
+      "perClass": [
+        {
+          "classId": "7300a79d-2be9-48fd-91eb-af230d332533",
+          "name": "Training fixture A",
+          "index": 0,
+          "truePositives": 4,
+          "falsePositives": 0,
+          "falseNegatives": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "support": 4
+        },
+        {
+          "classId": "d41f658e-0cde-4113-b96a-161836eb95c1",
+          "name": "Training fixture B",
+          "index": 1,
+          "truePositives": 4,
+          "falsePositives": 0,
+          "falseNegatives": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "support": 4
+        },
+        {
+          "classId": "434ef126-1587-40c1-a5a1-95859affb3e7",
+          "name": "Training fixture C",
+          "index": 2,
+          "truePositives": 4,
+          "falsePositives": 0,
+          "falseNegatives": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "support": 4
+        }
+      ],
+      "warnings": [
+        "Training fixture A: fewer than 10 test samples; interpret metrics cautiously.",
+        "Training fixture B: fewer than 10 test samples; interpret metrics cautiously.",
+        "Training fixture C: fewer than 10 test samples; interpret metrics cautiously."
+      ]
+    },
+    "headTiming": {
+      "scope": "classification-head batch prediction + output read, excluding warm-up; not full image inference",
+      "warmupBatches": 1,
+      "batchMs": [
+        10.900000005960464
+      ],
+      "totalMs": 10.900000005960464,
+      "amortizedMsPerSample": 0.9083333338300387
+    }
+  },
+  "memoryBefore": {
+    "unreliable": false,
+    "numBytesInGPU": 15607728,
+    "numBytesInGPUAllocated": 115677892,
+    "numBytesInGPUFree": 100070164,
+    "numTensors": 116,
+    "numDataBuffers": 116,
+    "numBytes": 15271236
+  },
+  "memoryAfter": {
+    "unreliable": false,
+    "numBytesInGPU": 16266192,
+    "numBytesInGPUAllocated": 116712436,
+    "numBytesInGPUFree": 100446244,
+    "numTensors": 120,
+    "numDataBuffers": 120,
+    "numBytes": 15928656
+  },
+  "modelId": "d645ce48-4ec6-49cf-b740-1d4ce37af0a5",
+  "target": {
+    "preparationPlusTrainingMs": 300000,
+    "status": "unverified"
+  },
+  "stress500": "pending",
+  "tensorsAfterUnload": 108
+}

@@ -1,0 +1,523 @@
+{
+  "capturedBefore": "Phase 1F",
+  "record": {
+    "id": "phase1e-legacy-fixture",
+    "name": "Phase 1E compatibility fixture",
+    "createdAt": "2026-12-15T10:35:26.004Z",
+    "updatedAt": "2026-12-15T10:35:26.004Z",
+    "revision": 1,
+    "source": "local",
+    "byteSize": 13227,
+    "artifact": {
+      "manifest": {
+        "backbone": {
+          "alpha": 1,
+          "name": "MobileNet",
+          "packageVersion": "2.1.1",
+          "source": "https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/classification/2",
+          "version": 2,
+          "weightsIdentity": "mobilenet@2.1.1:v2:alpha1:google/imagenet/mobilenet_v2_100_224/classification/2"
+        },
+        "checkpoint": {
+          "epoch": 5,
+          "selectionMetric": "validationLoss",
+          "validationAccuracy": 1,
+          "validationLoss": 0.0071301208809018135
+        },
+        "classes": [
+          {
+            "classId": "fixture-class-0",
+            "index": 0,
+            "name": "Frozen class 0"
+          },
+          {
+            "classId": "fixture-class-1",
+            "index": 1,
+            "name": "Frozen class 1"
+          },
+          {
+            "classId": "fixture-class-2",
+            "index": 2,
+            "name": "Frozen class 2"
+          }
+        ],
+        "classifier": {
+          "dropout": 0.2,
+          "hiddenUnits": 128,
+          "inputDimension": 3,
+          "outputDimension": 3,
+          "parameters": 899
+        },
+        "createdAt": "2026-12-15T10:35:26.004Z",
+        "datasetSnapshotId": "evaluation-fixture@2026-12-15T10:35:25.969Z",
+        "formatVersion": "1.0.0",
+        "framework": {
+          "name": "TensorFlow.js",
+          "version": "4.22.0"
+        },
+        "integrity": {
+          "metadata": "80a497d36ddb0af07e649ae973fc95fdab2cdebc38549c3439ece803c3e04ed5",
+          "topology": "16d797968e82a3ea35436c09c17525654578a079b4015b6df54df2d19eb04991",
+          "weightSpecs": "97b9b1559c4c84b0325f80ad2e147fcc8aa0b9f849325e38b5eecf10a362db6f",
+          "weights": "7a0da5077d7f242ff8cf850255bac9701fbf5db5d83c3a42d596d01589ea290d"
+        },
+        "modelId": "08b67801-8d73-4d09-a16f-72ea1802ffa2",
+        "preprocessing": {
+          "channels": "RGB",
+          "inputSize": [
+            224,
+            224
+          ],
+          "normalization": "MobileNet API [0,1]",
+          "owner": "MobileNet API",
+          "pixels": [
+            0,
+            255
+          ],
+          "resize": "bilinear stretch, alignCorners=true",
+          "version": "mobilenet-2.1.1-rgb-native-api-v1"
+        },
+        "task": "image-classification",
+        "trainingRunId": "d1be6d1b-cf91-4034-b0fb-98e8690eb02a"
+      },
+      "metadata": {
+        "artifact": {
+          "architecture": {
+            "config": {
+              "classCount": 3,
+              "dropout": 0.2,
+              "hiddenUnits": 128,
+              "initializationSeed": 17,
+              "inputDimension": 3
+            },
+            "inputShape": [
+              null,
+              3
+            ],
+            "outputShape": [
+              null,
+              3
+            ],
+            "summary": "__________________________________________________________________________________________\nLayer (type)                Input Shape               Output shape              Param #   \n==========================================================================================\ndense_Dense1 (Dense)        [[null,3]]                [null,128]                512       \n__________________________________________________________________________________________\ndropout_Dropout1 (Dropout)  [[null,128]]              [null,128]                0         \n__________________________________________________________________________________________\ndense_Dense2 (Dense)        [[null,128]]              [null,3]                  387       \n==========================================================================================\nTotal params: 899\nTrainable params: 899\nNon-trainable params: 0\n__________________________________________________________________________________________",
+            "trainableParameters": 899
+          },
+          "backbone": {
+            "alpha": 1,
+            "version": 2,
+            "weights": "mobilenet@2.1.1:v2:alpha1:google/imagenet/mobilenet_v2_100_224/classification/2"
+          },
+          "checkpoint": {
+            "epoch": 5,
+            "metrics": {
+              "accuracy": 1,
+              "durationMs": 29.87079999999969,
+              "elapsedMs": 707.6552999999994,
+              "epoch": 5,
+              "loss": 0.017019545659422874,
+              "timestamp": "2026-12-15T10:35:26.712Z",
+              "validationAccuracy": 1,
+              "validationLoss": 0.0071301208809018135
+            },
+            "restored": true
+          },
+          "id": "08b67801-8d73-4d09-a16f-72ea1802ffa2",
+          "mapping": [
+            {
+              "classId": "fixture-class-0",
+              "index": 0,
+              "name": "Frozen class 0"
+            },
+            {
+              "classId": "fixture-class-1",
+              "index": 1,
+              "name": "Frozen class 1"
+            },
+            {
+              "classId": "fixture-class-2",
+              "index": 2,
+              "name": "Frozen class 2"
+            }
+          ],
+          "preprocessingId": "mobilenet-2.1.1-rgb-native-api-v1",
+          "runId": "d1be6d1b-cf91-4034-b0fb-98e8690eb02a",
+          "snapshotId": "evaluation-fixture@2026-12-15T10:35:25.969Z",
+          "training": {
+            "config": {
+              "batchSize": 16,
+              "epochs": 5,
+              "initializationSeed": 17,
+              "learningRate": 0.01
+            },
+            "finalMetrics": {
+              "accuracy": 1,
+              "durationMs": 29.87079999999969,
+              "elapsedMs": 707.6552999999994,
+              "epoch": 5,
+              "loss": 0.017019545659422874,
+              "timestamp": "2026-12-15T10:35:26.712Z",
+              "validationAccuracy": 1,
+              "validationLoss": 0.0071301208809018135
+            },
+            "startedAt": "2026-12-15T10:35:26.004Z",
+            "warnings": [
+              {
+                "code": "VALIDATION_STAGNATION",
+                "epochs": [
+                  1,
+                  2,
+                  3
+                ],
+                "message": "Potential overfitting: training accuracy improved by at least five points while validation accuracy did not improve across three epochs. This is an advisory heuristic, not proof."
+              }
+            ]
+          }
+        },
+        "counts": {
+          "test": 12,
+          "training": 63,
+          "validation": 15
+        },
+        "datasetProvenance": "Synthetic numerical basis vectors, not real images",
+        "description": "Captured before Phase 1F; actual trained CPU head, synthetic numerical embeddings only.",
+        "evaluations": [
+          {
+            "backend": "cpu",
+            "checkpointEpoch": 5,
+            "durationMs": 11.369499999999789,
+            "evaluatedAt": "2026-12-15T10:35:26.726Z",
+            "id": "5efdb788-95dd-4f0f-b00b-690275c8dab0",
+            "manifestHash": "715e35045864fc836aa4100f1bc58e8446663db46277b84c8864b753d5df9afa",
+            "matrix": {
+              "counts": [
+                [
+                  4,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  4,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  4
+                ]
+              ],
+              "labels": [
+                {
+                  "classId": "fixture-class-0",
+                  "index": 0,
+                  "name": "Frozen class 0"
+                },
+                {
+                  "classId": "fixture-class-1",
+                  "index": 1,
+                  "name": "Frozen class 1"
+                },
+                {
+                  "classId": "fixture-class-2",
+                  "index": 2,
+                  "name": "Frozen class 2"
+                }
+              ],
+              "normalized": [
+                [
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  1
+                ]
+              ]
+            },
+            "metrics": {
+              "accuracy": 1,
+              "correct": 12,
+              "incorrect": 0,
+              "loss": 0.00713010263474747,
+              "macroF1": 1,
+              "macroPrecision": 1,
+              "macroRecall": 1,
+              "perClass": [
+                {
+                  "classId": "fixture-class-0",
+                  "f1": 1,
+                  "falseNegatives": 0,
+                  "falsePositives": 0,
+                  "index": 0,
+                  "name": "Frozen class 0",
+                  "precision": 1,
+                  "recall": 1,
+                  "support": 4,
+                  "truePositives": 4
+                },
+                {
+                  "classId": "fixture-class-1",
+                  "f1": 1,
+                  "falseNegatives": 0,
+                  "falsePositives": 0,
+                  "index": 1,
+                  "name": "Frozen class 1",
+                  "precision": 1,
+                  "recall": 1,
+                  "support": 4,
+                  "truePositives": 4
+                },
+                {
+                  "classId": "fixture-class-2",
+                  "f1": 1,
+                  "falseNegatives": 0,
+                  "falsePositives": 0,
+                  "index": 2,
+                  "name": "Frozen class 2",
+                  "precision": 1,
+                  "recall": 1,
+                  "support": 4,
+                  "truePositives": 4
+                }
+              ],
+              "total": 12,
+              "warnings": [
+                "Frozen class 0: fewer than 10 test samples; interpret metrics cautiously.",
+                "Frozen class 1: fewer than 10 test samples; interpret metrics cautiously.",
+                "Frozen class 2: fewer than 10 test samples; interpret metrics cautiously."
+              ],
+              "weightedF1": 1
+            },
+            "mode": "final-held-out",
+            "modelId": "08b67801-8d73-4d09-a16f-72ea1802ffa2",
+            "runId": "d1be6d1b-cf91-4034-b0fb-98e8690eb02a",
+            "snapshotId": "evaluation-fixture@2026-12-15T10:35:25.969Z"
+          }
+        ],
+        "intendedUse": "Compatibility regression testing",
+        "license": "Project test fixture",
+        "name": "Phase 1E compatibility fixture",
+        "training": {
+          "config": {
+            "batchSize": 16,
+            "epochs": 5,
+            "initializationSeed": 17,
+            "learningRate": 0.01
+          },
+          "durationMs": 710.2611999999999,
+          "endedAt": "2026-12-15T10:35:26.714Z",
+          "history": [
+            {
+              "accuracy": 0.60317462682724,
+              "durationMs": 129.5627000000004,
+              "elapsedMs": 289.3323999999993,
+              "epoch": 1,
+              "loss": 0.9811782836914062,
+              "timestamp": "2026-12-15T10:35:26.294Z",
+              "validationAccuracy": 1,
+              "validationLoss": 0.5766092538833618
+            },
+            {
+              "accuracy": 1,
+              "durationMs": 163.53709999999955,
+              "elapsedMs": 458.5727999999999,
+              "epoch": 2,
+              "loss": 0.42935535311698914,
+              "timestamp": "2026-12-15T10:35:26.463Z",
+              "validationAccuracy": 1,
+              "validationLoss": 0.21796412765979767
+            },
+            {
+              "accuracy": 1,
+              "durationMs": 148.9909000000007,
+              "elapsedMs": 610.6794999999993,
+              "epoch": 3,
+              "loss": 0.16064570844173431,
+              "timestamp": "2026-12-15T10:35:26.615Z",
+              "validationAccuracy": 1,
+              "validationLoss": 0.06699338555335999
+            },
+            {
+              "accuracy": 1,
+              "durationMs": 65.64180000000033,
+              "elapsedMs": 677.2307999999994,
+              "epoch": 4,
+              "loss": 0.04564027860760689,
+              "timestamp": "2026-12-15T10:35:26.681Z",
+              "validationAccuracy": 1,
+              "validationLoss": 0.020252978429198265
+            },
+            {
+              "accuracy": 1,
+              "durationMs": 29.87079999999969,
+              "elapsedMs": 707.6552999999994,
+              "epoch": 5,
+              "loss": 0.017019545659422874,
+              "timestamp": "2026-12-15T10:35:26.712Z",
+              "validationAccuracy": 1,
+              "validationLoss": 0.0071301208809018135
+            }
+          ],
+          "memory": {
+            "afterCleanup": {
+              "bytes": 3596,
+              "tensors": 4,
+              "unreliable": true
+            },
+            "afterPreparation": {
+              "bytes": 5476,
+              "tensors": 10,
+              "unreliable": true
+            },
+            "before": {
+              "bytes": 0,
+              "tensors": 0,
+              "unreliable": true
+            },
+            "cleanupComplete": true
+          },
+          "runId": "d1be6d1b-cf91-4034-b0fb-98e8690eb02a",
+          "snapshotId": "evaluation-fixture@2026-12-15T10:35:25.969Z",
+          "startedAt": "2026-12-15T10:35:26.004Z"
+        }
+      },
+      "topology": {
+        "backend": "tensor_flow.js",
+        "class_name": "Sequential",
+        "config": {
+          "layers": [
+            {
+              "class_name": "Dense",
+              "config": {
+                "activation": "relu",
+                "activity_regularizer": null,
+                "batch_input_shape": [
+                  null,
+                  3
+                ],
+                "bias_constraint": null,
+                "bias_initializer": {
+                  "class_name": "Zeros",
+                  "config": {}
+                },
+                "bias_regularizer": null,
+                "dtype": "float32",
+                "kernel_constraint": null,
+                "kernel_initializer": {
+                  "class_name": "VarianceScaling",
+                  "config": {
+                    "distribution": "uniform",
+                    "mode": "fan_avg",
+                    "scale": 1,
+                    "seed": 17
+                  }
+                },
+                "kernel_regularizer": null,
+                "name": "dense_Dense1",
+                "trainable": true,
+                "units": 128,
+                "use_bias": true
+              }
+            },
+            {
+              "class_name": "Dropout",
+              "config": {
+                "name": "dropout_Dropout1",
+                "noise_shape": null,
+                "rate": 0.2,
+                "seed": null,
+                "trainable": true
+              }
+            },
+            {
+              "class_name": "Dense",
+              "config": {
+                "activation": "softmax",
+                "activity_regularizer": null,
+                "bias_constraint": null,
+                "bias_initializer": {
+                  "class_name": "Zeros",
+                  "config": {}
+                },
+                "bias_regularizer": null,
+                "kernel_constraint": null,
+                "kernel_initializer": {
+                  "class_name": "VarianceScaling",
+                  "config": {
+                    "distribution": "uniform",
+                    "mode": "fan_avg",
+                    "scale": 1,
+                    "seed": 18
+                  }
+                },
+                "kernel_regularizer": null,
+                "name": "dense_Dense2",
+                "trainable": true,
+                "units": 3,
+                "use_bias": true
+              }
+            }
+          ],
+          "name": "sequential_1"
+        },
+        "keras_version": "tfjs-layers 4.22.0"
+      },
+      "weightSpecs": [
+        {
+          "dtype": "float32",
+          "name": "dense_Dense1/kernel",
+          "shape": [
+            3,
+            128
+          ]
+        },
+        {
+          "dtype": "float32",
+          "name": "dense_Dense1/bias",
+          "shape": [
+            128
+          ]
+        },
+        {
+          "dtype": "float32",
+          "name": "dense_Dense2/kernel",
+          "shape": [
+            128,
+            3
+          ]
+        },
+        {
+          "dtype": "float32",
+          "name": "dense_Dense2/bias",
+          "shape": [
+            3
+          ]
+        }
+      ],
+      "checksums": {
+        "topology": "16d797968e82a3ea35436c09c17525654578a079b4015b6df54df2d19eb04991",
+        "weightSpecs": "97b9b1559c4c84b0325f80ad2e147fcc8aa0b9f849325e38b5eecf10a362db6f",
+        "weights": "7a0da5077d7f242ff8cf850255bac9701fbf5db5d83c3a42d596d01589ea290d",
+        "metadata": "80a497d36ddb0af07e649ae973fc95fdab2cdebc38549c3439ece803c3e04ed5",
+        "manifest": "74ceed16ea5f1973402f10d117f270d63f6bbfb1b7f20124943e30df88bd9ec8"
+      }
+    }
+  },
+  "weightsBase64": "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",
+  "reference": [
+    2,
+    0,
+    0
+  ],
+  "scores": [
+    0.9922499656677246,
+    0.0027731636073440313,
+    0.004976932425051928
+  ]
+}

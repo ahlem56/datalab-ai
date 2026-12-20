@@ -1,0 +1,181 @@
+{
+  "completedAtUTC": "2026-12-17T11:03:36.763530+00:00",
+  "scope": "Phase 2 platform/UI; existing engine implementations, repositories, schemas and archive formats unchanged",
+  "existingNativePassed": 167,
+  "newPlatformTestsPassed": 5,
+  "totalNativePassed": 172,
+  "nativeFailures": 0,
+  "nativeSuites": [
+    {
+      "name": "core",
+      "passed": 13
+    },
+    {
+      "name": "projects",
+      "passed": 10
+    },
+    {
+      "name": "dataset",
+      "passed": 14
+    },
+    {
+      "name": "training",
+      "passed": 11
+    },
+    {
+      "name": "evaluation",
+      "passed": 10
+    },
+    {
+      "name": "persistence",
+      "passed": 3
+    },
+    {
+      "name": "export",
+      "passed": 2
+    },
+    {
+      "name": "benchmark",
+      "passed": 3
+    },
+    {
+      "name": "inference",
+      "passed": 7
+    },
+    {
+      "name": "tabular",
+      "passed": 22
+    },
+    {
+      "name": "regression",
+      "passed": 20
+    },
+    {
+      "name": "nlp",
+      "passed": 25
+    },
+    {
+      "name": "clustering",
+      "passed": 27
+    }
+  ],
+  "strictTypeScript": "passed (npm run build)",
+  "productionBuild": "passed; existing large-bundle advisory remains",
+  "eslint": "passed",
+  "browserModesPassed": [
+    "--platform",
+    "--clustering-production",
+    "--training"
+  ],
+  "platform": {
+    "before": {
+      "createdTasks": [
+        "image-classification",
+        "tabular-classification",
+        "regression",
+        "text-classification",
+        "clustering"
+      ],
+      "search": true,
+      "typeFilter": true,
+      "rename": true,
+      "independentDuplicate": true,
+      "deleteConfirmation": true,
+      "escapeCancellation": true,
+      "dialogFocus": true,
+      "sourceAndFeaturesPreserved": true,
+      "browserBackForward": true,
+      "modelLibrary": true,
+      "settings": true,
+      "origin": "http://127.0.0.1:5173"
+    },
+    "after": {
+      "reloadProjectAndFeatures": true,
+      "mobileWidth": 390,
+      "mobileNavigation": true,
+      "keyboardNavigation": true,
+      "noHorizontalOverflow": true
+    }
+  },
+  "compiledClustering": {
+    "compiledUI": true,
+    "noSourceImports": true,
+    "csvRows": 150,
+    "archiveBytes": 7567,
+    "standaloneMaxDifference": 0,
+    "clusterEquivalent": true
+  },
+  "modelLibraryLoadAndTest": "passed in compiled clustering DOM workflow",
+  "imageTraining": {
+    "baselineTensors": 108,
+    "tensorsAfterRemoval": 108,
+    "reservedTestAccesses": 0,
+    "backboneWeightsUnchanged": true,
+    "historicalMappingPreserved": true,
+    "outdatedBlocked": true
+  },
+  "network": {
+    "platform": {
+      "requests": 437,
+      "nonReadRequests": 0,
+      "payloadRequests": 0,
+      "destinations": [
+        "127.0.0.1",
+        "tfhub.dev",
+        "www.kaggle.com",
+        "storage.googleapis.com"
+      ],
+      "externalDuringPrivatePhase": 0
+    },
+    "clustering-production": {
+      "requests": 28,
+      "nonReadRequests": 0,
+      "payloadRequests": 0,
+      "destinations": [
+        "127.0.0.1",
+        "tfhub.dev",
+        "www.kaggle.com",
+        "storage.googleapis.com"
+      ],
+      "externalDuringPrivatePhase": 0
+    },
+    "training": {
+      "requests": 407,
+      "nonReadRequests": 0,
+      "payloadRequests": 0,
+      "destinations": [
+        "127.0.0.1",
+        "tfhub.dev",
+        "www.kaggle.com",
+        "storage.googleapis.com"
+      ],
+      "externalDuringPrivatePhase": 0
+    }
+  },
+  "visualReview": {
+    "desktop": [
+      1440,
+      1000
+    ],
+    "mobile": [
+      390,
+      844
+    ],
+    "screenshots": [
+      "phase2-desktop.png",
+      "phase2-mobile.png"
+    ],
+    "reviewed": "Readable navigation and controls; no overlapping elements observed; mobile overflow assertion passed"
+  },
+  "testAdaptations": "Updated removed prototype-nav/section-index selectors to current routes and semantic headings. Added waits for save completion, metadata loading and React menu rendering. No mathematical, ownership or persistence assertions removed.",
+  "historicalBrowserModes": "The previous 21 Phase 1J modes are not claimed as rerun; three relevant current modes passed. Other legacy navigation harnesses may need adaptation before running.",
+  "dependenciesAdded": [],
+  "phase3Started": false,
+  "pendingManual": [
+    "Physical camera and target-device performance",
+    "Regular close/reopen on the intended user profile",
+    "Screen-reader review and complete keyboard/assistive-technology audit",
+    "Earlier real-dataset/language/500-image acceptance",
+    "Manual assessment of navigation during long operations and full model-library import/unlink scenarios"
+  ]
+}

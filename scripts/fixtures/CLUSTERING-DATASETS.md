@@ -1,0 +1,5 @@
+# Clustering reference data
+
+`clustering-blobs.csv`, `clustering-overlap.csv` and `clustering-customers.csv` are project-authored synthetic data, generated reproducibly with seed 42 by `scripts/clustering-fixtures.mjs`. There are 150 rows and three generating groups; no group labels are supplied to the engine. Customer values and names are fictional. The generator also supplies larger bounded benchmarks. These fixtures do not establish real-world segmentation quality.
+
+`iris.csv` is the existing 150-row historical Iris fixture from [UCI Iris](https://archive.ics.uci.edu/dataset/53/iris), R. A. Fisher (1936), DOI 10.24432/C56C76, licensed CC BY 4.0. Attribution and the source link accompany reuse. The historical file has known errata documented by UCI; this phase preserves the existing fixture rather than silently replacing it. Select only sepal_length, sepal_width, petal_length and petal_width. Exclude species from fitting and preprocessing. No species accuracy is computed; K-Means clusters need not match species.

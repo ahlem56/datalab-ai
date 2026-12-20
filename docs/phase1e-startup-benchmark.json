@@ -1,0 +1,56 @@
+{
+  "id": "d25427ea-8080-481b-b8f6-0ba013ae747b",
+  "experimentId": "f2f4a732-ae19-47a1-a58c-eada46b046a6",
+  "operation": "runtime-backbone-initialization",
+  "observedAt": "2026-12-15T09:58:44.998Z",
+  "durationMs": 14163.199999988079,
+  "status": "measured",
+  "environment": {
+    "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "os": "Win32",
+    "backend": "webgl",
+    "hardwareConcurrency": 8,
+    "deviceMemoryGiB": 8,
+    "acceleration": "unknown; WebGL backend alone does not identify hardware vs software rendering",
+    "tensorflowVersion": "4.22.0",
+    "mobileNet": "@tensorflow-models/mobilenet 2.1.1 / V2 alpha 1.0"
+  },
+  "data": {
+    "id": "f2f4a732-ae19-47a1-a58c-eada46b046a6",
+    "runtimeBefore": "ready",
+    "backboneBefore": "loading",
+    "runtimeMs": 82.40000000596046,
+    "backboneMs": 14080.59999999404,
+    "pageRuntimeInitializationMs": 367.10000002384186,
+    "pageBackboneLoadMs": 14357.90000000596,
+    "memoryBefore": {
+      "unreliable": false,
+      "numBytesInGPU": 0,
+      "numBytesInGPUAllocated": 20,
+      "numBytesInGPUFree": 20,
+      "numTensors": 0,
+      "numDataBuffers": 0,
+      "numBytes": 0
+    },
+    "memoryAfter": {
+      "unreliable": false,
+      "numBytesInGPU": 14290800,
+      "numBytesInGPUAllocated": 86135572,
+      "numBytesInGPUFree": 71844772,
+      "numTensors": 108,
+      "numDataBuffers": 108,
+      "numBytes": 13956396
+    },
+    "environment": {
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+      "os": "Win32",
+      "backend": "webgl",
+      "hardwareConcurrency": 8,
+      "deviceMemoryGiB": 8,
+      "acceleration": "unknown; WebGL backend alone does not identify hardware vs software rendering",
+      "tensorflowVersion": "4.22.0",
+      "mobileNet": "@tensorflow-models/mobilenet 2.1.1 / V2 alpha 1.0"
+    },
+    "scope": "The ML Foundation starts public service loading at app mount. pageRuntimeInitializationMs/pageBackboneLoadMs are original service timings; runtimeMs/backboneMs are this button operation wait or reuse durations. Browser HTTP cache may be warm. Image/kernel warm-up is separate."
+  }
+}

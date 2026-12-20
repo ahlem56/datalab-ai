@@ -1,0 +1,743 @@
+{
+  "environment": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+  "fixture": "Project-authored nonlinear mixed synthetic data; not physical-device or public-data accuracy evidence",
+  "timingNote": "Worker training includes validation; warm prediction includes frozen feature preprocessing and target inversion; browser timers may quantize small durations to zero. Heap is approximate, not model-exclusive.",
+  "results": [
+    {
+      "rows": 150,
+      "algorithm": "linear-regression",
+      "config": {
+        "algorithm": "linear-regression",
+        "fitIntercept": true,
+        "rankTolerance": 1e-10
+      },
+      "encodedDimensions": 11,
+      "parseMs": 8.099999994039536,
+      "analysisMs": 3.699999988079071,
+      "preparationMs": 19.19999998807907,
+      "trainingMs": 9.699999988079071,
+      "evaluationMs": 1,
+      "singleRowMs": 0.19999998807907104,
+      "warmMedianMs": 0,
+      "warmP95Ms": 0.09999999403953552,
+      "warmSamples": 100,
+      "serializationMs": 9.699999988079071,
+      "restoreMs": 8.599999994039536,
+      "exportMs": 57.20000001788139,
+      "importMs": 52.599999994039536,
+      "artifactBytes": 8556,
+      "archiveBytes": 7248,
+      "matrixBytes": 14400,
+      "statistics": {
+        "method": "column-pivoted-householder-qr",
+        "rank": 6,
+        "columns": 12,
+        "rows": 105,
+        "rankDeficient": true,
+        "warnings": [
+          "Rank deficient: dependent pivot coefficients set to zero; this is a basic least-squares solution, not a claimed unique/minimum-norm coefficient vector."
+        ]
+      },
+      "test": {
+        "count": 22,
+        "mae": 24.070446228996623,
+        "mse": 794.6096971368825,
+        "rmse": 28.18882220201622,
+        "r2": -0.03469062618962471,
+        "bias": 0.8421710313444919,
+        "maxAbsoluteError": 54.249164561219516,
+        "warnings": []
+      },
+      "baseline": {
+        "count": 22,
+        "mae": 23.53947377565507,
+        "mse": 768.2537595084467,
+        "rmse": 27.717390921738048,
+        "r2": -0.00037158665758729725,
+        "bias": 0.5341973494657459,
+        "maxAbsoluteError": 61.246063041968554,
+        "warnings": []
+      },
+      "absoluteDifference": 0,
+      "uiHeartbeatsWhileWorker": 22,
+      "memory": {
+        "usedJSHeapBytes": 46630106,
+        "approximate": true
+      }
+    },
+    {
+      "rows": 150,
+      "algorithm": "ridge-regression",
+      "config": {
+        "algorithm": "ridge-regression",
+        "fitIntercept": true,
+        "rankTolerance": 1e-10,
+        "alpha": 1
+      },
+      "encodedDimensions": 11,
+      "parseMs": 8.099999994039536,
+      "analysisMs": 3.699999988079071,
+      "preparationMs": 19.19999998807907,
+      "trainingMs": 8.400000005960464,
+      "evaluationMs": 0.30000001192092896,
+      "singleRowMs": 0.09999999403953552,
+      "warmMedianMs": 0,
+      "warmP95Ms": 0.09999999403953552,
+      "warmSamples": 100,
+      "serializationMs": 8.700000017881393,
+      "restoreMs": 8.699999988079071,
+      "exportMs": 25.099999994039536,
+      "importMs": 24.200000017881393,
+      "artifactBytes": 8387,
+      "archiveBytes": 7119,
+      "matrixBytes": 14400,
+      "statistics": {
+        "method": "column-pivoted-householder-qr",
+        "rank": 12,
+        "columns": 12,
+        "rows": 105,
+        "rankDeficient": false,
+        "warnings": []
+      },
+      "test": {
+        "count": 22,
+        "mae": 24.057339024060195,
+        "mse": 794.0166037521258,
+        "rmse": 28.178300228227496,
+        "r2": -0.0339183373944163,
+        "bias": 0.8330688252263663,
+        "maxAbsoluteError": 54.34370695184674,
+        "warnings": []
+      },
+      "baseline": {
+        "count": 22,
+        "mae": 23.53947377565507,
+        "mse": 768.2537595084467,
+        "rmse": 27.717390921738048,
+        "r2": -0.00037158665758729725,
+        "bias": 0.5341973494657459,
+        "maxAbsoluteError": 61.246063041968554,
+        "warnings": []
+      },
+      "absoluteDifference": 0,
+      "uiHeartbeatsWhileWorker": 5,
+      "memory": {
+        "usedJSHeapBytes": 60552629,
+        "approximate": true
+      }
+    },
+    {
+      "rows": 150,
+      "algorithm": "random-forest-regressor",
+      "config": {
+        "algorithm": "random-forest-regressor",
+        "trees": 20,
+        "maxDepth": 6,
+        "minSplit": 2,
+        "minLeaf": 1,
+        "maxFeatures": "sqrt",
+        "seed": 42
+      },
+      "encodedDimensions": 11,
+      "parseMs": 8.099999994039536,
+      "analysisMs": 3.699999988079071,
+      "preparationMs": 19.19999998807907,
+      "trainingMs": 25.400000005960464,
+      "evaluationMs": 0.699999988079071,
+      "singleRowMs": 0.10000002384185791,
+      "warmMedianMs": 0,
+      "warmP95Ms": 0.09999999403953552,
+      "warmSamples": 100,
+      "serializationMs": 11.800000011920929,
+      "restoreMs": 11.099999994039536,
+      "exportMs": 37.5,
+      "importMs": 30.799999982118607,
+      "artifactBytes": 53978,
+      "archiveBytes": 18402,
+      "matrixBytes": 14400,
+      "statistics": {
+        "nodes": 698,
+        "leaves": 359,
+        "depth": 6
+      },
+      "test": {
+        "count": 22,
+        "mae": 13.723747319651721,
+        "mse": 253.1381865814104,
+        "rmse": 15.910316985572926,
+        "r2": 0.6703794205757014,
+        "bias": 1.5465967979808435,
+        "maxAbsoluteError": 26.800746536119824,
+        "warnings": []
+      },
+      "baseline": {
+        "count": 22,
+        "mae": 23.53947377565507,
+        "mse": 768.2537595084467,
+        "rmse": 27.717390921738048,
+        "r2": -0.00037158665758729725,
+        "bias": 0.5341973494657459,
+        "maxAbsoluteError": 61.246063041968554,
+        "warnings": []
+      },
+      "absoluteDifference": 0,
+      "uiHeartbeatsWhileWorker": 6,
+      "memory": {
+        "usedJSHeapBytes": 62443683,
+        "approximate": true
+      }
+    },
+    {
+      "rows": 1000,
+      "algorithm": "linear-regression",
+      "config": {
+        "algorithm": "linear-regression",
+        "fitIntercept": true,
+        "rankTolerance": 1e-10
+      },
+      "encodedDimensions": 11,
+      "parseMs": 14.199999988079071,
+      "analysisMs": 7.100000023841858,
+      "preparationMs": 26.80000001192093,
+      "trainingMs": 16.799999982118607,
+      "evaluationMs": 1.0999999940395355,
+      "singleRowMs": 0,
+      "warmMedianMs": 0,
+      "warmP95Ms": 0.09999999403953552,
+      "warmSamples": 100,
+      "serializationMs": 7.799999982118607,
+      "restoreMs": 8.400000005960464,
+      "exportMs": 19.400000005960464,
+      "importMs": 25,
+      "artifactBytes": 8557,
+      "archiveBytes": 7255,
+      "matrixBytes": 96000,
+      "statistics": {
+        "method": "column-pivoted-householder-qr",
+        "rank": 6,
+        "columns": 12,
+        "rows": 700,
+        "rankDeficient": true,
+        "warnings": [
+          "Rank deficient: dependent pivot coefficients set to zero; this is a basic least-squares solution, not a claimed unique/minimum-norm coefficient vector."
+        ]
+      },
+      "test": {
+        "count": 150,
+        "mae": 24.812002874555848,
+        "mse": 803.9212487734433,
+        "rmse": 28.353505052699273,
+        "r2": 0.022961407119866717,
+        "bias": -1.615840470709891,
+        "maxAbsoluteError": 61.55400164630083,
+        "warnings": []
+      },
+      "baseline": {
+        "count": 150,
+        "mae": 25.071729069366352,
+        "mse": 824.8520059610157,
+        "rmse": 28.720236871603543,
+        "r2": -0.0024766038565351423,
+        "bias": -1.4275100255893598,
+        "maxAbsoluteError": 70.44288522616054,
+        "warnings": []
+      },
+      "absoluteDifference": 0,
+      "uiHeartbeatsWhileWorker": 6,
+      "memory": {
+        "usedJSHeapBytes": 63428551,
+        "approximate": true
+      }
+    },
+    {
+      "rows": 1000,
+      "algorithm": "ridge-regression",
+      "config": {
+        "algorithm": "ridge-regression",
+        "fitIntercept": true,
+        "rankTolerance": 1e-10,
+        "alpha": 1
+      },
+      "encodedDimensions": 11,
+      "parseMs": 14.199999988079071,
+      "analysisMs": 7.100000023841858,
+      "preparationMs": 26.80000001192093,
+      "trainingMs": 21.399999976158142,
+      "evaluationMs": 0.9000000059604645,
+      "singleRowMs": 0.09999999403953552,
+      "warmMedianMs": 0,
+      "warmP95Ms": 0,
+      "warmSamples": 100,
+      "serializationMs": 6.4000000059604645,
+      "restoreMs": 6.799999982118607,
+      "exportMs": 20.200000017881393,
+      "importMs": 25.899999976158142,
+      "artifactBytes": 8397,
+      "archiveBytes": 7122,
+      "matrixBytes": 96000,
+      "statistics": {
+        "method": "column-pivoted-householder-qr",
+        "rank": 12,
+        "columns": 12,
+        "rows": 700,
+        "rankDeficient": false,
+        "warnings": []
+      },
+      "test": {
+        "count": 150,
+        "mae": 24.81209148375485,
+        "mse": 803.937192093422,
+        "rmse": 28.35378620384625,
+        "r2": 0.022942030546674208,
+        "bias": -1.6155909499111836,
+        "maxAbsoluteError": 61.580196981125326,
+        "warnings": []
+      },
+      "baseline": {
+        "count": 150,
+        "mae": 25.071729069366352,
+        "mse": 824.8520059610157,
+        "rmse": 28.720236871603543,
+        "r2": -0.0024766038565351423,
+        "bias": -1.4275100255893598,
+        "maxAbsoluteError": 70.44288522616054,
+        "warnings": []
+      },
+      "absoluteDifference": 0,
+      "uiHeartbeatsWhileWorker": 6,
+      "memory": {
+        "usedJSHeapBytes": 77466944,
+        "approximate": true
+      }
+    },
+    {
+      "rows": 1000,
+      "algorithm": "random-forest-regressor",
+      "config": {
+        "algorithm": "random-forest-regressor",
+        "trees": 20,
+        "maxDepth": 6,
+        "minSplit": 2,
+        "minLeaf": 1,
+        "maxFeatures": "sqrt",
+        "seed": 42
+      },
+      "encodedDimensions": 11,
+      "parseMs": 14.199999988079071,
+      "analysisMs": 7.100000023841858,
+      "preparationMs": 26.80000001192093,
+      "trainingMs": 132.30000001192093,
+      "evaluationMs": 2.800000011920929,
+      "singleRowMs": 0,
+      "warmMedianMs": 0,
+      "warmP95Ms": 0,
+      "warmSamples": 100,
+      "serializationMs": 13.800000011920929,
+      "restoreMs": 12.199999988079071,
+      "exportMs": 35.80000001192093,
+      "importMs": 40.19999998807907,
+      "artifactBytes": 73304,
+      "archiveBytes": 24541,
+      "matrixBytes": 96000,
+      "statistics": {
+        "nodes": 984,
+        "leaves": 502,
+        "depth": 6
+      },
+      "test": {
+        "count": 150,
+        "mae": 13.427304590346573,
+        "mse": 253.08245390978064,
+        "rmse": 15.908565425888678,
+        "r2": 0.6924184737896536,
+        "bias": -1.2440227421598546,
+        "maxAbsoluteError": 40.92459793111228,
+        "warnings": []
+      },
+      "baseline": {
+        "count": 150,
+        "mae": 25.071729069366352,
+        "mse": 824.8520059610157,
+        "rmse": 28.720236871603543,
+        "r2": -0.0024766038565351423,
+        "bias": -1.4275100255893598,
+        "maxAbsoluteError": 70.44288522616054,
+        "warnings": []
+      },
+      "absoluteDifference": 0,
+      "uiHeartbeatsWhileWorker": 17,
+      "memory": {
+        "usedJSHeapBytes": 68706532,
+        "approximate": true
+      }
+    },
+    {
+      "rows": 5000,
+      "algorithm": "linear-regression",
+      "config": {
+        "algorithm": "linear-regression",
+        "fitIntercept": true,
+        "rankTolerance": 1e-10
+      },
+      "encodedDimensions": 11,
+      "parseMs": 62.400000005960464,
+      "analysisMs": 31.299999982118607,
+      "preparationMs": 181.2999999821186,
+      "trainingMs": 49.20000001788139,
+      "evaluationMs": 4.300000011920929,
+      "singleRowMs": 0,
+      "warmMedianMs": 0,
+      "warmP95Ms": 0,
+      "warmSamples": 100,
+      "serializationMs": 8,
+      "restoreMs": 8.099999994039536,
+      "exportMs": 19.900000005960464,
+      "importMs": 22,
+      "artifactBytes": 8566,
+      "archiveBytes": 7255,
+      "matrixBytes": 480000,
+      "statistics": {
+        "method": "column-pivoted-householder-qr",
+        "rank": 6,
+        "columns": 12,
+        "rows": 3500,
+        "rankDeficient": true,
+        "warnings": [
+          "Rank deficient: dependent pivot coefficients set to zero; this is a basic least-squares solution, not a claimed unique/minimum-norm coefficient vector."
+        ]
+      },
+      "test": {
+        "count": 750,
+        "mae": 25.71323770047068,
+        "mse": 881.682367233115,
+        "rmse": 29.693136702496,
+        "r2": 0.012416639042074684,
+        "bias": -0.7159811014605637,
+        "maxAbsoluteError": 68.28835054779218,
+        "warnings": []
+      },
+      "baseline": {
+        "count": 750,
+        "mae": 25.874701467830295,
+        "mse": 893.1004538736796,
+        "rmse": 29.884786328057952,
+        "r2": -0.00037290149913493664,
+        "bias": -0.5769873082364185,
+        "maxAbsoluteError": 69.02572249895269,
+        "warnings": []
+      },
+      "absoluteDifference": 0,
+      "uiHeartbeatsWhileWorker": 32,
+      "memory": {
+        "usedJSHeapBytes": 59459307,
+        "approximate": true
+      }
+    },
+    {
+      "rows": 5000,
+      "algorithm": "ridge-regression",
+      "config": {
+        "algorithm": "ridge-regression",
+        "fitIntercept": true,
+        "rankTolerance": 1e-10,
+        "alpha": 1
+      },
+      "encodedDimensions": 11,
+      "parseMs": 62.400000005960464,
+      "analysisMs": 31.299999982118607,
+      "preparationMs": 181.2999999821186,
+      "trainingMs": 71.09999999403954,
+      "evaluationMs": 3.600000023841858,
+      "singleRowMs": 0.09999999403953552,
+      "warmMedianMs": 0,
+      "warmP95Ms": 0,
+      "warmSamples": 100,
+      "serializationMs": 7.700000017881393,
+      "restoreMs": 7.799999982118607,
+      "exportMs": 20.900000005960464,
+      "importMs": 24,
+      "artifactBytes": 8402,
+      "archiveBytes": 7115,
+      "matrixBytes": 480000,
+      "statistics": {
+        "method": "column-pivoted-householder-qr",
+        "rank": 12,
+        "columns": 12,
+        "rows": 3500,
+        "rankDeficient": false,
+        "warnings": []
+      },
+      "test": {
+        "count": 750,
+        "mae": 25.713268893953828,
+        "mse": 881.6832802886331,
+        "rmse": 29.693152077349975,
+        "r2": 0.012415616317258071,
+        "bias": -0.7158708897738535,
+        "maxAbsoluteError": 68.28752948536254,
+        "warnings": []
+      },
+      "baseline": {
+        "count": 750,
+        "mae": 25.874701467830295,
+        "mse": 893.1004538736796,
+        "rmse": 29.884786328057952,
+        "r2": -0.00037290149913493664,
+        "bias": -0.5769873082364185,
+        "maxAbsoluteError": 69.02572249895269,
+        "warnings": []
+      },
+      "absoluteDifference": 0,
+      "uiHeartbeatsWhileWorker": 16,
+      "memory": {
+        "usedJSHeapBytes": 75028647,
+        "approximate": true
+      }
+    },
+    {
+      "rows": 5000,
+      "algorithm": "random-forest-regressor",
+      "config": {
+        "algorithm": "random-forest-regressor",
+        "trees": 20,
+        "maxDepth": 6,
+        "minSplit": 2,
+        "minLeaf": 1,
+        "maxFeatures": "sqrt",
+        "seed": 42
+      },
+      "encodedDimensions": 11,
+      "parseMs": 62.400000005960464,
+      "analysisMs": 31.299999982118607,
+      "preparationMs": 181.2999999821186,
+      "trainingMs": 841.5999999940395,
+      "evaluationMs": 10.599999994039536,
+      "singleRowMs": 0,
+      "warmMedianMs": 0,
+      "warmP95Ms": 0.09999999403953552,
+      "warmSamples": 100,
+      "serializationMs": 20.700000017881393,
+      "restoreMs": 35,
+      "exportMs": 43.29999998211861,
+      "importMs": 44.400000005960464,
+      "artifactBytes": 84534,
+      "archiveBytes": 27845,
+      "matrixBytes": 480000,
+      "statistics": {
+        "nodes": 1146,
+        "leaves": 583,
+        "depth": 6
+      },
+      "test": {
+        "count": 750,
+        "mae": 14.106124590621842,
+        "mse": 280.89416360588683,
+        "rmse": 16.759897481962316,
+        "r2": 0.6853669615306921,
+        "bias": -0.15192423365964558,
+        "maxAbsoluteError": 47.68746472621659,
+        "warnings": []
+      },
+      "baseline": {
+        "count": 750,
+        "mae": 25.874701467830295,
+        "mse": 893.1004538736796,
+        "rmse": 29.884786328057952,
+        "r2": -0.00037290149913493664,
+        "bias": -0.5769873082364185,
+        "maxAbsoluteError": 69.02572249895269,
+        "warnings": []
+      },
+      "absoluteDifference": 0,
+      "uiHeartbeatsWhileWorker": 88,
+      "memory": {
+        "usedJSHeapBytes": 96615657,
+        "approximate": true
+      }
+    },
+    {
+      "rows": 10000,
+      "algorithm": "linear-regression",
+      "config": {
+        "algorithm": "linear-regression",
+        "fitIntercept": true,
+        "rankTolerance": 1e-10
+      },
+      "encodedDimensions": 11,
+      "parseMs": 177.7000000178814,
+      "analysisMs": 122.2999999821186,
+      "preparationMs": 473.90000000596046,
+      "trainingMs": 104.60000002384186,
+      "evaluationMs": 9.300000011920929,
+      "singleRowMs": 0,
+      "warmMedianMs": 0,
+      "warmP95Ms": 0,
+      "warmSamples": 100,
+      "serializationMs": 10.800000011920929,
+      "restoreMs": 8.199999988079071,
+      "exportMs": 26.099999994039536,
+      "importMs": 35.099999994039536,
+      "artifactBytes": 8588,
+      "archiveBytes": 7261,
+      "matrixBytes": 960000,
+      "statistics": {
+        "method": "column-pivoted-householder-qr",
+        "rank": 6,
+        "columns": 12,
+        "rows": 7000,
+        "rankDeficient": true,
+        "warnings": [
+          "Rank deficient: dependent pivot coefficients set to zero; this is a basic least-squares solution, not a claimed unique/minimum-norm coefficient vector."
+        ]
+      },
+      "test": {
+        "count": 1500,
+        "mae": 25.935502594057798,
+        "mse": 902.1162601800704,
+        "rmse": 30.035250293281567,
+        "r2": 0.007979032810550235,
+        "bias": -0.10921555635225744,
+        "maxAbsoluteError": 70.08233645776187,
+        "warnings": []
+      },
+      "baseline": {
+        "count": 1500,
+        "mae": 25.956916109880886,
+        "mse": 909.3722694835188,
+        "rmse": 30.155799931083223,
+        "r2": -1.087755971962423e-7,
+        "bias": 0.00994572776984981,
+        "maxAbsoluteError": 73.21606299541688,
+        "warnings": []
+      },
+      "absoluteDifference": 0,
+      "uiHeartbeatsWhileWorker": 18,
+      "memory": {
+        "usedJSHeapBytes": 109767012,
+        "approximate": true
+      }
+    },
+    {
+      "rows": 10000,
+      "algorithm": "ridge-regression",
+      "config": {
+        "algorithm": "ridge-regression",
+        "fitIntercept": true,
+        "rankTolerance": 1e-10,
+        "alpha": 1
+      },
+      "encodedDimensions": 11,
+      "parseMs": 177.7000000178814,
+      "analysisMs": 122.2999999821186,
+      "preparationMs": 473.90000000596046,
+      "trainingMs": 243.19999998807907,
+      "evaluationMs": 9.400000005960464,
+      "singleRowMs": 0,
+      "warmMedianMs": 0,
+      "warmP95Ms": 0,
+      "warmSamples": 100,
+      "serializationMs": 11.900000005960464,
+      "restoreMs": 9.5,
+      "exportMs": 24.299999982118607,
+      "importMs": 60.400000005960464,
+      "artifactBytes": 8430,
+      "archiveBytes": 7139,
+      "matrixBytes": 960000,
+      "statistics": {
+        "method": "column-pivoted-householder-qr",
+        "rank": 12,
+        "columns": 12,
+        "rows": 7000,
+        "rankDeficient": false,
+        "warnings": []
+      },
+      "test": {
+        "count": 1500,
+        "mae": 25.93548316411019,
+        "mse": 902.1163738865744,
+        "rmse": 30.03525218616575,
+        "r2": 0.007978907772081323,
+        "bias": -0.10916931994475121,
+        "maxAbsoluteError": 70.08395261049989,
+        "warnings": []
+      },
+      "baseline": {
+        "count": 1500,
+        "mae": 25.956916109880886,
+        "mse": 909.3722694835188,
+        "rmse": 30.155799931083223,
+        "r2": -1.087755971962423e-7,
+        "bias": 0.00994572776984981,
+        "maxAbsoluteError": 73.21606299541688,
+        "warnings": []
+      },
+      "absoluteDifference": 0,
+      "uiHeartbeatsWhileWorker": 36,
+      "memory": {
+        "usedJSHeapBytes": 56209051,
+        "approximate": true
+      }
+    },
+    {
+      "rows": 10000,
+      "algorithm": "random-forest-regressor",
+      "config": {
+        "algorithm": "random-forest-regressor",
+        "trees": 20,
+        "maxDepth": 6,
+        "minSplit": 2,
+        "minLeaf": 1,
+        "maxFeatures": "sqrt",
+        "seed": 42
+      },
+      "encodedDimensions": 11,
+      "parseMs": 177.7000000178814,
+      "analysisMs": 122.2999999821186,
+      "preparationMs": 473.90000000596046,
+      "trainingMs": 2884,
+      "evaluationMs": 21.900000005960464,
+      "singleRowMs": 0,
+      "warmMedianMs": 0,
+      "warmP95Ms": 0.09999999403953552,
+      "warmSamples": 100,
+      "serializationMs": 28.200000017881393,
+      "restoreMs": 17,
+      "exportMs": 59.89999997615814,
+      "importMs": 54.5,
+      "artifactBytes": 90472,
+      "archiveBytes": 29517,
+      "matrixBytes": 960000,
+      "statistics": {
+        "nodes": 1232,
+        "leaves": 626,
+        "depth": 6
+      },
+      "test": {
+        "count": 1500,
+        "mae": 12.496799662512247,
+        "mse": 219.55637989459564,
+        "rmse": 14.817434997144264,
+        "r2": 0.7585626798344425,
+        "bias": -0.05559653722912827,
+        "maxAbsoluteError": 44.19300378767782,
+        "warnings": []
+      },
+      "baseline": {
+        "count": 1500,
+        "mae": 25.956916109880886,
+        "mse": 909.3722694835188,
+        "rmse": 30.155799931083223,
+        "r2": -1.087755971962423e-7,
+        "bias": 0.00994572776984981,
+        "maxAbsoluteError": 73.21606299541688,
+        "warnings": []
+      },
+      "absoluteDifference": 0,
+      "uiHeartbeatsWhileWorker": 162,
+      "memory": {
+        "usedJSHeapBytes": 124594959,
+        "approximate": true
+      }
+    }
+  ]
+}

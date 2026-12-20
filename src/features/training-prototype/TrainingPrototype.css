@@ -1,0 +1,14 @@
+.training-prototype fieldset { border: 0; padding: 0; min-width: 0; }
+.training-prototype .training-config { display: flex; flex-wrap: wrap; gap: 18px; }
+.training-prototype label { display: grid; gap: 6px; }
+.training-prototype input, .training-prototype select { padding: 8px; border: 1px solid #aabcc5; border-radius: 4px; width: 150px; background: white; color: #192c3a; }
+.training-prototype button { margin: 5px; font-size: .85rem; }
+.training-prototype table { width: 100%; display: block; overflow-x: auto; border-collapse: collapse; font-size: .85rem; }
+.training-prototype th, .training-prototype td { padding: 10px; text-align: left; border-bottom: 1px solid #dce4e9; overflow-wrap: anywhere; }
+.training-prototype progress { width: 100%; accent-color: #126b68; }
+.training-prototype .training-charts { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.training-prototype figure { margin: 0; }
+.training-prototype svg { width: 100%; font-size: 12px; }
+.training-prototype .train-legend { color: #126b68; }
+.training-prototype .validation-legend { color: #98521a; }
+@media(max-width:700px) { .training-prototype .training-charts { grid-template-columns: 1fr; } .prototype-nav { flex-wrap: wrap; } }

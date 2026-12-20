@@ -1,0 +1,421 @@
+{
+  "date": "2026-12-17",
+  "passed": 24,
+  "failed": 0,
+  "latest": [
+    {
+      "mode": "--training-studio",
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase4-final-training-studio.log"
+    },
+    {
+      "mode": "",
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase4-verified-default.log",
+      "arguments": []
+    },
+    {
+      "mode": "--ui --cpu",
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase4-verified-ui-cpu.log",
+      "arguments": [
+        "--ui",
+        "--cpu"
+      ]
+    },
+    {
+      "mode": "--training",
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase4-verified-training.log",
+      "arguments": [
+        "--training"
+      ]
+    },
+    {
+      "mode": "--evaluation",
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase4-verified-evaluation.log",
+      "arguments": [
+        "--evaluation"
+      ]
+    },
+    {
+      "mode": "--persistence",
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase4-verified-persistence.log",
+      "arguments": [
+        "--persistence"
+      ]
+    },
+    {
+      "mode": "--benchmark",
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase4-verified-benchmark.log",
+      "arguments": [
+        "--benchmark"
+      ]
+    },
+    {
+      "mode": "--startup",
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase4-verified-startup.log",
+      "arguments": [
+        "--startup"
+      ]
+    },
+    {
+      "mode": "--architecture",
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase4-verified-architecture.log",
+      "arguments": [
+        "--architecture"
+      ]
+    },
+    {
+      "mode": "--projects",
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase4-verified-projects.log",
+      "arguments": [
+        "--projects"
+      ]
+    },
+    {
+      "mode": "--tabular",
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase4-verified-tabular.log",
+      "arguments": [
+        "--tabular"
+      ]
+    },
+    {
+      "mode": "--tabular-benchmark",
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase4-verified-tabular-benchmark.log",
+      "arguments": [
+        "--tabular-benchmark"
+      ]
+    },
+    {
+      "mode": "--tabular-production",
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase4-verified-tabular-production.log",
+      "arguments": [
+        "--tabular-production"
+      ]
+    },
+    {
+      "mode": "--regression",
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase4-verified-regression.log",
+      "arguments": [
+        "--regression"
+      ]
+    },
+    {
+      "mode": "--regression-benchmark",
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase4-verified-regression-benchmark.log",
+      "arguments": [
+        "--regression-benchmark"
+      ]
+    },
+    {
+      "mode": "--regression-production",
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase4-verified-regression-production.log",
+      "arguments": [
+        "--regression-production"
+      ]
+    },
+    {
+      "mode": "--nlp",
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase4-verified-nlp.log",
+      "arguments": [
+        "--nlp"
+      ]
+    },
+    {
+      "mode": "--nlp-benchmark",
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase4-verified-nlp-benchmark.log",
+      "arguments": [
+        "--nlp-benchmark"
+      ]
+    },
+    {
+      "mode": "--nlp-production",
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase4-verified-nlp-production.log",
+      "arguments": [
+        "--nlp-production"
+      ]
+    },
+    {
+      "mode": "--clustering",
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase4-final-clustering.log"
+    },
+    {
+      "mode": "--clustering-benchmark",
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase4-verified-clustering-benchmark.log",
+      "arguments": [
+        "--clustering-benchmark"
+      ]
+    },
+    {
+      "mode": "--clustering-production",
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase4-verified-clustering-production.log",
+      "arguments": [
+        "--clustering-production"
+      ]
+    },
+    {
+      "mode": "--platform",
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase4-final-platform.log"
+    },
+    {
+      "mode": "--dataset-studio",
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase4-verified-dataset-studio.log",
+      "arguments": [
+        "--dataset-studio"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "mode": "--training-studio",
+      "exitCode": 1,
+      "log": "node_modules/.tmp/phase4-verified-training-studio.log",
+      "arguments": [
+        "--training-studio"
+      ]
+    },
+    {
+      "mode": "",
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase4-verified-default.log",
+      "arguments": []
+    },
+    {
+      "mode": "--ui --cpu",
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase4-verified-ui-cpu.log",
+      "arguments": [
+        "--ui",
+        "--cpu"
+      ]
+    },
+    {
+      "mode": "--training",
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase4-verified-training.log",
+      "arguments": [
+        "--training"
+      ]
+    },
+    {
+      "mode": "--evaluation",
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase4-verified-evaluation.log",
+      "arguments": [
+        "--evaluation"
+      ]
+    },
+    {
+      "mode": "--persistence",
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase4-verified-persistence.log",
+      "arguments": [
+        "--persistence"
+      ]
+    },
+    {
+      "mode": "--benchmark",
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase4-verified-benchmark.log",
+      "arguments": [
+        "--benchmark"
+      ]
+    },
+    {
+      "mode": "--startup",
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase4-verified-startup.log",
+      "arguments": [
+        "--startup"
+      ]
+    },
+    {
+      "mode": "--architecture",
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase4-verified-architecture.log",
+      "arguments": [
+        "--architecture"
+      ]
+    },
+    {
+      "mode": "--projects",
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase4-verified-projects.log",
+      "arguments": [
+        "--projects"
+      ]
+    },
+    {
+      "mode": "--tabular",
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase4-verified-tabular.log",
+      "arguments": [
+        "--tabular"
+      ]
+    },
+    {
+      "mode": "--tabular-benchmark",
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase4-verified-tabular-benchmark.log",
+      "arguments": [
+        "--tabular-benchmark"
+      ]
+    },
+    {
+      "mode": "--tabular-production",
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase4-verified-tabular-production.log",
+      "arguments": [
+        "--tabular-production"
+      ]
+    },
+    {
+      "mode": "--regression",
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase4-verified-regression.log",
+      "arguments": [
+        "--regression"
+      ]
+    },
+    {
+      "mode": "--regression-benchmark",
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase4-verified-regression-benchmark.log",
+      "arguments": [
+        "--regression-benchmark"
+      ]
+    },
+    {
+      "mode": "--regression-production",
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase4-verified-regression-production.log",
+      "arguments": [
+        "--regression-production"
+      ]
+    },
+    {
+      "mode": "--nlp",
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase4-verified-nlp.log",
+      "arguments": [
+        "--nlp"
+      ]
+    },
+    {
+      "mode": "--nlp-benchmark",
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase4-verified-nlp-benchmark.log",
+      "arguments": [
+        "--nlp-benchmark"
+      ]
+    },
+    {
+      "mode": "--nlp-production",
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase4-verified-nlp-production.log",
+      "arguments": [
+        "--nlp-production"
+      ]
+    },
+    {
+      "mode": "--clustering",
+      "exitCode": 1,
+      "log": "node_modules/.tmp/phase4-verified-clustering.log",
+      "arguments": [
+        "--clustering"
+      ]
+    },
+    {
+      "mode": "--clustering-benchmark",
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase4-verified-clustering-benchmark.log",
+      "arguments": [
+        "--clustering-benchmark"
+      ]
+    },
+    {
+      "mode": "--clustering-production",
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase4-verified-clustering-production.log",
+      "arguments": [
+        "--clustering-production"
+      ]
+    },
+    {
+      "mode": "--platform",
+      "exitCode": 1,
+      "log": "node_modules/.tmp/phase4-verified-platform.log",
+      "arguments": [
+        "--platform"
+      ]
+    },
+    {
+      "mode": "--dataset-studio",
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase4-verified-dataset-studio.log",
+      "arguments": [
+        "--dataset-studio"
+      ]
+    },
+    {
+      "mode": "--training-studio",
+      "exitCode": 1,
+      "log": "node_modules/.tmp/phase4-retry-training-studio.log"
+    },
+    {
+      "mode": "--clustering",
+      "exitCode": 1,
+      "log": "node_modules/.tmp/phase4-retry-clustering.log"
+    },
+    {
+      "mode": "--platform",
+      "exitCode": 1,
+      "log": "node_modules/.tmp/phase4-retry-platform.log"
+    },
+    {
+      "mode": "--training-studio",
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase4-final-training-studio.log"
+    },
+    {
+      "mode": "--clustering",
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase4-final-clustering.log"
+    },
+    {
+      "mode": "--platform",
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase4-final-platform.log"
+    }
+  ],
+  "excludedRunnerAttempts": {
+    "file": "node_modules/.tmp/phase4-compatibility-results.json",
+    "reason": "PowerShell scalar splatting split flags into characters. Named-mode labels are invalid and excluded."
+  },
+  "notes": [
+    "Initial Training Studio functional/reload checks passed but network assertion identified pretrained startup downloads after reload. Public dependency and private fitting phases are now explicitly separated; zero write/payload/private-phase-external assertions are retained.",
+    "Old platform advanced-settings selector and clustering invalid-K expectations were updated for the actual new controls. Invalid K must block training without adding a run.",
+    "A retry after the resumed turn encountered a stopped development server; it was restarted before final checks."
+  ]
+}

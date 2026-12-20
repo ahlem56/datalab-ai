@@ -1,0 +1,486 @@
+{
+  "phase": 6,
+  "date": "2026-12-18T08:42:47.663Z",
+  "scope": "Playground and model export milestone; source-and-settings backup only",
+  "dependenciesAdded": 0,
+  "databaseVersion": 7,
+  "typescript": {
+    "passed": true,
+    "command": "npm.cmd run build"
+  },
+  "productionBuild": {
+    "passed": true,
+    "warning": "Existing large-bundle warning remains"
+  },
+  "eslint": {
+    "passed": true,
+    "command": "npm.cmd run lint"
+  },
+  "native": {
+    "existingSuites": 17,
+    "existingPassed": 233,
+    "focusedPassed": 18,
+    "totalPassed": 251,
+    "failures": 0
+  },
+  "browser": {
+    "modeCount": 8,
+    "modes": [
+      {
+        "command": "node scripts/browser-smoke.mjs --playground",
+        "passed": true,
+        "results": {
+          "before": {
+            "results": [
+              {
+                "task": "tabular-classification",
+                "single": true,
+                "schemaForm": true,
+                "batch": {
+                  "completed": 2,
+                  "failed": 1
+                },
+                "weightsAndPreprocessingUnchanged": true,
+                "zipMaxDifference": 0,
+                "sourceBackupIndependent": true,
+                "cardPrivate": true,
+                "validatedPreview": true,
+                "rename": true
+              },
+              {
+                "task": "regression",
+                "single": true,
+                "schemaForm": true,
+                "batch": {
+                  "completed": 2,
+                  "failed": 1
+                },
+                "weightsAndPreprocessingUnchanged": true,
+                "zipMaxDifference": 0,
+                "sourceBackupIndependent": true,
+                "cardPrivate": true,
+                "validatedPreview": true,
+                "rename": true
+              },
+              {
+                "task": "text-classification",
+                "single": true,
+                "schemaForm": true,
+                "batch": {
+                  "completed": 2,
+                  "failed": 1
+                },
+                "weightsAndPreprocessingUnchanged": true,
+                "zipMaxDifference": 0,
+                "sourceBackupIndependent": true,
+                "cardPrivate": true,
+                "validatedPreview": true,
+                "rename": true
+              },
+              {
+                "task": "clustering",
+                "single": true,
+                "schemaForm": true,
+                "batch": {
+                  "completed": 2,
+                  "failed": 1
+                },
+                "weightsAndPreprocessingUnchanged": true,
+                "zipMaxDifference": 0,
+                "sourceBackupIndependent": true,
+                "cardPrivate": true,
+                "validatedPreview": true,
+                "rename": true
+              },
+              {
+                "task": "image-classification",
+                "single": true,
+                "batch": {
+                  "completed": 2,
+                  "failed": 0
+                }
+              }
+            ],
+            "physicalCameraTested": false
+          },
+          "after": {
+            "reloadMaxDifference": 0,
+            "noRetraining": true,
+            "lazyModelLoad": true,
+            "sourceCopyReopened": true,
+            "historyRevocation": true
+          }
+        },
+        "network": {
+          "requests": 719,
+          "nonReadRequests": 0,
+          "payloadRequests": 0,
+          "destinations": [
+            "127.0.0.1",
+            "tfhub.dev",
+            "www.kaggle.com",
+            "storage.googleapis.com"
+          ],
+          "externalDuringPrivatePhase": 0
+        }
+      },
+      {
+        "command": "node scripts/browser-smoke.mjs --tabular",
+        "passed": true,
+        "network": {
+          "requests": 547,
+          "nonReadRequests": 0,
+          "payloadRequests": 0,
+          "destinations": [
+            "127.0.0.1",
+            "tfhub.dev",
+            "www.kaggle.com",
+            "storage.googleapis.com"
+          ],
+          "externalDuringPrivatePhase": 0
+        },
+        "numericalComparisons": [
+          {
+            "check": "afterReload.reloadMaxDifference",
+            "value": 0
+          },
+          {
+            "check": "afterReload.zipMaxDifference",
+            "value": 0
+          },
+          {
+            "check": "standalone.maxDifference",
+            "value": 0
+          },
+          {
+            "check": "portable.0.maxDifference",
+            "value": 0
+          },
+          {
+            "check": "portable.1.maxDifference",
+            "value": 0
+          },
+          {
+            "check": "portable.2.maxDifference",
+            "value": 0
+          },
+          {
+            "check": "portable.3.maxDifference",
+            "value": 0
+          }
+        ]
+      },
+      {
+        "command": "node scripts/browser-smoke.mjs --regression",
+        "passed": true,
+        "network": {
+          "requests": 562,
+          "nonReadRequests": 0,
+          "payloadRequests": 0,
+          "destinations": [
+            "127.0.0.1",
+            "tfhub.dev",
+            "www.kaggle.com",
+            "storage.googleapis.com"
+          ],
+          "externalDuringPrivatePhase": 0
+        },
+        "numericalComparisons": [
+          {
+            "check": "afterReload.reloadAbsoluteDifference",
+            "value": 0
+          },
+          {
+            "check": "afterReload.reloadRelativeDifference",
+            "value": 0
+          },
+          {
+            "check": "afterReload.zipAbsoluteDifference",
+            "value": 0
+          },
+          {
+            "check": "standalone.0.absoluteDifference",
+            "value": 0
+          },
+          {
+            "check": "standalone.0.relativeDifference",
+            "value": 0
+          },
+          {
+            "check": "standalone.1.absoluteDifference",
+            "value": 0
+          },
+          {
+            "check": "standalone.1.relativeDifference",
+            "value": 0
+          },
+          {
+            "check": "standalone.2.absoluteDifference",
+            "value": 0
+          },
+          {
+            "check": "standalone.2.relativeDifference",
+            "value": 0
+          },
+          {
+            "check": "standalone.3.absoluteDifference",
+            "value": 0
+          },
+          {
+            "check": "standalone.3.relativeDifference",
+            "value": 0
+          },
+          {
+            "check": "standalone.4.absoluteDifference",
+            "value": 0
+          },
+          {
+            "check": "standalone.4.relativeDifference",
+            "value": 0
+          },
+          {
+            "check": "standalone.5.absoluteDifference",
+            "value": 0
+          },
+          {
+            "check": "standalone.5.relativeDifference",
+            "value": 0
+          },
+          {
+            "check": "standalone.6.absoluteDifference",
+            "value": 0
+          },
+          {
+            "check": "standalone.6.relativeDifference",
+            "value": 0
+          },
+          {
+            "check": "standalone.7.absoluteDifference",
+            "value": 0
+          },
+          {
+            "check": "standalone.7.relativeDifference",
+            "value": 0
+          },
+          {
+            "check": "standalone.8.absoluteDifference",
+            "value": 0
+          },
+          {
+            "check": "standalone.8.relativeDifference",
+            "value": 0
+          }
+        ]
+      },
+      {
+        "command": "node scripts/browser-smoke.mjs --nlp",
+        "passed": true,
+        "network": {
+          "requests": 575,
+          "nonReadRequests": 0,
+          "payloadRequests": 0,
+          "destinations": [
+            "127.0.0.1",
+            "tfhub.dev",
+            "www.kaggle.com",
+            "storage.googleapis.com"
+          ],
+          "externalDuringPrivatePhase": 0
+        },
+        "numericalComparisons": [
+          {
+            "check": "afterReload.reloadMaxDifference",
+            "value": 0
+          },
+          {
+            "check": "afterReload.zipMaxDifference",
+            "value": 0
+          },
+          {
+            "check": "standalone.0.absoluteDifference",
+            "value": 0
+          },
+          {
+            "check": "standalone.0.relativeDifference",
+            "value": 0
+          },
+          {
+            "check": "standalone.1.absoluteDifference",
+            "value": 0
+          },
+          {
+            "check": "standalone.1.relativeDifference",
+            "value": 0
+          },
+          {
+            "check": "standalone.2.absoluteDifference",
+            "value": 0
+          },
+          {
+            "check": "standalone.2.relativeDifference",
+            "value": 0
+          },
+          {
+            "check": "standalone.3.absoluteDifference",
+            "value": 0
+          },
+          {
+            "check": "standalone.3.relativeDifference",
+            "value": 0
+          },
+          {
+            "check": "standalone.4.absoluteDifference",
+            "value": 0
+          },
+          {
+            "check": "standalone.4.relativeDifference",
+            "value": 0
+          },
+          {
+            "check": "standalone.5.absoluteDifference",
+            "value": 0
+          },
+          {
+            "check": "standalone.5.relativeDifference",
+            "value": 0
+          }
+        ]
+      },
+      {
+        "command": "node scripts/browser-smoke.mjs --clustering",
+        "passed": true,
+        "network": {
+          "requests": 571,
+          "nonReadRequests": 0,
+          "payloadRequests": 0,
+          "destinations": [
+            "127.0.0.1",
+            "tfhub.dev",
+            "www.kaggle.com",
+            "storage.googleapis.com"
+          ],
+          "externalDuringPrivatePhase": 0
+        },
+        "numericalComparisons": [
+          {
+            "check": "afterReload.reloadMaxDifference",
+            "value": 0
+          },
+          {
+            "check": "afterReload.zipMaxDifference",
+            "value": 0
+          },
+          {
+            "check": "standalone.0.absoluteDifference",
+            "value": 0
+          },
+          {
+            "check": "standalone.0.relativeDifference",
+            "value": 0
+          },
+          {
+            "check": "standalone.1.absoluteDifference",
+            "value": 0
+          },
+          {
+            "check": "standalone.1.relativeDifference",
+            "value": 0
+          },
+          {
+            "check": "standalone.2.absoluteDifference",
+            "value": 0
+          },
+          {
+            "check": "standalone.2.relativeDifference",
+            "value": 0
+          },
+          {
+            "check": "standalone.3.absoluteDifference",
+            "value": 0
+          },
+          {
+            "check": "standalone.3.relativeDifference",
+            "value": 0
+          }
+        ]
+      },
+      {
+        "command": "node scripts/browser-smoke.mjs --persistence",
+        "passed": true,
+        "network": {
+          "requests": 752,
+          "nonReadRequests": 0,
+          "payloadRequests": 0,
+          "destinations": [
+            "127.0.0.1",
+            "tfhub.dev",
+            "www.kaggle.com",
+            "storage.googleapis.com",
+            "cdn.jsdelivr.net"
+          ],
+          "externalDuringPrivatePhase": 0
+        },
+        "numericalComparisons": [
+          {
+            "check": "indexedDBReloadMaxDifference",
+            "value": 0
+          },
+          {
+            "check": "zipImportMaxDifference",
+            "value": 0
+          },
+          {
+            "check": "standalone.maxDifference",
+            "value": 0
+          }
+        ]
+      },
+      {
+        "command": "node scripts/browser-smoke.mjs --platform",
+        "passed": true,
+        "network": {
+          "requests": 499,
+          "nonReadRequests": 0,
+          "payloadRequests": 0,
+          "destinations": [
+            "127.0.0.1",
+            "tfhub.dev",
+            "www.kaggle.com",
+            "storage.googleapis.com"
+          ],
+          "externalDuringPrivatePhase": 0
+        },
+        "numericalComparisons": []
+      },
+      {
+        "command": "node scripts/browser-smoke.mjs --evaluation-studio",
+        "passed": true,
+        "network": {
+          "requests": 724,
+          "nonReadRequests": 0,
+          "payloadRequests": 0,
+          "destinations": [
+            "127.0.0.1",
+            "tfhub.dev",
+            "www.kaggle.com",
+            "storage.googleapis.com"
+          ],
+          "externalDuringPrivatePhase": 0
+        },
+        "numericalComparisons": []
+      }
+    ]
+  },
+  "remainingManualChecks": [
+    "Physical camera permission/device selection and indicator cleanup",
+    "Real mobile readability and performance",
+    "Real dataset accuracy and deployment suitability"
+  ],
+  "limitations": [
+    "Source backups omit prepared artifacts, experiment/evaluation histories and saved models; export model ZIPs separately",
+    "Backup binary sources/previews limited to 8 MiB and metadata to 2 MiB within existing archive caps",
+    "Model Card user notes are download-only, not persistent annotation editing",
+    "Prediction history is profile-local and unencrypted; camera outputs never persist"
+  ],
+  "phase7Started": false
+}

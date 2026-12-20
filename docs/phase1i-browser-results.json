@@ -1,0 +1,933 @@
+{
+  "beforeReload": {
+    "outcomes": [
+      {
+        "scenario": "Controlled Spam",
+        "algorithm": "tfidf-naive-bayes",
+        "validation": {
+          "accuracy": 1,
+          "loss": 0.001143559542913612,
+          "correct": 24,
+          "incorrect": 0,
+          "total": 24,
+          "macroPrecision": 1,
+          "macroRecall": 1,
+          "macroF1": 1,
+          "weightedF1": 1,
+          "perClass": [
+            {
+              "name": "ham",
+              "index": 0,
+              "classId": "class-0",
+              "truePositives": 12,
+              "falsePositives": 0,
+              "falseNegatives": 0,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1,
+              "support": 12
+            },
+            {
+              "name": "spam",
+              "index": 1,
+              "classId": "class-1",
+              "truePositives": 12,
+              "falsePositives": 0,
+              "falseNegatives": 0,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1,
+              "support": 12
+            }
+          ],
+          "warnings": []
+        },
+        "test": {
+          "accuracy": 1,
+          "loss": 0.001143559542913612,
+          "correct": 22,
+          "incorrect": 0,
+          "total": 22,
+          "macroPrecision": 1,
+          "macroRecall": 1,
+          "macroF1": 1,
+          "weightedF1": 1,
+          "perClass": [
+            {
+              "name": "ham",
+              "index": 0,
+              "classId": "class-0",
+              "truePositives": 11,
+              "falsePositives": 0,
+              "falseNegatives": 0,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1,
+              "support": 11
+            },
+            {
+              "name": "spam",
+              "index": 1,
+              "classId": "class-1",
+              "truePositives": 11,
+              "falsePositives": 0,
+              "falseNegatives": 0,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1,
+              "support": 11
+            }
+          ],
+          "warnings": []
+        },
+        "baseline": {
+          "accuracy": 0.5,
+          "correct": 11,
+          "incorrect": 11,
+          "total": 22,
+          "macroPrecision": 0.25,
+          "macroRecall": 0.5,
+          "macroF1": 0.3333333333333333,
+          "weightedF1": 0.3333333333333333,
+          "perClass": [
+            {
+              "name": "ham",
+              "index": 0,
+              "classId": "class-0",
+              "truePositives": 11,
+              "falsePositives": 11,
+              "falseNegatives": 0,
+              "precision": 0.5,
+              "recall": 1,
+              "f1": 0.6666666666666666,
+              "support": 11
+            },
+            {
+              "name": "spam",
+              "index": 1,
+              "classId": "class-1",
+              "truePositives": 0,
+              "falsePositives": 0,
+              "falseNegatives": 11,
+              "precision": 0,
+              "recall": 0,
+              "f1": 0,
+              "support": 11
+            }
+          ],
+          "warnings": [
+            "spam: no predicted positives; precision is defined as zero."
+          ]
+        },
+        "exploratory": false,
+        "vocabulary": 117,
+        "trainingMs": 6.600000023841858,
+        "uiHeartbeats": 60,
+        "classes": [
+          "ham",
+          "spam"
+        ]
+      },
+      {
+        "scenario": "Controlled Spam",
+        "algorithm": "tfidf-logistic-regression",
+        "validation": {
+          "accuracy": 1,
+          "loss": 0.004862902646819806,
+          "correct": 24,
+          "incorrect": 0,
+          "total": 24,
+          "macroPrecision": 1,
+          "macroRecall": 1,
+          "macroF1": 1,
+          "weightedF1": 1,
+          "perClass": [
+            {
+              "name": "ham",
+              "index": 0,
+              "classId": "class-0",
+              "truePositives": 12,
+              "falsePositives": 0,
+              "falseNegatives": 0,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1,
+              "support": 12
+            },
+            {
+              "name": "spam",
+              "index": 1,
+              "classId": "class-1",
+              "truePositives": 12,
+              "falsePositives": 0,
+              "falseNegatives": 0,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1,
+              "support": 12
+            }
+          ],
+          "warnings": []
+        },
+        "test": {
+          "accuracy": 1,
+          "loss": 0.004862902646819805,
+          "correct": 22,
+          "incorrect": 0,
+          "total": 22,
+          "macroPrecision": 1,
+          "macroRecall": 1,
+          "macroF1": 1,
+          "weightedF1": 1,
+          "perClass": [
+            {
+              "name": "ham",
+              "index": 0,
+              "classId": "class-0",
+              "truePositives": 11,
+              "falsePositives": 0,
+              "falseNegatives": 0,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1,
+              "support": 11
+            },
+            {
+              "name": "spam",
+              "index": 1,
+              "classId": "class-1",
+              "truePositives": 11,
+              "falsePositives": 0,
+              "falseNegatives": 0,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1,
+              "support": 11
+            }
+          ],
+          "warnings": []
+        },
+        "baseline": {
+          "accuracy": 0.5,
+          "correct": 11,
+          "incorrect": 11,
+          "total": 22,
+          "macroPrecision": 0.25,
+          "macroRecall": 0.5,
+          "macroF1": 0.3333333333333333,
+          "weightedF1": 0.3333333333333333,
+          "perClass": [
+            {
+              "name": "ham",
+              "index": 0,
+              "classId": "class-0",
+              "truePositives": 11,
+              "falsePositives": 11,
+              "falseNegatives": 0,
+              "precision": 0.5,
+              "recall": 1,
+              "f1": 0.6666666666666666,
+              "support": 11
+            },
+            {
+              "name": "spam",
+              "index": 1,
+              "classId": "class-1",
+              "truePositives": 0,
+              "falsePositives": 0,
+              "falseNegatives": 11,
+              "precision": 0,
+              "recall": 0,
+              "f1": 0,
+              "support": 11
+            }
+          ],
+          "warnings": [
+            "spam: no predicted positives; precision is defined as zero."
+          ]
+        },
+        "exploratory": true,
+        "vocabulary": 117,
+        "trainingMs": 79.5,
+        "uiHeartbeats": 56,
+        "classes": [
+          "ham",
+          "spam"
+        ]
+      },
+      {
+        "scenario": "Controlled Sentiment",
+        "algorithm": "tfidf-naive-bayes",
+        "validation": {
+          "accuracy": 1,
+          "loss": 0.0188398624985432,
+          "correct": 24,
+          "incorrect": 0,
+          "total": 24,
+          "macroPrecision": 1,
+          "macroRecall": 1,
+          "macroF1": 1,
+          "weightedF1": 1,
+          "perClass": [
+            {
+              "name": "negative",
+              "index": 0,
+              "classId": "class-0",
+              "truePositives": 12,
+              "falsePositives": 0,
+              "falseNegatives": 0,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1,
+              "support": 12
+            },
+            {
+              "name": "positive",
+              "index": 1,
+              "classId": "class-1",
+              "truePositives": 12,
+              "falsePositives": 0,
+              "falseNegatives": 0,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1,
+              "support": 12
+            }
+          ],
+          "warnings": []
+        },
+        "test": {
+          "accuracy": 1,
+          "loss": 0.02048938343491554,
+          "correct": 22,
+          "incorrect": 0,
+          "total": 22,
+          "macroPrecision": 1,
+          "macroRecall": 1,
+          "macroF1": 1,
+          "weightedF1": 1,
+          "perClass": [
+            {
+              "name": "negative",
+              "index": 0,
+              "classId": "class-0",
+              "truePositives": 11,
+              "falsePositives": 0,
+              "falseNegatives": 0,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1,
+              "support": 11
+            },
+            {
+              "name": "positive",
+              "index": 1,
+              "classId": "class-1",
+              "truePositives": 11,
+              "falsePositives": 0,
+              "falseNegatives": 0,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1,
+              "support": 11
+            }
+          ],
+          "warnings": []
+        },
+        "baseline": {
+          "accuracy": 0.5,
+          "correct": 11,
+          "incorrect": 11,
+          "total": 22,
+          "macroPrecision": 0.25,
+          "macroRecall": 0.5,
+          "macroF1": 0.3333333333333333,
+          "weightedF1": 0.3333333333333333,
+          "perClass": [
+            {
+              "name": "negative",
+              "index": 0,
+              "classId": "class-0",
+              "truePositives": 11,
+              "falsePositives": 11,
+              "falseNegatives": 0,
+              "precision": 0.5,
+              "recall": 1,
+              "f1": 0.6666666666666666,
+              "support": 11
+            },
+            {
+              "name": "positive",
+              "index": 1,
+              "classId": "class-1",
+              "truePositives": 0,
+              "falsePositives": 0,
+              "falseNegatives": 11,
+              "precision": 0,
+              "recall": 0,
+              "f1": 0,
+              "support": 11
+            }
+          ],
+          "warnings": [
+            "positive: no predicted positives; precision is defined as zero."
+          ]
+        },
+        "exploratory": false,
+        "vocabulary": 128,
+        "trainingMs": 6.5,
+        "uiHeartbeats": 61,
+        "classes": [
+          "negative",
+          "positive"
+        ]
+      },
+      {
+        "scenario": "Controlled Sentiment",
+        "algorithm": "tfidf-logistic-regression",
+        "validation": {
+          "accuracy": 1,
+          "loss": 0.020247971897526744,
+          "correct": 24,
+          "incorrect": 0,
+          "total": 24,
+          "macroPrecision": 1,
+          "macroRecall": 1,
+          "macroF1": 1,
+          "weightedF1": 1,
+          "perClass": [
+            {
+              "name": "negative",
+              "index": 0,
+              "classId": "class-0",
+              "truePositives": 12,
+              "falsePositives": 0,
+              "falseNegatives": 0,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1,
+              "support": 12
+            },
+            {
+              "name": "positive",
+              "index": 1,
+              "classId": "class-1",
+              "truePositives": 12,
+              "falsePositives": 0,
+              "falseNegatives": 0,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1,
+              "support": 12
+            }
+          ],
+          "warnings": []
+        },
+        "test": {
+          "accuracy": 1,
+          "loss": 0.02134406639868639,
+          "correct": 22,
+          "incorrect": 0,
+          "total": 22,
+          "macroPrecision": 1,
+          "macroRecall": 1,
+          "macroF1": 1,
+          "weightedF1": 1,
+          "perClass": [
+            {
+              "name": "negative",
+              "index": 0,
+              "classId": "class-0",
+              "truePositives": 11,
+              "falsePositives": 0,
+              "falseNegatives": 0,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1,
+              "support": 11
+            },
+            {
+              "name": "positive",
+              "index": 1,
+              "classId": "class-1",
+              "truePositives": 11,
+              "falsePositives": 0,
+              "falseNegatives": 0,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1,
+              "support": 11
+            }
+          ],
+          "warnings": []
+        },
+        "baseline": {
+          "accuracy": 0.5,
+          "correct": 11,
+          "incorrect": 11,
+          "total": 22,
+          "macroPrecision": 0.25,
+          "macroRecall": 0.5,
+          "macroF1": 0.3333333333333333,
+          "weightedF1": 0.3333333333333333,
+          "perClass": [
+            {
+              "name": "negative",
+              "index": 0,
+              "classId": "class-0",
+              "truePositives": 11,
+              "falsePositives": 11,
+              "falseNegatives": 0,
+              "precision": 0.5,
+              "recall": 1,
+              "f1": 0.6666666666666666,
+              "support": 11
+            },
+            {
+              "name": "positive",
+              "index": 1,
+              "classId": "class-1",
+              "truePositives": 0,
+              "falsePositives": 0,
+              "falseNegatives": 11,
+              "precision": 0,
+              "recall": 0,
+              "f1": 0,
+              "support": 11
+            }
+          ],
+          "warnings": [
+            "positive: no predicted positives; precision is defined as zero."
+          ]
+        },
+        "exploratory": true,
+        "vocabulary": 128,
+        "trainingMs": 65,
+        "uiHeartbeats": 57,
+        "classes": [
+          "negative",
+          "positive"
+        ]
+      },
+      {
+        "scenario": "Controlled Multiclass",
+        "algorithm": "tfidf-naive-bayes",
+        "validation": {
+          "accuracy": 1,
+          "loss": 0.00859367939954393,
+          "correct": 24,
+          "incorrect": 0,
+          "total": 24,
+          "macroPrecision": 1,
+          "macroRecall": 1,
+          "macroF1": 1,
+          "weightedF1": 1,
+          "perClass": [
+            {
+              "name": "business",
+              "index": 0,
+              "classId": "class-0",
+              "truePositives": 8,
+              "falsePositives": 0,
+              "falseNegatives": 0,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1,
+              "support": 8
+            },
+            {
+              "name": "sports",
+              "index": 1,
+              "classId": "class-1",
+              "truePositives": 8,
+              "falsePositives": 0,
+              "falseNegatives": 0,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1,
+              "support": 8
+            },
+            {
+              "name": "technology",
+              "index": 2,
+              "classId": "class-2",
+              "truePositives": 8,
+              "falsePositives": 0,
+              "falseNegatives": 0,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1,
+              "support": 8
+            }
+          ],
+          "warnings": [
+            "business: fewer than 10 test samples; interpret metrics cautiously.",
+            "sports: fewer than 10 test samples; interpret metrics cautiously.",
+            "technology: fewer than 10 test samples; interpret metrics cautiously."
+          ]
+        },
+        "test": {
+          "accuracy": 1,
+          "loss": 0.00859367939954393,
+          "correct": 24,
+          "incorrect": 0,
+          "total": 24,
+          "macroPrecision": 1,
+          "macroRecall": 1,
+          "macroF1": 1,
+          "weightedF1": 1,
+          "perClass": [
+            {
+              "name": "business",
+              "index": 0,
+              "classId": "class-0",
+              "truePositives": 8,
+              "falsePositives": 0,
+              "falseNegatives": 0,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1,
+              "support": 8
+            },
+            {
+              "name": "sports",
+              "index": 1,
+              "classId": "class-1",
+              "truePositives": 8,
+              "falsePositives": 0,
+              "falseNegatives": 0,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1,
+              "support": 8
+            },
+            {
+              "name": "technology",
+              "index": 2,
+              "classId": "class-2",
+              "truePositives": 8,
+              "falsePositives": 0,
+              "falseNegatives": 0,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1,
+              "support": 8
+            }
+          ],
+          "warnings": [
+            "business: fewer than 10 test samples; interpret metrics cautiously.",
+            "sports: fewer than 10 test samples; interpret metrics cautiously.",
+            "technology: fewer than 10 test samples; interpret metrics cautiously."
+          ]
+        },
+        "baseline": {
+          "accuracy": 0.3333333333333333,
+          "correct": 8,
+          "incorrect": 16,
+          "total": 24,
+          "macroPrecision": 0.1111111111111111,
+          "macroRecall": 0.3333333333333333,
+          "macroF1": 0.16666666666666666,
+          "weightedF1": 0.16666666666666666,
+          "perClass": [
+            {
+              "name": "business",
+              "index": 0,
+              "classId": "class-0",
+              "truePositives": 8,
+              "falsePositives": 16,
+              "falseNegatives": 0,
+              "precision": 0.3333333333333333,
+              "recall": 1,
+              "f1": 0.5,
+              "support": 8
+            },
+            {
+              "name": "sports",
+              "index": 1,
+              "classId": "class-1",
+              "truePositives": 0,
+              "falsePositives": 0,
+              "falseNegatives": 8,
+              "precision": 0,
+              "recall": 0,
+              "f1": 0,
+              "support": 8
+            },
+            {
+              "name": "technology",
+              "index": 2,
+              "classId": "class-2",
+              "truePositives": 0,
+              "falsePositives": 0,
+              "falseNegatives": 8,
+              "precision": 0,
+              "recall": 0,
+              "f1": 0,
+              "support": 8
+            }
+          ],
+          "warnings": [
+            "business: fewer than 10 test samples; interpret metrics cautiously.",
+            "sports: no predicted positives; precision is defined as zero.",
+            "sports: fewer than 10 test samples; interpret metrics cautiously.",
+            "technology: no predicted positives; precision is defined as zero.",
+            "technology: fewer than 10 test samples; interpret metrics cautiously."
+          ]
+        },
+        "exploratory": false,
+        "vocabulary": 117,
+        "trainingMs": 6.5,
+        "uiHeartbeats": 53,
+        "classes": [
+          "business",
+          "sports",
+          "technology"
+        ]
+      },
+      {
+        "scenario": "Controlled Multiclass",
+        "algorithm": "tfidf-logistic-regression",
+        "validation": {
+          "accuracy": 1,
+          "loss": 0.01238445868634105,
+          "correct": 24,
+          "incorrect": 0,
+          "total": 24,
+          "macroPrecision": 1,
+          "macroRecall": 1,
+          "macroF1": 1,
+          "weightedF1": 1,
+          "perClass": [
+            {
+              "name": "business",
+              "index": 0,
+              "classId": "class-0",
+              "truePositives": 8,
+              "falsePositives": 0,
+              "falseNegatives": 0,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1,
+              "support": 8
+            },
+            {
+              "name": "sports",
+              "index": 1,
+              "classId": "class-1",
+              "truePositives": 8,
+              "falsePositives": 0,
+              "falseNegatives": 0,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1,
+              "support": 8
+            },
+            {
+              "name": "technology",
+              "index": 2,
+              "classId": "class-2",
+              "truePositives": 8,
+              "falsePositives": 0,
+              "falseNegatives": 0,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1,
+              "support": 8
+            }
+          ],
+          "warnings": [
+            "business: fewer than 10 test samples; interpret metrics cautiously.",
+            "sports: fewer than 10 test samples; interpret metrics cautiously.",
+            "technology: fewer than 10 test samples; interpret metrics cautiously."
+          ]
+        },
+        "test": {
+          "accuracy": 1,
+          "loss": 0.01238445868634105,
+          "correct": 24,
+          "incorrect": 0,
+          "total": 24,
+          "macroPrecision": 1,
+          "macroRecall": 1,
+          "macroF1": 1,
+          "weightedF1": 1,
+          "perClass": [
+            {
+              "name": "business",
+              "index": 0,
+              "classId": "class-0",
+              "truePositives": 8,
+              "falsePositives": 0,
+              "falseNegatives": 0,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1,
+              "support": 8
+            },
+            {
+              "name": "sports",
+              "index": 1,
+              "classId": "class-1",
+              "truePositives": 8,
+              "falsePositives": 0,
+              "falseNegatives": 0,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1,
+              "support": 8
+            },
+            {
+              "name": "technology",
+              "index": 2,
+              "classId": "class-2",
+              "truePositives": 8,
+              "falsePositives": 0,
+              "falseNegatives": 0,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1,
+              "support": 8
+            }
+          ],
+          "warnings": [
+            "business: fewer than 10 test samples; interpret metrics cautiously.",
+            "sports: fewer than 10 test samples; interpret metrics cautiously.",
+            "technology: fewer than 10 test samples; interpret metrics cautiously."
+          ]
+        },
+        "baseline": {
+          "accuracy": 0.3333333333333333,
+          "correct": 8,
+          "incorrect": 16,
+          "total": 24,
+          "macroPrecision": 0.1111111111111111,
+          "macroRecall": 0.3333333333333333,
+          "macroF1": 0.16666666666666666,
+          "weightedF1": 0.16666666666666666,
+          "perClass": [
+            {
+              "name": "business",
+              "index": 0,
+              "classId": "class-0",
+              "truePositives": 8,
+              "falsePositives": 16,
+              "falseNegatives": 0,
+              "precision": 0.3333333333333333,
+              "recall": 1,
+              "f1": 0.5,
+              "support": 8
+            },
+            {
+              "name": "sports",
+              "index": 1,
+              "classId": "class-1",
+              "truePositives": 0,
+              "falsePositives": 0,
+              "falseNegatives": 8,
+              "precision": 0,
+              "recall": 0,
+              "f1": 0,
+              "support": 8
+            },
+            {
+              "name": "technology",
+              "index": 2,
+              "classId": "class-2",
+              "truePositives": 0,
+              "falsePositives": 0,
+              "falseNegatives": 8,
+              "precision": 0,
+              "recall": 0,
+              "f1": 0,
+              "support": 8
+            }
+          ],
+          "warnings": [
+            "business: fewer than 10 test samples; interpret metrics cautiously.",
+            "sports: no predicted positives; precision is defined as zero.",
+            "sports: fewer than 10 test samples; interpret metrics cautiously.",
+            "technology: no predicted positives; precision is defined as zero.",
+            "technology: fewer than 10 test samples; interpret metrics cautiously."
+          ]
+        },
+        "exploratory": true,
+        "vocabulary": 117,
+        "trainingMs": 135.5,
+        "uiHeartbeats": 63,
+        "classes": [
+          "business",
+          "sports",
+          "technology"
+        ]
+      }
+    ]
+  },
+  "afterReload": {
+    "sourceRestored": true,
+    "exactPartitionsVocabularyIDF": true,
+    "lazyModels": true,
+    "historyRestored": true,
+    "reloadMaxDifference": 0,
+    "zipMaxDifference": 0,
+    "classEquivalent": true,
+    "noRetraining": true,
+    "emptyRejected": true,
+    "unknownOnlyWarning": true
+  },
+  "recovery": {
+    "fourEngineIsolation": true,
+    "safeUntrustedTextRendering": true,
+    "imageNLPIsolation": true,
+    "repeatedSwitching": true,
+    "originalCSVAndImageRetained": true,
+    "duplicateDeleteSharedModelSafe": true,
+    "malformedCSVPreservedCommittedData": true,
+    "unknownCategoryWarning": true,
+    "cancelledWorkerTerminated": true,
+    "workersTerminated": 4,
+    "priorModelSurvivedCancellation": true,
+    "automaticSaveFailureRecoverable": true,
+    "unsavedWeightsBlockSwitch": true,
+    "quotaRollback": true,
+    "incompatibleArchiveRejectedBeforeAllocation": true
+  },
+  "standalone": [
+    {
+      "scenario": "Controlled Spam",
+      "algorithm": "tfidf-naive-bayes",
+      "absoluteDifference": 0,
+      "relativeDifference": 0
+    },
+    {
+      "scenario": "Controlled Spam",
+      "algorithm": "tfidf-logistic-regression",
+      "absoluteDifference": 0,
+      "relativeDifference": 0
+    },
+    {
+      "scenario": "Controlled Sentiment",
+      "algorithm": "tfidf-naive-bayes",
+      "absoluteDifference": 0,
+      "relativeDifference": 0
+    },
+    {
+      "scenario": "Controlled Sentiment",
+      "algorithm": "tfidf-logistic-regression",
+      "absoluteDifference": 0,
+      "relativeDifference": 0
+    },
+    {
+      "scenario": "Controlled Multiclass",
+      "algorithm": "tfidf-naive-bayes",
+      "absoluteDifference": 0,
+      "relativeDifference": 0
+    },
+    {
+      "scenario": "Controlled Multiclass",
+      "algorithm": "tfidf-logistic-regression",
+      "absoluteDifference": 0,
+      "relativeDifference": 0
+    }
+  ]
+}

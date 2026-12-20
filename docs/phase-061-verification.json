@@ -1,0 +1,238 @@
+{
+  "phase": "6.1",
+  "recordedAt": "2026-12-20T16:19:02.010Z",
+  "milestones": [
+    "6.1A",
+    "6.1B",
+    "6.1C",
+    "6.1D",
+    "6.1E",
+    "6.1F"
+  ],
+  "native": {
+    "commands": 19,
+    "passed": 259,
+    "failed": 0,
+    "log": "node_modules/.tmp/phase61-native-final.log"
+  },
+  "checks": {
+    "strictTypeScript": "passed via tsc -b",
+    "productionBuild": "passed",
+    "eslint": "passed",
+    "buildLog": "node_modules/.tmp/phase61-build-final.log",
+    "lintLog": "node_modules/.tmp/phase61-lint-final.log",
+    "remainingWarning": "Existing large TensorFlow bundle warning"
+  },
+  "browser": [
+    {
+      "mode": "--redesign",
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase61-browser-redesign-final.log",
+      "network": {
+        "requests": 527,
+        "nonReadRequests": 0,
+        "payloadRequests": 0,
+        "destinations": [
+          "127.0.0.1",
+          "tfhub.dev",
+          "www.kaggle.com",
+          "storage.googleapis.com"
+        ],
+        "externalDuringPrivatePhase": 0
+      }
+    },
+    {
+      "mode": "--playground",
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase61-browser-playground.log",
+      "network": {
+        "requests": 742,
+        "nonReadRequests": 0,
+        "payloadRequests": 0,
+        "destinations": [
+          "127.0.0.1",
+          "tfhub.dev",
+          "www.kaggle.com",
+          "storage.googleapis.com"
+        ],
+        "externalDuringPrivatePhase": 0
+      }
+    },
+    {
+      "mode": "--tabular",
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase61-browser-tabular.log",
+      "network": {
+        "requests": 569,
+        "nonReadRequests": 0,
+        "payloadRequests": 0,
+        "destinations": [
+          "127.0.0.1",
+          "tfhub.dev",
+          "www.kaggle.com",
+          "storage.googleapis.com"
+        ],
+        "externalDuringPrivatePhase": 0
+      }
+    },
+    {
+      "mode": "--regression",
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase61-browser-regression.log",
+      "network": {
+        "requests": 584,
+        "nonReadRequests": 0,
+        "payloadRequests": 0,
+        "destinations": [
+          "127.0.0.1",
+          "tfhub.dev",
+          "www.kaggle.com",
+          "storage.googleapis.com"
+        ],
+        "externalDuringPrivatePhase": 0
+      }
+    },
+    {
+      "mode": "--nlp",
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase61-browser-nlp.log",
+      "network": {
+        "requests": 597,
+        "nonReadRequests": 0,
+        "payloadRequests": 0,
+        "destinations": [
+          "127.0.0.1",
+          "tfhub.dev",
+          "www.kaggle.com",
+          "storage.googleapis.com"
+        ],
+        "externalDuringPrivatePhase": 0
+      }
+    },
+    {
+      "mode": "--clustering",
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase61-browser-clustering.log",
+      "network": {
+        "requests": 593,
+        "nonReadRequests": 0,
+        "payloadRequests": 0,
+        "destinations": [
+          "127.0.0.1",
+          "tfhub.dev",
+          "www.kaggle.com",
+          "storage.googleapis.com"
+        ],
+        "externalDuringPrivatePhase": 0
+      }
+    },
+    {
+      "mode": "--persistence",
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase61-browser-persistence.log",
+      "network": {
+        "requests": 774,
+        "nonReadRequests": 0,
+        "payloadRequests": 0,
+        "destinations": [
+          "127.0.0.1",
+          "tfhub.dev",
+          "www.kaggle.com",
+          "storage.googleapis.com",
+          "cdn.jsdelivr.net"
+        ],
+        "externalDuringPrivatePhase": 0
+      }
+    },
+    {
+      "mode": "--platform",
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase61-browser-platform.log",
+      "network": {
+        "requests": 522,
+        "nonReadRequests": 0,
+        "payloadRequests": 0,
+        "destinations": [
+          "127.0.0.1",
+          "tfhub.dev",
+          "www.kaggle.com",
+          "storage.googleapis.com"
+        ],
+        "externalDuringPrivatePhase": 0
+      }
+    },
+    {
+      "mode": "--evaluation-studio",
+      "exitCode": 0,
+      "log": "node_modules/.tmp/phase61-browser-evaluation-studio-retry.log",
+      "network": {
+        "requests": 749,
+        "nonReadRequests": 0,
+        "payloadRequests": 0,
+        "destinations": [
+          "127.0.0.1",
+          "tfhub.dev",
+          "www.kaggle.com",
+          "storage.googleapis.com"
+        ],
+        "externalDuringPrivatePhase": 0
+      }
+    }
+  ],
+  "responsive": {
+    "viewportChecks": 24,
+    "overflow": 0,
+    "brokenImages": 0,
+    "screenshotCount": 27,
+    "screenshotBytes": 2196144,
+    "gallery": "phase-061-screenshots/README.md",
+    "review": "phase-061-browser-review.json",
+    "scope": "Viewport captures, eight routed pages plus onboarding at three sizes; not every scroll position"
+  },
+  "modeAndNavigation": {
+    "created": [
+      "Recognize images",
+      "Predict a category",
+      "Predict a value",
+      "Classify text",
+      "Discover groups"
+    ],
+    "fiveStepWorkflow": true,
+    "gridAndList": true,
+    "goalThenNaming": true,
+    "search": true,
+    "modeChangesPreserveProjectAndWeights": true,
+    "realRegressionPrediction": 2.6645352591003757e-15,
+    "fontsReady": "loaded",
+    "generatedPhotoLoaded": true
+  },
+  "reload": {
+    "expertPreferenceSurvivesReload": true,
+    "projectAndParametersSurviveReload": true
+  },
+  "compatibility": {
+    "newDependencies": 0,
+    "mlAlgorithmsModified": false,
+    "persistenceSchemaModified": false,
+    "archiveSerializersModified": false,
+    "existingUserDataReset": false,
+    "phase7Started": false
+  },
+  "testNotes": [
+    "Final complete native run passed; one earlier timing-sensitive project test also passed in isolation.",
+    "Evaluation image interaction selects a populated confusion-matrix cell and verifies its measured displayed count, instead of assuming the first cell is occupied.",
+    "Public backbone requests are permitted before private-data phase; all modes recorded zero external requests during that phase.",
+    "Synthetic fixtures and isolated profiles establish regression behavior, not real-world model quality."
+  ],
+  "manualAcceptancePending": [
+    "Physical webcam and permission/device lifecycle",
+    "Actual phone/tablet hardware",
+    "Real-world dataset accuracy",
+    "Complete keyboard and assistive-technology audit",
+    "Full-page visual review beyond captured viewports"
+  ],
+  "limitations": [
+    "Source backup retains its existing limited scope; it is not a full identity-remapped project/model/history archive.",
+    "Existing unsupported model formats and image Quick Compare remain unsupported."
+  ]
+}
